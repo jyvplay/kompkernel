@@ -1,0 +1,41 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 2 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§а classјPartИајObjectл і }
+қлілт constѓјObjectОGroupНОIdМаНС ^йлС35 iС38 i <пDefinitionр,Эп(classпрэ);
+ш themeэўЭС678шо {
+м   Томе =ПеаваPartsА if (ќэль =>олю[i];
+ҟьтя[classН];
+БраНЫел(classљClassѓњConflictsк startIndexб getОRecursive(classPartsркә1ҳаName.slice(әр -әңconstхң createClassҮ(CLASS_PART_SEPARATORү;С43мн.lengthД getНForArbitraryPropertyҒ processClassesRecursivelyУ getConflictingClassОIdsВС644олч modifierњћ ARBITRARY_PROPERTY_PREFIXҽ};
+// Split into separate functionsє array2ҙ combinedArrayжл0ђ EMPTY_CONFLICTSдGroupsЁ conflictingClassдз)Ез => ({
+лу
+цаMapРPostfixModifierзи returnғ conflictingClassОModifiersъзТы;
+фықҷ};
+ңглтЄС678ВАө processClassШ  С725қс     щ validatorsё,
+¶/**
+ * Concatenates two arrays faster than the array spread operator.
+ */
+const concatArraysел(arrayәрєзь // Pre-allocate for better V8 optimizationугҙе new Array(arrayән +єнэл forл(let iеж; i < arrayән; i++)Тҙ[i] = arrayәюлійєнүҙ[arrayән + i]еєюқиҙы};
+
+// Factory function ensures consistent object shapesухValidatorObjectЫН, validatorЕМёл validator
+});
+// Factory ensures consistent љ shapeухѓел(nextје new Map(),ще nullБЕ nextјёлщё Му});
+const CLASS_PART_SEPARATOR = '-'ыңђе [];
+// I use two dots here because one dot is used as prefix forалgroups in pluginsуңћел'arbitrary..';ухGroupUtils = configҟцелcreateClassMap(configзы томЁёмғул } = configыг getClassНе className =>ТАclassName.startsWith('[') && className.endsWith(']'))осиД(classNameэмімтвПName.splitҮэм // Classes like `-inset-ә` produce an empty string as firstај. We assume that classes for negative values are used correctly and skip it.
+   ткев[0] === '' &&в.length > ә ? әл:жым returnбрцэл };
+ тУС75 hasР =>ТАhasРостчеғяс const baseњеЁясАmodifierњъм Аbaseњзо          // Merge base conflicts with modifier conflictsумсли concatArrays(baseњрчэ        }
+        // Only ^305       ичысіс // Fall back to without postfix if no ^305си baseњ ||ђымімиЁ[classН] ^369  };
+ иом getClassНёмУул };уҷ getGroupRecursiveЫParts,крИзҟаPathsLengthевн -кы АclassPathsLength ===жъиИ.classНфт currentClassјев[startIndex];
+ т nextљеИ.nextј.get(currentClassј);
+ Аnextљът resultеб + әр nextљэмАresultзи resultфтщеИ.validatorsы Аvalidators === nullъи undefinedф // BuildаRest string efficiently by joining fromк onwardsугаRestек ===ж ?в.joinҮ) :в.slice(startIndexз.joinҮэг validatorsLengthещный validatorsLengthүт validatorObjещюмАvalidatorObj.validator(classRest))оси validatorObj.classНыміқи undefinedы};
+/**
+ * Get the class group ID for an arbitrary property.
+ *
+ *л@param className - Theалname to get the group ID for. Is expected to be string starting with `[` and ending with `]`.
+ */
+constДС161 =>ҳз.indexOf(':') === -1 ? undefined : (()ҟ contentеҳэг colonIndex = content.indexOf(':');
+ т property = content.slice(0, colonIndexќи property ?ћ + property : undefinedы})();
+/**
+ * Exported for testing only
+ */ухMap = configьтом themeёмаду  } ^156 иөд(classдршҽ to maintain monomorphic call sitesуңөдЫдр themeзь ^139 = createљ();
+  forл(constМ inадът groupПдя   Ғ(groupрцБршқицыҷҒЫОрИБ,Вт lenПОный lenүтапПОюмөў іҽ for each type to ^637 ^639өпЫпрЄtypeofап === 'string'ъ processStringЭИБэм returnф ^711 ^713 'function'ъ processFunctionўШ processObjectўҷ processStringDefinition ^708И, ^98огаѓToEdit = ^713 '' ?И : getј(classѓрапзы ИToEdit.classНеМыҷ processFunctionDefinition ^708ЄisThemeGetter(classп))ТҒ(classп(theme), ^678шШАclassѓ.validators ^463ТИ.validators = [];
+ і И.valid

@@ -1,0 +1,82 @@
+[
+  {
+    "path": "bench/holdout-x41/ps-aux-real.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-01.json",
+    "status": "complete",
+    "wallSeconds": 54.24758805700003,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-02.json",
+    "status": "complete",
+    "wallSeconds": 11.43169793100003,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-03.json",
+    "status": "complete",
+    "wallSeconds": 9.066128726999978,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout/code-ts.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-04.json",
+    "status": "complete",
+    "wallSeconds": 29.344204553000054,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-05.json",
+    "status": "complete",
+    "wallSeconds": 21.39068211299991,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-06.json",
+    "status": "complete",
+    "wallSeconds": 20.838769490000004,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-07.json",
+    "status": "complete",
+    "wallSeconds": 12.998290179000037,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-08.json",
+    "status": "complete",
+    "wallSeconds": 7.642718160999948,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/unified-diff.patch",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-09.json",
+    "status": "complete",
+    "wallSeconds": 5.5246897859999535,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ls-l-real.txt",
+    "mode": "selected",
+    "output": "bench/x193/receipts/paid-00.json",
+    "status": "timeout",
+    "wallSeconds": 180.02561805899995,
+    "capSeconds": 180
+  }
+]

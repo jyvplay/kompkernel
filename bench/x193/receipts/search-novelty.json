@@ -1,0 +1,112 @@
+[
+  {
+    "term": "axiommath.ai",
+    "priorFiles": [
+      "HEAD:bench/x136/research.md",
+      "HEAD:bench/x137/receipts/axiom-mordell.md",
+      "HEAD:bench/x140/research.md",
+      "HEAD:bench/x141/receipts/axiom-readme.md"
+    ],
+    "status": 0
+  },
+  {
+    "term": "S0166218X2300358X",
+    "priorFiles": [],
+    "status": 1
+  },
+  {
+    "term": "2409.14649",
+    "priorFiles": [],
+    "status": 1
+  },
+  {
+    "term": "2025.findings-acl.1151",
+    "priorFiles": [],
+    "status": 1
+  },
+  {
+    "term": "2605.30813",
+    "priorFiles": [
+      "HEAD:bench/anastrophe-report.md",
+      "HEAD:bench/glossia-report.md",
+      "HEAD:bench/hydra-report.md",
+      "HEAD:bench/kiones-report.md",
+      "HEAD:bench/logistike-report.md",
+      "HEAD:bench/plinthos-report.md",
+      "HEAD:bench/polytropos-report.md",
+      "HEAD:bench/tachys-report.md",
+      "HEAD:bench/x121/research/sources.md",
+      "HEAD:bench/x30/fresh/prose-02.txt",
+      "HEAD:bench/x32/X32.md",
+      "HEAD:docs/codec-abbreviations.md",
+      "HEAD:src/lib/omega/tachys.ts"
+    ],
+    "status": 0
+  },
+  {
+    "term": "pith.science",
+    "priorFiles": [
+      "HEAD:bench/Y8_LETHE_tier5_ultrareview.md",
+      "HEAD:bench/abacus-report.md",
+      "HEAD:bench/stichos-report.md",
+      "HEAD:bench/synizesis-report.md",
+      "HEAD:bench/x115/research/sources.md",
+      "HEAD:bench/x118/research/sources.md",
+      "HEAD:bench/x119/research/sources.md",
+      "HEAD:bench/x120/research/sources.md",
+      "HEAD:bench/x44/X44.md",
+      "HEAD:bench/z30/z30-receipt.md",
+      "HEAD:bench/z51/corpus/urls-unique.txt",
+      "HEAD:docs/codecs.md"
+    ],
+    "status": 0
+  },
+  {
+    "term": "repository.utm.md",
+    "priorFiles": [],
+    "status": 1
+  },
+  {
+    "term": "awesomepapers.io",
+    "priorFiles": [
+      "HEAD:bench/Y8_LETHE_tier5_ultrareview.md",
+      "HEAD:bench/z51/corpus/urls-unique.txt"
+    ],
+    "status": 0
+  },
+  {
+    "term": "dkppl.de",
+    "priorFiles": [
+      "HEAD:bench/x135/REVIEW.md"
+    ],
+    "status": 0
+  },
+  {
+    "term": "hyokadb02.jimu.kyutech.ac.jp",
+    "priorFiles": [],
+    "status": 1
+  },
+  {
+    "term": "sciencedirect.com",
+    "priorFiles": [
+      "HEAD:bench/x134/research.md",
+      "HEAD:bench/x152/research.md",
+      "HEAD:bench/x171/research.md",
+      "HEAD:bench/x178/research.md",
+      "HEAD:bench/x184/research.md",
+      "HEAD:bench/x46/X46.md",
+      "HEAD:docs/codec-abbreviations.md"
+    ],
+    "status": 0
+  },
+  {
+    "term": "eradb-ref.yamanashi.ac.jp",
+    "priorFiles": [],
+    "status": 1
+  },
+  {
+    "term": "proceedings.kr.org/2026/66",
+    "priorFiles": [],
+    "status": 1
+  }
+]

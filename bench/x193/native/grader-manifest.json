@@ -1,0 +1,497 @@
+[
+  {
+    "id": "823052ffd9eb31db",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/823052ffd9eb31db.txt",
+    "promptSha256": "2a1ac160b7e2dbcaf9df43a1da24e35d3980e799965d19811eb1ab048032205e",
+    "expected": "bench/holdout-x41/ls-l-real.txt",
+    "expectedSha256": "82572e90c7619baad4690b42704b29002a4c7c0a70acc8b35193431ff6286cfa",
+    "tokens": 1310
+  },
+  {
+    "id": "2bb7c3b72d1c5aa8",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/2bb7c3b72d1c5aa8.txt",
+    "promptSha256": "93c33236da364153e9aaf69244ed08f87bb487eec360912fe0c2a93e5f53f3a6",
+    "expected": "bench/holdout-x41/ps-aux-real.txt",
+    "expectedSha256": "b54eaf4147ffa2c62b3a0e4f4f3abbe4ec81ff4b5faf086ca4d1f23a99fbd07f",
+    "tokens": 980
+  },
+  {
+    "id": "a5b8524ce3490552",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/a5b8524ce3490552.txt",
+    "promptSha256": "a0edc2420d05c854fd345fca96ec41499236a38ed2775b167d82fb9d3e0a1439",
+    "expected": "bench/holdout-x42/dpkg-l.txt",
+    "expectedSha256": "dd56d8ef6a3aad7ae915bd6893a4f9a5bdc7d38aeab3626d036877f88a9c4677",
+    "tokens": 623
+  },
+  {
+    "id": "e288912d77dee3f3",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/e288912d77dee3f3.txt",
+    "promptSha256": "a1f0d05660ef539e9794b376f00ef355eb096bdb424740f5b3e989c751e67b40",
+    "expected": "bench/holdout/json-pkg.txt",
+    "expectedSha256": "822ef7ca6452205657b6288b066481ecf508bfbf43455d715cf7d3ec457561e6",
+    "tokens": 653
+  },
+  {
+    "id": "2f251d3671ea2405",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/2f251d3671ea2405.txt",
+    "promptSha256": "dab42a595338a313b9c9c49b79cb8876ed007e34858edd887ad6227b91975c37",
+    "expected": "bench/holdout-x40/metrics.tsv",
+    "expectedSha256": "b367e8d7ab00c2e3f9a63da90d6a68968bf7d29fd8d41b37f1ed3188edf1ac70",
+    "tokens": 197
+  },
+  {
+    "id": "6469fc0e14846c6e",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/6469fc0e14846c6e.txt",
+    "promptSha256": "622118362a3e0ca37681f7606cd38f59d23708252868d5bb0e2b84b64afebbd4",
+    "expected": "bench/holdout-x41/ls-real.txt",
+    "expectedSha256": "0e1c90bab677cd8efc3eff74e6ea7092797746854d086051e6c15498a219152b",
+    "tokens": 414
+  },
+  {
+    "id": "36b632d733019c65",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/36b632d733019c65.txt",
+    "promptSha256": "fbb582d89dc95e9351d74bc96cbfd6feceb537aec1608fcccd759fc6feacd380",
+    "expected": "bench/holdout-x42/df-h.txt",
+    "expectedSha256": "6a82bbf1872d768282c8ad2244235253b485f44f76d347799f6f33cab29966e8",
+    "tokens": 105
+  },
+  {
+    "id": "d3579c3b6c7b6288",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/d3579c3b6c7b6288.txt",
+    "promptSha256": "3bf571ebb3f22eaba254ccd23e92781f81f0e6dc5a882329b85bc922742632d3",
+    "expected": "bench/holdout-work/llm-answer.md",
+    "expectedSha256": "7c5c7f1929a6da13fad81a2a6f5c55106cf70105c356a03deca8c5cb15c280bf",
+    "tokens": 664
+  },
+  {
+    "id": "a755f223c7784760",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/a755f223c7784760.txt",
+    "promptSha256": "419ec5987612bf200088db71113cbfcbab34b113482444884cb10d318327f176",
+    "expected": "bench/holdout-tbl/df-h.txt",
+    "expectedSha256": "ee931228f00d4d8516ce8440ffe8e0e2f6663a4dd8a2d02b895437d7f43c1d4a",
+    "tokens": 160
+  },
+  {
+    "id": "0b17aafdef9e77d1",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/0b17aafdef9e77d1.txt",
+    "promptSha256": "1e4eebe7cd5997f4fdb6c28e9cf76120cfcfe3204a3589ffc775f5a3cf3b9eae",
+    "expected": "bench/holdout-work/email-thread.txt",
+    "expectedSha256": "fb609b06e6f995f5fd1465b86e19da67e52c75643015e2ab8ef654644ae01324",
+    "tokens": 486
+  },
+  {
+    "id": "cd65aec6e792767e",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/cd65aec6e792767e.txt",
+    "promptSha256": "c4452288e301237b6ba95032549fcd08285ca184e87fa9fd268655967cf2828c",
+    "expected": "bench/holdout-x41/du-real.txt",
+    "expectedSha256": "00646d747b2a2fab383aadc6fd9627ad01b42e9459417308a4b583274e8aace2",
+    "tokens": 266
+  },
+  {
+    "id": "724c733b67f74edc",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/724c733b67f74edc.txt",
+    "promptSha256": "6c01e1a891869dfcf63f1cd2f4cf81930f51dbf3459243681cce3d752687c496",
+    "expected": "bench/holdout-x42/lsblk.txt",
+    "expectedSha256": "6c01e1a891869dfcf63f1cd2f4cf81930f51dbf3459243681cce3d752687c496",
+    "tokens": 60
+  },
+  {
+    "id": "16e60e691a467149",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/16e60e691a467149.txt",
+    "promptSha256": "d57da79a4bfc7b0bfad09641d429f7ff139a4b354f47ddea07eed9d717e84ae6",
+    "expected": "bench/holdout-x42b/uptime-w.txt",
+    "expectedSha256": "d57da79a4bfc7b0bfad09641d429f7ff139a4b354f47ddea07eed9d717e84ae6",
+    "tokens": 80
+  },
+  {
+    "id": "d0e00aa400e61cba",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/d0e00aa400e61cba.txt",
+    "promptSha256": "0ae628e0b97e5fad80fb7864899199d9e0e0f9dc126bee48e6f5f805020673ec",
+    "expected": "bench/holdout-tbl/kubectl-get-pods.txt",
+    "expectedSha256": "165c9837bef4f6c062403b00e44c399b9abfca455ae1040e7f4803f936c6d014",
+    "tokens": 300
+  },
+  {
+    "id": "f6947d3ed17beb3b",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/f6947d3ed17beb3b.txt",
+    "promptSha256": "d814993dfddb37279091cdbb7234ad669f78c96198269961d9b1dab8054ccfea",
+    "expected": "bench/holdout/code-ts.txt",
+    "expectedSha256": "9567accc566c445b81a6c035c865aec6d7078e3bb56c62784de3f176aac8017d",
+    "tokens": 949
+  },
+  {
+    "id": "59308f16e6455594",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/59308f16e6455594.txt",
+    "promptSha256": "c6d928c92b89670fa72489d854740c0f74c94705a7d4e22b7aae04899d7e61e0",
+    "expected": "bench/holdout-x41/apt-real.txt",
+    "expectedSha256": "02cc179c781dc97439b9f122feffa7354dc7a2efce0da87db9c4f21c6cc8559b",
+    "tokens": 813
+  },
+  {
+    "id": "ac9addcb3450071d",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/ac9addcb3450071d.txt",
+    "promptSha256": "3c932c2afc749d8e2b2d384b5a65137fbf0407ef1c26b517b1b19666e896ddb8",
+    "expected": "bench/holdout-x41/node-help.txt",
+    "expectedSha256": "197c018cbe936e15fb52b81073b14b30b2f9042fe11ad806a129406a48586c3e",
+    "tokens": 846
+  },
+  {
+    "id": "d73502bf531ea3f9",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/d73502bf531ea3f9.txt",
+    "promptSha256": "2c2305698ae048cf5a496f03a8cd7f7e1d3e7ded074d8da79e6f70220dcb3553",
+    "expected": "bench/holdout-x42/findmnt.txt",
+    "expectedSha256": "cd9d8d7ba73a8762626f591c6e9acbc0d761f78356eac923f83a490ebe26ead9",
+    "tokens": 385
+  },
+  {
+    "id": "57febe7f1dafd2b9",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/57febe7f1dafd2b9.txt",
+    "promptSha256": "77cc680a88f48486b02b97dc2835ae4c64ab1a6f2435ef2c00ea787f39661dd9",
+    "expected": "bench/holdout-x40/cue-sheet.md",
+    "expectedSha256": "3a5c59381dfb07f5026cdddbd21324001024fead941f9469b4b6857ccb316cf0",
+    "tokens": 101
+  },
+  {
+    "id": "5318a682b0a67d90",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/5318a682b0a67d90.txt",
+    "promptSha256": "a49d577d1267a7c6ec90aa88764f0856a0973f362b9772870f2821cc579797b6",
+    "expected": "bench/holdout-x42/ps-ef.txt",
+    "expectedSha256": "36bd1376a952d8882b5be08d4742ea1ce1ae7aeeafb2397c261133d6431a7861",
+    "tokens": 296
+  },
+  {
+    "id": "660ceb9128e4c6fb",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/660ceb9128e4c6fb.txt",
+    "promptSha256": "480d50a6b90489efeaab184831aea7ff952afafd51653c8634b74fe1f823856e",
+    "expected": "bench/holdout-x41/df-real.txt",
+    "expectedSha256": "8bc9354fd729fcb139f6a632b82ef6b1b7625df5fe0f80a2b9e394a33cf27a08",
+    "tokens": 123
+  },
+  {
+    "id": "8716f9572ffdfb8d",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/8716f9572ffdfb8d.txt",
+    "promptSha256": "ed9795cdb6379a1fd5dbe28f61dd2e76bbb5bdf1822151c1dfb35a762688c76a",
+    "expected": "bench/holdout-x41/ps-real.txt",
+    "expectedSha256": "a52339a22f70d2d4a3503f5f1ea86b7b232710d9e1074df6aca8dc3448b59eb4",
+    "tokens": 381
+  },
+  {
+    "id": "687771a206310894",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/687771a206310894.txt",
+    "promptSha256": "9e50e78aaf195da7bc4339f857559004a60406779b5a36231694e8d0793f2aea",
+    "expected": "bench/holdout-x40/prices.csv",
+    "expectedSha256": "3508328c11635ad0816cb2c6298cef6d040a57d854bef8e942fd12ebf6d8fa22",
+    "tokens": 118
+  },
+  {
+    "id": "3d5949ca5895b896",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/3d5949ca5895b896.txt",
+    "promptSha256": "138d8ab372f7f264d29e350f5ec4252257bc6c5427da29d5da6fb2bc2009e34c",
+    "expected": "bench/holdout-tbl/psql-output.txt",
+    "expectedSha256": "e3cc5365f7c1bfae8950d915131bcf8e13192bdc62e0e981152093bf27814946",
+    "tokens": 229
+  },
+  {
+    "id": "833d80eff1dee26f",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/833d80eff1dee26f.txt",
+    "promptSha256": "421ff1bcb2e009308543bc9473726065fb545eeb662e7e6b73e3f9ae3b664dce",
+    "expected": "bench/holdout-tbl/markdown-table.md",
+    "expectedSha256": "043e61c99c48b9d1baf8f6e64d8a0d5188446be39606d0cfae15dd902586acca",
+    "tokens": 172
+  },
+  {
+    "id": "8f6d8d52fa6c0e5a",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/8f6d8d52fa6c0e5a.txt",
+    "promptSha256": "b62e84ee6cf6630198e68503804b82e1503acaa9b61c4ee410407752edb01483",
+    "expected": "bench/holdout-work/kb-article.txt",
+    "expectedSha256": "d220bfb7a912670e0217b99760f41d40f41e7fab5ceda93f552aebf5ee4744c6",
+    "tokens": 620
+  },
+  {
+    "id": "c3847616fd0ba2a1",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/c3847616fd0ba2a1.txt",
+    "promptSha256": "2b82272ac833260ce16527b49552a1cc151ad5734c3300f1d7b5bf35d16bebdf",
+    "expected": "bench/holdout-work/unified-diff.patch",
+    "expectedSha256": "ff6cc959f8d6c19505c6d1939b667a3ea3bfcf2a57a3e77d5c8ce9d255823d30",
+    "tokens": 411
+  },
+  {
+    "id": "13a29f3a5b24ef57",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/13a29f3a5b24ef57.txt",
+    "promptSha256": "0d0194b9ede575d9a4697a04563d1bb2b4f1f269c2103b2f08e95302297b6612",
+    "expected": "bench/holdout-x42b/free-m.txt",
+    "expectedSha256": "0d0194b9ede575d9a4697a04563d1bb2b4f1f269c2103b2f08e95302297b6612",
+    "tokens": 76
+  },
+  {
+    "id": "e9fd322db5171ecd",
+    "kind": "canonical",
+    "prompt": "bench/x193/native/public/e9fd322db5171ecd.txt",
+    "promptSha256": "5924677c9ce144492afb4297b8d2c037994754500a7e551cb649db65a1121181",
+    "expected": "bench/holdout-x42b/vmstat.txt",
+    "expectedSha256": "6014b6f656172eb8350b788d2fef149853fbe0869f420dc8ae72acae35690083",
+    "tokens": 144
+  },
+  {
+    "id": "a4da99ba732c1f68",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/a4da99ba732c1f68.txt",
+    "promptSha256": "3c2210d68b8233338616591d3aae7e3132a8050c34c333166e0d594281062ce7",
+    "expected": "bench/holdout-x41/ps-aux-real.txt",
+    "expectedSha256": "b54eaf4147ffa2c62b3a0e4f4f3abbe4ec81ff4b5faf086ca4d1f23a99fbd07f",
+    "tokens": 1250
+  },
+  {
+    "id": "a9584fe159043d84",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/a9584fe159043d84.txt",
+    "promptSha256": "f308eb78473fb85db4feb41ce50378faa2d5ccf31791e60022a83346798c59ad",
+    "expected": "bench/holdout-work/llm-answer.md",
+    "expectedSha256": "7c5c7f1929a6da13fad81a2a6f5c55106cf70105c356a03deca8c5cb15c280bf",
+    "tokens": 775
+  },
+  {
+    "id": "0eb478803668d83a",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/0eb478803668d83a.txt",
+    "promptSha256": "d909af7885b245f4c9665bf0fc8a1e86e63d3f13209cc0750b246e4efd54cea9",
+    "expected": "bench/holdout-work/email-thread.txt",
+    "expectedSha256": "fb609b06e6f995f5fd1465b86e19da67e52c75643015e2ab8ef654644ae01324",
+    "tokens": 600
+  },
+  {
+    "id": "47eb7240692ea6c6",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/47eb7240692ea6c6.txt",
+    "promptSha256": "d1569a6a70fbcfb42496181c488d88e6070a037a6141bc0de6b78bd755dd5239",
+    "expected": "bench/holdout/code-ts.txt",
+    "expectedSha256": "9567accc566c445b81a6c035c865aec6d7078e3bb56c62784de3f176aac8017d",
+    "tokens": 1132
+  },
+  {
+    "id": "053b354a78e10c56",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/053b354a78e10c56.txt",
+    "promptSha256": "e8d83f3ea4578b4e0174d80d63cc483f79edd9a024d2971e25e0b9d94b694d5e",
+    "expected": "bench/holdout-x41/node-help.txt",
+    "expectedSha256": "197c018cbe936e15fb52b81073b14b30b2f9042fe11ad806a129406a48586c3e",
+    "tokens": 980
+  },
+  {
+    "id": "82744bd9dd00bd1f",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/82744bd9dd00bd1f.txt",
+    "promptSha256": "3a6d7dc4dac9fd332bb45295bfc86f02c2366549dba3c949953709791682bb6f",
+    "expected": "bench/holdout-x42/findmnt.txt",
+    "expectedSha256": "cd9d8d7ba73a8762626f591c6e9acbc0d761f78356eac923f83a490ebe26ead9",
+    "tokens": 546
+  },
+  {
+    "id": "8fbf26da0a0ee640",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/8fbf26da0a0ee640.txt",
+    "promptSha256": "e2ed1a2af839fc41152c3b631459e3924ffb578e979dfd0f5d250c75bdbb5381",
+    "expected": "bench/holdout-x41/ps-real.txt",
+    "expectedSha256": "a52339a22f70d2d4a3503f5f1ea86b7b232710d9e1074df6aca8dc3448b59eb4",
+    "tokens": 550
+  },
+  {
+    "id": "51a0f2e8949cd675",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/51a0f2e8949cd675.txt",
+    "promptSha256": "fe95531441bcef52958857a7ae6f0545e15196fc7f436ef0231471fb591de280",
+    "expected": "bench/holdout-work/kb-article.txt",
+    "expectedSha256": "d220bfb7a912670e0217b99760f41d40f41e7fab5ceda93f552aebf5ee4744c6",
+    "tokens": 762
+  },
+  {
+    "id": "6a68fdc193fdc10d",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/6a68fdc193fdc10d.txt",
+    "promptSha256": "d0a6dd47b7f0af0060d564e49a466d9c5a380d97b67c3692089228556d7cb0f9",
+    "expected": "bench/holdout-work/unified-diff.patch",
+    "expectedSha256": "ff6cc959f8d6c19505c6d1939b667a3ea3bfcf2a57a3e77d5c8ce9d255823d30",
+    "tokens": 541
+  },
+  {
+    "id": "2a956a166dbdb3fb",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/2a956a166dbdb3fb.txt",
+    "promptSha256": "99eac17281fd2229dfd92f8d2582cbebc0561d1f4b4a343441fa09137d6fd509",
+    "expected": "bench/holdout-x41/ps-aux-real.txt",
+    "expectedSha256": "b54eaf4147ffa2c62b3a0e4f4f3abbe4ec81ff4b5faf086ca4d1f23a99fbd07f",
+    "tokens": 1157
+  },
+  {
+    "id": "a4943bc35af47ea3",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/a4943bc35af47ea3.txt",
+    "promptSha256": "3189948ec55781862caa22edebeb1da4f080cc1ec6b8522fa15731115cd700c5",
+    "expected": "bench/holdout-x41/ps-aux-real.txt",
+    "expectedSha256": "b54eaf4147ffa2c62b3a0e4f4f3abbe4ec81ff4b5faf086ca4d1f23a99fbd07f",
+    "tokens": 1264
+  },
+  {
+    "id": "248b3ff66cec7760",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/248b3ff66cec7760.txt",
+    "promptSha256": "79783ef96c068acd12c884acf52862bc94f15997f9ba043b83989927ba846d52",
+    "expected": "bench/holdout-work/llm-answer.md",
+    "expectedSha256": "7c5c7f1929a6da13fad81a2a6f5c55106cf70105c356a03deca8c5cb15c280bf",
+    "tokens": 776
+  },
+  {
+    "id": "d482ec5604b19dc0",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/d482ec5604b19dc0.txt",
+    "promptSha256": "7adab50ac929e913b8c8e10afb637a846f91c9eee1d457719d13fe0aef15911f",
+    "expected": "bench/holdout-work/llm-answer.md",
+    "expectedSha256": "7c5c7f1929a6da13fad81a2a6f5c55106cf70105c356a03deca8c5cb15c280bf",
+    "tokens": 772
+  },
+  {
+    "id": "a7ddeef1f91a5a18",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/a7ddeef1f91a5a18.txt",
+    "promptSha256": "f2b0ba573ef844b64371211f77ec7dbbcddbe02c45867afc61451b31fdfb487e",
+    "expected": "bench/holdout-work/email-thread.txt",
+    "expectedSha256": "fb609b06e6f995f5fd1465b86e19da67e52c75643015e2ab8ef654644ae01324",
+    "tokens": 601
+  },
+  {
+    "id": "8f0622e4ac03bd2a",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/8f0622e4ac03bd2a.txt",
+    "promptSha256": "2b6087dfcbff96efb2ddee2a4c128225c84c41b1b7b4251964c14e1c355ca4a6",
+    "expected": "bench/holdout-work/email-thread.txt",
+    "expectedSha256": "fb609b06e6f995f5fd1465b86e19da67e52c75643015e2ab8ef654644ae01324",
+    "tokens": 600
+  },
+  {
+    "id": "0fc35c72722d0295",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/0fc35c72722d0295.txt",
+    "promptSha256": "942d40b2cd06221c2d483b6a66b3b45c6f2dd6deeb192a0d3b8dfd60b7a648f4",
+    "expected": "bench/holdout/code-ts.txt",
+    "expectedSha256": "9567accc566c445b81a6c035c865aec6d7078e3bb56c62784de3f176aac8017d",
+    "tokens": 1101
+  },
+  {
+    "id": "919c3748200f24e3",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/919c3748200f24e3.txt",
+    "promptSha256": "9d2d762f554f0ad7f898139ddc05aa83757ea9e33286ccbd8aedbf8aab871408",
+    "expected": "bench/holdout/code-ts.txt",
+    "expectedSha256": "9567accc566c445b81a6c035c865aec6d7078e3bb56c62784de3f176aac8017d",
+    "tokens": 1132
+  },
+  {
+    "id": "e7682371b7037611",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/e7682371b7037611.txt",
+    "promptSha256": "72304fc400c78be5ff7d61bb7803320cb9d72e9e20db95c6f3ddb600e32b65ae",
+    "expected": "bench/holdout-x41/node-help.txt",
+    "expectedSha256": "197c018cbe936e15fb52b81073b14b30b2f9042fe11ad806a129406a48586c3e",
+    "tokens": 979
+  },
+  {
+    "id": "8e56312c64c3b2a1",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/8e56312c64c3b2a1.txt",
+    "promptSha256": "a045ac93f786e5f8bf509a1e6f92e28da77fcc0b4fe8681ec9ffe34b9e322a55",
+    "expected": "bench/holdout-x41/node-help.txt",
+    "expectedSha256": "197c018cbe936e15fb52b81073b14b30b2f9042fe11ad806a129406a48586c3e",
+    "tokens": 980
+  },
+  {
+    "id": "c1b33329c05b04d5",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/c1b33329c05b04d5.txt",
+    "promptSha256": "3abe8a7089e5b7c9f6820f05f22e1434d05dac96f4fa302a1b89565e5e05d233",
+    "expected": "bench/holdout-x42/findmnt.txt",
+    "expectedSha256": "cd9d8d7ba73a8762626f591c6e9acbc0d761f78356eac923f83a490ebe26ead9",
+    "tokens": 552
+  },
+  {
+    "id": "ca64914f11294012",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/ca64914f11294012.txt",
+    "promptSha256": "58c980ca3b17000d88e590722b1ecc3a3be98817aafc654347848130dc38033a",
+    "expected": "bench/holdout-x42/findmnt.txt",
+    "expectedSha256": "cd9d8d7ba73a8762626f591c6e9acbc0d761f78356eac923f83a490ebe26ead9",
+    "tokens": 555
+  },
+  {
+    "id": "c69b32bd829fa62d",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/c69b32bd829fa62d.txt",
+    "promptSha256": "e94e081f16f377c4ed3589cbd56e375c300e242dd01b2646fe69c9cd9472ad3a",
+    "expected": "bench/holdout-x41/ps-real.txt",
+    "expectedSha256": "a52339a22f70d2d4a3503f5f1ea86b7b232710d9e1074df6aca8dc3448b59eb4",
+    "tokens": 508
+  },
+  {
+    "id": "4c27fe0fbcdbbf69",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/4c27fe0fbcdbbf69.txt",
+    "promptSha256": "c69aedf6374d01a3806396ac2a59676a855624cb5a40ade571ed17aff2135bc4",
+    "expected": "bench/holdout-work/kb-article.txt",
+    "expectedSha256": "d220bfb7a912670e0217b99760f41d40f41e7fab5ceda93f552aebf5ee4744c6",
+    "tokens": 763
+  },
+  {
+    "id": "2626a93527a5b9fa",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/2626a93527a5b9fa.txt",
+    "promptSha256": "3958ad56d5c28fa215b7f80f1a87106d59666569c81b4be0832bfd18b30ce834",
+    "expected": "bench/holdout-work/kb-article.txt",
+    "expectedSha256": "d220bfb7a912670e0217b99760f41d40f41e7fab5ceda93f552aebf5ee4744c6",
+    "tokens": 762
+  },
+  {
+    "id": "c89fbc8037799594",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/c89fbc8037799594.txt",
+    "promptSha256": "7f05ff6669ec06216c841a243101b95f17346e887e45f35d9bdaac63eda3aa6f",
+    "expected": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+    "expectedSha256": "d2b90a30ac7225b690422d1326d6c0ca2e9011daa56e497dc5cfef320b2b706f",
+    "tokens": 3790
+  },
+  {
+    "id": "c32b94bb1440f180",
+    "kind": "auxesis",
+    "prompt": "bench/x193/native/public/c32b94bb1440f180.txt",
+    "promptSha256": "ebe6a3d253014bed6caaa6427a609b96a1049307eda181a1a7f286607b4efca3",
+    "expected": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+    "expectedSha256": "7d983eec6235630df6e85c7a5b4cfbdfc7c380c780f60774df65ba2fa1d05ca4",
+    "tokens": 1995
+  }
+]

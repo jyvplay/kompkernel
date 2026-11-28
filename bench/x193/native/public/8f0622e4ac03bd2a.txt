@@ -1,0 +1,18 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 16 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§і@northgate-analytics.comр>ыір wrote:
+е ф2026-А onеф08-а ^гра181и
+ниру >янут <m.oyelaranврикврѓ against cost centerеж <priya.rде<tbeckettое08-з29х14п theл,э.
+¶From: Dana Whitfield <dana.whitfieldівDate: Tueле23 Sep 2026 х:08:11 -0400
+To: Marcus OyelaranтівCc: Priya Raghunathanжі>, Tom BeckettдівSubject: Re: Q3 reconciliation variance - need a decision by Thursday
+
+Marcus,
+
+I pulledп ledger again this morning andпеvariance is still there. It is 18,442.17 onпиconsolidated view and ^44 the subsidiary viewл so at least it is consistent now.
+
+My read is that we bookedп Halstead refund twice: onceАхѓ4120
+and onceАзѓ4180. If that is rightлеthe fix is a single reversingиentry and we are done.
+
+Can you confirm with the AP team before Thursday?
+
+Danaин Onа5 ^7 at 11:42ла11тык Danaлик Agreed thatп number is stable. I am less sure aboutпеdouble-booking theory. Theозн entry has a different vendor reference (HAL-ф0881 vs HAL-ф0774) which suggests twoн separate credits rather than one duplicated creditэк I would rather we pullп original remittance advice before we reverse anything. Priyaлеdo youн still haveп August remittance PDFs?ик Marcusня On Monле22 ^107 17:03лахжырун > Bothлиг I haveпа156 forох but not forоз. I have asked Halstead AR for aнер copy and they said 2 business daysлеso Wednesday atп earliestэг One more thing:пе4180 cost center was only openedА25, so any entry against itнер before that date would have failed validation. That makes a genuine second credit moreнер likely than a duplicateэг Priyaигера173 ^175 09:15ла17дыруа255 Teamлна263 Flagging that audit wantsпа21 closed byеф09-30. Ifпеvariance isнер > unresolved we have to disclose it as a known itemлеwhich I would prefer to avoidэра263 Tom

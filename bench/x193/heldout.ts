@@ -1,0 +1,3 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {encode} from 'gpt-tokenizer/encoding/o200k_base';import {auxesisPlans,auxesisUndo} from '../../src/lib/omega/auxesis';
+const rows=[];let checks=0;for(const x of JSON.parse(fs.readFileSync('bench/x193/receipts/heldout-sources.json','utf8'))){const source=fs.readFileSync(x.file,'utf8'),plans=auxesisPlans(source);for(const p of plans){assert.equal(auxesisUndo(p.folded,p.width),source);assert.equal(p.tokens,encode(p.message).length);checks+=2;}rows.push({path:x.file,raw:encode(source).length,plans});console.log(x.file,plans.length,plans[0]?.tokens);}
+fs.writeFileSync('bench/x193/receipts/heldout.json',JSON.stringify({checks,rows},null,2));

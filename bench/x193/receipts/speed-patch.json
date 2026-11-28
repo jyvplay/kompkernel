@@ -1,0 +1,14 @@
+{
+  "production": false,
+  "edits": [
+    [
+      "import { fastCount } from './bpe-fast';",
+      "import { fastCount, fastChunkCount, fastReady } from './bpe-fast';"
+    ],
+    [
+      "const t = (FAST_BPE && enc === 'o200k_base' ? fastCount(c) : null) ?? API[enc].encode(c).length;",
+      "const t = (FAST_BPE && enc === 'o200k_base' && fastReady() ? fastChunkCount(c) : null) ?? API[enc].encode(c).length;"
+    ]
+  ],
+  "scope": "Skip redundant regex ONLY on known pretoken chunks >=3 units in chunkCountFast. Generic <=2 short-string branch remains unchanged. Same tokenizer, budget and search."
+}

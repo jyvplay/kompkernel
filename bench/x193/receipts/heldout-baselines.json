@@ -1,0 +1,16 @@
+[
+  {
+    "path": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+    "status": "timeout",
+    "wallSeconds": 180.054701539,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+    "status": "complete",
+    "wallSeconds": 47.147438432999934,
+    "capSeconds": 180,
+    "tokens": 1829,
+    "file": "bench/x193/receipts/heldout-baseline-1.jsonl"
+  }
+]

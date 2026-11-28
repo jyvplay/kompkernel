@@ -1,0 +1,16 @@
+# Six independent mechanism branches
+
+Early independence: every branch starts from original source bytes, with no lossy output from another branch and no cross-branch learned dictionary. AUXESIS is new code; the other five are explicitly **existing codec controls**, reused rather than renamed as inventions. `portfolio.ts` executes their current implementations on 41 sources: 681 round-trip checks/plans. `control-attacks.ts` adds 14 structure-specific positive/refusal checks. AUXESIS has its own exhaustive small-input tests, fresh-source tests, separate Python implementation and paid parent trials.
+
+| Mechanism | Construction / artifact | Established portion | Exact unresolved interface | Cheapest falsification and gap |
+|---|---|---|---|---|
+| AUXESIS adaptive phrase learning | `auxesis.ts`, `test.ts`, `independent.py` | Encoder/decoder state induction; finite byte comparisons; prior-only references | Full paid advantage, basic-chat execution, all-stack novelty | Duplicate-entry indexing / emoji cap / parent trials. Local implementation issues; native/general-gain gap remains original task |
+| MONODROMOS Euler multiset | `monodromosWalk`, portfolio receipts | Unique trail uses every directed multiplicity; ambiguous trails refuse | Paid graph economy and native uniqueness reasoning | Two return loops from a; ambiguity attack. Local graph failure, broad usefulness unproved |
+| METRIDA length-sum constraints | `metridaUndo`, portfolio receipts | Enumerates ≤256 assignments, accepts exactly one | Arithmetic choices must be unique and affordable in tokens | Two Q sites with lengths 1/2 and sum 3 yield two assignments; refusal tested. Local uniqueness vs original native gap |
+| THESI positional scatter | `thesiUndo`, portfolio receipts | Each hole assigned exactly once, explicit postings retain order | Positional metadata and model indexing cost | Duplicate position and uncovered hole refuse. Local representation overhead, not original impossibility |
+| SYMFRAZ context collation | `symfrazUndo`, portfolio receipts | Frozen-skeleton key order and one-to-one side-stream assignment | Parent compression of sorted numbers and native sorting | Hole/number arity mismatch refuses; no partially reconstructed context may enter key. Local cost/implementation gap |
+| DESMI overlap reservoir | `desmiUndo`, portfolio receipts | Explicit intervals recover exact phrases from paid ASCII pool | Pool/range cost and model slicing; greedy overlap packing not optimal | Out-of-range interval and undefined range index refuse; overlapping intervals positive test. Local packing gap, native behavior remains original task |
+
+None of the five control direct envelopes beats the canonical winner in this run. No parent-composition or native success is inferred from raw control costs. AUXESIS's paid tests separately explore primary and alternative-width representations; native packets remain NOT_RUN.
+
+The mechanism differences are operational: adaptive dictionary-state evolution, constrained graph traversal, finite arithmetic assignment, indexed scatter, frozen-context permutation and interval copying. All share deterministic inversion and full cost accounting; those common properties are not counted as new mechanisms.

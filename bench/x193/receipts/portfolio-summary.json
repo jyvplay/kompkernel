@@ -1,0 +1,1168 @@
+{
+  "checks": 681,
+  "sources": 41,
+  "rows": [
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5327,
+      "plans": 2,
+      "ms": 100.449566
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "raw": 3054,
+      "best": 3171,
+      "plans": 1,
+      "ms": 21.093042000000025
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42/dpkg-l.txt",
+      "raw": 1000,
+      "best": 1156,
+      "plans": 1,
+      "ms": 14.094965000000002
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout/json-pkg.txt",
+      "raw": 1152,
+      "best": 1404,
+      "plans": 4,
+      "ms": 79.12647800000002
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/ls-real.txt",
+      "raw": 1034,
+      "best": 1267,
+      "plans": 5,
+      "ms": 33.90777800000001
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42/df-h.txt",
+      "raw": 140,
+      "best": 246,
+      "plans": 1,
+      "ms": 8.636926000000017
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-work/llm-answer.md",
+      "raw": 733,
+      "best": 895,
+      "plans": 6,
+      "ms": 72.22575199999994
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-work/email-thread.txt",
+      "raw": 629,
+      "best": 760,
+      "plans": 6,
+      "ms": 23.376796000000013
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/du-real.txt",
+      "raw": 458,
+      "best": 564,
+      "plans": 1,
+      "ms": 1.406033999999977
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42/lsblk.txt",
+      "raw": 60,
+      "best": 242,
+      "plans": 1,
+      "ms": 0.563607999999931
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42b/uptime-w.txt",
+      "raw": 80,
+      "best": 195,
+      "plans": 1,
+      "ms": 0.45825999999999567
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout/code-ts.txt",
+      "raw": 1422,
+      "best": 1594,
+      "plans": 8,
+      "ms": 69.35703799999999
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/apt-real.txt",
+      "raw": 2739,
+      "best": 7603,
+      "plans": 1,
+      "ms": 31.545753999999988
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/node-help.txt",
+      "raw": 1099,
+      "best": 1249,
+      "plans": 7,
+      "ms": 103.78228999999999
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "raw": 787,
+      "best": 885,
+      "plans": 1,
+      "ms": 11.859771999999907
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42/ps-ef.txt",
+      "raw": 1144,
+      "best": 1250,
+      "plans": 1,
+      "ms": 10.35794999999996
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/df-real.txt",
+      "raw": 158,
+      "best": 288,
+      "plans": 1,
+      "ms": 0.5423480000000609
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "raw": 1106,
+      "best": 1242,
+      "plans": 1,
+      "ms": 2.5393629999999803
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-tbl/psql-output.txt",
+      "raw": 675,
+      "best": 757,
+      "plans": 1,
+      "ms": 1.1449139999999716
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-work/kb-article.txt",
+      "raw": 656,
+      "best": 823,
+      "plans": 4,
+      "ms": 56.09767599999998
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "raw": 578,
+      "best": 858,
+      "plans": 5,
+      "ms": 30.606224999999995
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42b/free-m.txt",
+      "raw": 76,
+      "best": 200,
+      "plans": 1,
+      "ms": 0.9439469999999801
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/holdout-x42b/vmstat.txt",
+      "raw": 229,
+      "best": 411,
+      "plans": 1,
+      "ms": 0.9238830000001599
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x179/fixtures/python_cpython-classes.rst",
+      "raw": 8632,
+      "best": 9232,
+      "plans": 3,
+      "ms": 116.73485000000005
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md",
+      "raw": 6604,
+      "best": 6724,
+      "plans": 6,
+      "ms": 222.29549499999985
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x179/fixtures/kubernetes_website-debug-service.md",
+      "raw": 6704,
+      "best": 6998,
+      "plans": 7,
+      "ms": 178.158408
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x181/fixtures/python_cpython-errors.rst",
+      "raw": 5790,
+      "best": 6385,
+      "plans": 7,
+      "ms": 145.81985699999996
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc",
+      "raw": 1480,
+      "best": 2105,
+      "plans": 4,
+      "ms": 48.360235999999986
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x184/fixtures/git_git-git-restore.adoc",
+      "raw": 1869,
+      "best": 1988,
+      "plans": 6,
+      "ms": 108.62129400000003
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md",
+      "raw": 7107,
+      "best": 7217,
+      "plans": 3,
+      "ms": 62.56248299999993
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x191/fixtures/git_git-gitcredentials.adoc",
+      "raw": 2595,
+      "best": 2857,
+      "plans": 5,
+      "ms": 72.71713900000009
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x191/fixtures/rust-lang_book-ch05-01-defining-structs.md",
+      "raw": 3450,
+      "best": 3639,
+      "plans": 6,
+      "ms": 152.94876699999986
+    },
+    {
+      "family": "Euler edge multiset",
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "raw": 2513,
+      "best": 2863,
+      "plans": 3,
+      "ms": 85.28225199999997
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5198,
+      "plans": 10,
+      "ms": 448.07789
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "raw": 3054,
+      "best": 3137,
+      "plans": 11,
+      "ms": 33.42000000000007
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout/json-pkg.txt",
+      "raw": 1152,
+      "best": 1270,
+      "plans": 11,
+      "ms": 18.721874999999727
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x40/metrics.tsv",
+      "raw": 811,
+      "best": 915,
+      "plans": 9,
+      "ms": 12.075996000000032
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/ls-real.txt",
+      "raw": 1034,
+      "best": 1116,
+      "plans": 11,
+      "ms": 9.427718000000368
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x42/df-h.txt",
+      "raw": 140,
+      "best": 226,
+      "plans": 5,
+      "ms": 0.9850200000000768
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-work/llm-answer.md",
+      "raw": 733,
+      "best": 826,
+      "plans": 11,
+      "ms": 21.025764000000436
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-tbl/df-h.txt",
+      "raw": 570,
+      "best": 668,
+      "plans": 10,
+      "ms": 12.222446000000218
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-work/email-thread.txt",
+      "raw": 629,
+      "best": 720,
+      "plans": 10,
+      "ms": 14.905843000000004
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/du-real.txt",
+      "raw": 458,
+      "best": 564,
+      "plans": 11,
+      "ms": 30.300032999999985
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-tbl/kubectl-get-pods.txt",
+      "raw": 1006,
+      "best": 1143,
+      "plans": 11,
+      "ms": 17.790742000000137
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout/code-ts.txt",
+      "raw": 1422,
+      "best": 1536,
+      "plans": 11,
+      "ms": 23.723533000000316
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/node-help.txt",
+      "raw": 1099,
+      "best": 1250,
+      "plans": 11,
+      "ms": 24.291329000000133
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "raw": 787,
+      "best": 876,
+      "plans": 11,
+      "ms": 16.094539999999597
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x40/cue-sheet.md",
+      "raw": 513,
+      "best": 676,
+      "plans": 1,
+      "ms": 0.6543069999997897
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x42/ps-ef.txt",
+      "raw": 1144,
+      "best": 1234,
+      "plans": 10,
+      "ms": 7.005310999999892
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/df-real.txt",
+      "raw": 158,
+      "best": 244,
+      "plans": 5,
+      "ms": 1.2225399999997535
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "raw": 1106,
+      "best": 1198,
+      "plans": 11,
+      "ms": 8.547778000000108
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-tbl/psql-output.txt",
+      "raw": 675,
+      "best": 802,
+      "plans": 6,
+      "ms": 2.706174999999803
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-work/kb-article.txt",
+      "raw": 656,
+      "best": 763,
+      "plans": 11,
+      "ms": 18.111175000000003
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "raw": 578,
+      "best": 664,
+      "plans": 11,
+      "ms": 5.234382000000096
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md",
+      "raw": 6604,
+      "best": 6942,
+      "plans": 11,
+      "ms": 210.83383099999992
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/x179/fixtures/kubernetes_website-debug-service.md",
+      "raw": 6704,
+      "best": 6974,
+      "plans": 9,
+      "ms": 111.23673699999972
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc",
+      "raw": 1480,
+      "best": 1621,
+      "plans": 11,
+      "ms": 41.90099800000007
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md",
+      "raw": 7107,
+      "best": 7444,
+      "plans": 11,
+      "ms": 213.45055700000012
+    },
+    {
+      "family": "length-sum constraint",
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "raw": 2513,
+      "best": 2626,
+      "plans": 11,
+      "ms": 46.14896699999963
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5005,
+      "plans": 4,
+      "ms": 26.75428899999997
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "raw": 3054,
+      "best": 3382,
+      "plans": 2,
+      "ms": 6.430667000000085
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x42/dpkg-l.txt",
+      "raw": 1000,
+      "best": 1064,
+      "plans": 4,
+      "ms": 4.93313500000022
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x40/metrics.tsv",
+      "raw": 811,
+      "best": 893,
+      "plans": 1,
+      "ms": 0.5353259999997135
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/ls-real.txt",
+      "raw": 1034,
+      "best": 1044,
+      "plans": 4,
+      "ms": 3.292721000000256
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x42/df-h.txt",
+      "raw": 140,
+      "best": 208,
+      "plans": 1,
+      "ms": 0.2352339999997639
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-work/llm-answer.md",
+      "raw": 733,
+      "best": 808,
+      "plans": 3,
+      "ms": 3.365027999999711
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-tbl/df-h.txt",
+      "raw": 570,
+      "best": 605,
+      "plans": 1,
+      "ms": 0.4396630000001096
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-work/email-thread.txt",
+      "raw": 629,
+      "best": 695,
+      "plans": 4,
+      "ms": 2.499760000000151
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/du-real.txt",
+      "raw": 458,
+      "best": 552,
+      "plans": 3,
+      "ms": 2.2305049999999937
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-tbl/kubectl-get-pods.txt",
+      "raw": 1006,
+      "best": 1076,
+      "plans": 2,
+      "ms": 0.989357999999811
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout/code-ts.txt",
+      "raw": 1422,
+      "best": 1577,
+      "plans": 4,
+      "ms": 5.453391999999894
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/apt-real.txt",
+      "raw": 2739,
+      "best": 2780,
+      "plans": 4,
+      "ms": 8.684811000000082
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/node-help.txt",
+      "raw": 1099,
+      "best": 1199,
+      "plans": 4,
+      "ms": 6.4155720000003384
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "raw": 787,
+      "best": 795,
+      "plans": 4,
+      "ms": 12.016709999999875
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x40/cue-sheet.md",
+      "raw": 513,
+      "best": 583,
+      "plans": 1,
+      "ms": 0.35258199999998396
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x42/ps-ef.txt",
+      "raw": 1144,
+      "best": 1249,
+      "plans": 2,
+      "ms": 1.3410249999997177
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/df-real.txt",
+      "raw": 158,
+      "best": 226,
+      "plans": 1,
+      "ms": 0.19621299999971598
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "raw": 1106,
+      "best": 1277,
+      "plans": 2,
+      "ms": 1.5325560000001133
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-tbl/psql-output.txt",
+      "raw": 675,
+      "best": 772,
+      "plans": 1,
+      "ms": 0.5896529999999984
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-work/kb-article.txt",
+      "raw": 656,
+      "best": 787,
+      "plans": 4,
+      "ms": 2.6653329999999187
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "raw": 578,
+      "best": 644,
+      "plans": 3,
+      "ms": 1.467373999999836
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x179/fixtures/python_cpython-classes.rst",
+      "raw": 8632,
+      "best": 9690,
+      "plans": 4,
+      "ms": 92.69539899999972
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md",
+      "raw": 6604,
+      "best": 7212,
+      "plans": 4,
+      "ms": 81.9896590000003
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x179/fixtures/kubernetes_website-debug-service.md",
+      "raw": 6704,
+      "best": 7008,
+      "plans": 4,
+      "ms": 66.10215000000017
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc",
+      "raw": 1480,
+      "best": 1572,
+      "plans": 3,
+      "ms": 5.032556000000113
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x182/fixtures/gitworkflows.adoc",
+      "raw": 3838,
+      "best": 4067,
+      "plans": 4,
+      "ms": 29.211539999999786
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x184/fixtures/git_git-git-restore.adoc",
+      "raw": 1869,
+      "best": 1987,
+      "plans": 4,
+      "ms": 23.221654999999373
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md",
+      "raw": 7107,
+      "best": 8360,
+      "plans": 4,
+      "ms": 83.77044399999977
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x191/fixtures/git_git-gitcredentials.adoc",
+      "raw": 2595,
+      "best": 2943,
+      "plans": 4,
+      "ms": 31.697603000000527
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+      "raw": 4526,
+      "best": 5181,
+      "plans": 4,
+      "ms": 25.499014999999417
+    },
+    {
+      "family": "positional scatter",
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "raw": 2513,
+      "best": 2893,
+      "plans": 4,
+      "ms": 17.70530400000007
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5457,
+      "plans": 6,
+      "ms": 54.96483799999987
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "raw": 3054,
+      "best": 3179,
+      "plans": 6,
+      "ms": 30.260340999999244
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout/json-pkg.txt",
+      "raw": 1152,
+      "best": 1431,
+      "plans": 3,
+      "ms": 15.484926999999516
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x40/metrics.tsv",
+      "raw": 811,
+      "best": 906,
+      "plans": 6,
+      "ms": 4.51155800000015
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/ls-real.txt",
+      "raw": 1034,
+      "best": 1153,
+      "plans": 6,
+      "ms": 18.146397999999863
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42/df-h.txt",
+      "raw": 140,
+      "best": 238,
+      "plans": 3,
+      "ms": 0.5877700000000914
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-work/llm-answer.md",
+      "raw": 733,
+      "best": 862,
+      "plans": 3,
+      "ms": 12.979349999999613
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-tbl/df-h.txt",
+      "raw": 570,
+      "best": 856,
+      "plans": 3,
+      "ms": 1.9490960000002815
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-work/email-thread.txt",
+      "raw": 629,
+      "best": 718,
+      "plans": 6,
+      "ms": 4.005229000000327
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/du-real.txt",
+      "raw": 458,
+      "best": 609,
+      "plans": 6,
+      "ms": 8.414071000000149
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42/lsblk.txt",
+      "raw": 60,
+      "best": 148,
+      "plans": 3,
+      "ms": 0.4347490000000107
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42b/uptime-w.txt",
+      "raw": 80,
+      "best": 175,
+      "plans": 3,
+      "ms": 7.609174000000166
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-tbl/kubectl-get-pods.txt",
+      "raw": 1006,
+      "best": 1121,
+      "plans": 6,
+      "ms": 14.246511000000282
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout/code-ts.txt",
+      "raw": 1422,
+      "best": 1542,
+      "plans": 3,
+      "ms": 4.520682000000306
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/node-help.txt",
+      "raw": 1099,
+      "best": 1198,
+      "plans": 3,
+      "ms": 4.986992999999529
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "raw": 787,
+      "best": 869,
+      "plans": 6,
+      "ms": 13.425207000000228
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x40/cue-sheet.md",
+      "raw": 513,
+      "best": 836,
+      "plans": 3,
+      "ms": 1.4761379999999917
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42/ps-ef.txt",
+      "raw": 1144,
+      "best": 1669,
+      "plans": 3,
+      "ms": 4.208807999999408
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/df-real.txt",
+      "raw": 158,
+      "best": 266,
+      "plans": 3,
+      "ms": 0.5791300000000774
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "raw": 1106,
+      "best": 1182,
+      "plans": 6,
+      "ms": 6.819711000000098
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x40/prices.csv",
+      "raw": 582,
+      "best": 683,
+      "plans": 6,
+      "ms": 3.3626789999998437
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-tbl/psql-output.txt",
+      "raw": 675,
+      "best": 818,
+      "plans": 6,
+      "ms": 3.585001999999804
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-tbl/markdown-table.md",
+      "raw": 330,
+      "best": 495,
+      "plans": 3,
+      "ms": 1.3499119999996765
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-work/kb-article.txt",
+      "raw": 656,
+      "best": 730,
+      "plans": 3,
+      "ms": 3.2699949999996534
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "raw": 578,
+      "best": 671,
+      "plans": 6,
+      "ms": 3.6269389999997657
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42b/free-m.txt",
+      "raw": 76,
+      "best": 152,
+      "plans": 6,
+      "ms": 0.69102600000042
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/holdout-x42b/vmstat.txt",
+      "raw": 229,
+      "best": 310,
+      "plans": 6,
+      "ms": 1.3990180000000692
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md",
+      "raw": 6604,
+      "best": 6875,
+      "plans": 3,
+      "ms": 29.587604999999712
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/x179/fixtures/kubernetes_website-debug-service.md",
+      "raw": 6704,
+      "best": 6911,
+      "plans": 6,
+      "ms": 63.33966199999941
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc",
+      "raw": 1480,
+      "best": 1659,
+      "plans": 6,
+      "ms": 16.054070000000138
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md",
+      "raw": 7107,
+      "best": 7411,
+      "plans": 3,
+      "ms": 67.72108200000002
+    },
+    {
+      "family": "context-sorted numeric stream",
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "raw": 2513,
+      "best": 2697,
+      "plans": 3,
+      "ms": 34.01071899999988
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5091,
+      "plans": 4,
+      "ms": 71.56560700000045
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "raw": 3054,
+      "best": 3159,
+      "plans": 5,
+      "ms": 18.46882800000003
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout/json-pkg.txt",
+      "raw": 1152,
+      "best": 1433,
+      "plans": 3,
+      "ms": 7.7058289999995395
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/ls-real.txt",
+      "raw": 1034,
+      "best": 1039,
+      "plans": 2,
+      "ms": 2.665863000000172
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-work/llm-answer.md",
+      "raw": 733,
+      "best": 869,
+      "plans": 3,
+      "ms": 6.857231999999385
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-work/email-thread.txt",
+      "raw": 629,
+      "best": 742,
+      "plans": 4,
+      "ms": 4.790764000000308
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/du-real.txt",
+      "raw": 458,
+      "best": 611,
+      "plans": 1,
+      "ms": 2.1531690000001618
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-tbl/kubectl-get-pods.txt",
+      "raw": 1006,
+      "best": 1122,
+      "plans": 1,
+      "ms": 0.7119910000001255
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout/code-ts.txt",
+      "raw": 1422,
+      "best": 1686,
+      "plans": 6,
+      "ms": 41.60330200000044
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/node-help.txt",
+      "raw": 1099,
+      "best": 1208,
+      "plans": 4,
+      "ms": 17.519677999999658
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "raw": 787,
+      "best": 858,
+      "plans": 3,
+      "ms": 16.238730000000032
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x42/ps-ef.txt",
+      "raw": 1144,
+      "best": 1254,
+      "plans": 3,
+      "ms": 3.3785989999996673
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "raw": 1106,
+      "best": 1211,
+      "plans": 4,
+      "ms": 7.159080000000358
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-work/kb-article.txt",
+      "raw": 656,
+      "best": 766,
+      "plans": 3,
+      "ms": 3.5866359999999986
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "raw": 578,
+      "best": 702,
+      "plans": 4,
+      "ms": 5.860233999999764
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md",
+      "raw": 6604,
+      "best": 7057,
+      "plans": 5,
+      "ms": 104.67693000000054
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/x179/fixtures/kubernetes_website-debug-service.md",
+      "raw": 6704,
+      "best": 7057,
+      "plans": 5,
+      "ms": 93.0224419999995
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc",
+      "raw": 1480,
+      "best": 1605,
+      "plans": 6,
+      "ms": 18.292207000000417
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md",
+      "raw": 7107,
+      "best": 7561,
+      "plans": 6,
+      "ms": 113.6047180000005
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "raw": 2513,
+      "best": 2758,
+      "plans": 5,
+      "ms": 35.88479499999994
+    }
+  ],
+  "rawWins": [
+    {
+      "family": "positional scatter",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5005,
+      "plans": 4,
+      "ms": 26.75428899999997
+    },
+    {
+      "family": "overlap reservoir",
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "raw": 5194,
+      "best": 5091,
+      "plans": 4,
+      "ms": 71.56560700000045
+    }
+  ]
+}

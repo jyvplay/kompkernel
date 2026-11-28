@@ -1,0 +1,9 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 16 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§т]
+    мт ю ^ію178 [ьіkи [kworkerр:би/u4рдм ніrcuо0к о.п       05рш
+     у_percpu_wqы1өdэрыH-kblockөв/lib/systemө/systemөероH-events_highpriа/ыя/осьsoftirqөхіcpuhpльworkerә2¶# sourceр ps -eo pid,user,pcpu,pmem,etime,args --sort=-pcpu (real)
+    PID USER     %CPU %MEM     ELAPSED COMMAND
+   ы553 user      ы04 15.7       оәр59 node /tmp/_run_ы539.mjs
+   ы229 root     к4 ^53п40 /usr/bin/envd
+    294 root     кою73п49б3-ext4-rsv-conversionм14 root     ^75коп50 [rcu_preemptмә1 root    ^93 ^95     ^101иаро-mmуды root   ^112кә     ^118 /sbin/initш40 root ю129 ^114    ^81иаэм63 root ^144 ^146 ю149бә-events_unboundм24 ^157 ^159 ^118бы-events_unboundд9 ^168 ^118бо-flush-254рот284 ^157кы    ^160 в-journalөш67 ^168 ^149ияэм19іmigrationат252 ^197 [jbd2/vda-8мәосат306 systemd+ ^75 ^131 ю189 в-networkөш13сят320 _chrony ^113 ^221 /usr/sbin/chronyd -F ыш16ляры-eventsдәьthreadөд3н_gpд4н_par_gpд5іslub_flushwqд6іnetnsд8ляем10іmmумыын_tasks_kthreadмыән_tasks_trace_kthreadм15іmigrationям17хям18хам22лаем25ьdevtmpfsм26іinet_frag_wqм27ьauditөм28лары-mmум29ьhungtaskөм30іoom_reaperм31іwriteback]

@@ -12314,3 +12314,44 @@ Whole-stack fixed-encoding short-cache dispatch experiment rejected: 24 identica
 wires, CPU B/A 1.011802, wall 1.012666. Production remains unwired and unchanged.
 Full spec, six-method portfolio, new-site research and scoped proof-source audit:
 `bench/x192/{README,model,portfolio,novelty,research}.md`. No breakthrough claim.
+
+## X193 — AUXESIS (implicit adjacent-phrase dictionary learning), experimental
+
+AUXESIS (`src/lib/omega/auxesis.ts`) learns a dictionary from consecutive decoded
+phrases rather than transmitting explicit definitions: literal space-delimited
+fields seed the state; `^N` emits prior dictionary phrase N; then previous+current
+phrases become a new entry if within declared caps. Duplicates count, references
+resolve before learning, and empty fields preserve repeated spaces exactly.
+This has classical LZMW/Miller–Wegman ancestry, not a new mathematical primitive.
+Recent citation: Köppl, *Substring Compression Variations and LZ78-Derivates*,
+2024 preprint https://arxiv.org/abs/2409.14649 / Information Systems 2025,
+DOI 10.1016/j.is.2025.102553. Its integer-alphabet longest-prefix/linear-time
+results do not apply automatically to this bounded BPE-gain variant.
+
+Eight configurations: width 2/4/8/16 × minimum local savings 0/1. Parsing is
+**greedy local** maximum token saving; full-message configuration enumeration is
+non-greedy but not globally optimal. Source/output ≤50,000 UTF-16 units and
+10,000 fields; dictionary ≤1024 entries, each ≤16 fields/2048 UTF-16 units.
+Encoder bound O(E D w) field comparisons per configuration plus bounded-size
+exact-tokenizer calls; decoder O(Ew + output units). Deterministic work caps,
+not an internal CPU deadline; paid subprocesses have 180-second wall caps.
+The repaired key explicitly names UTF-16 units; emoji boundary attacks and all
+affected test/paid gates were rerun. Full proof argument: `bench/x193/model.md`.
+
+Final evidence: 8,223 JS checks on 39 discovery sources/220 plans; two fresh full
+sources add 16 plans/32 checks. Separate Python 4,145 checks. Paid parent: 27 jobs,
+26 exact completions/one timeout; **zero canonical wins**. Fresh Rust comparison
+1995 vs parent 1829 loses; Git parent baseline timed out. Python parent+codec:
+24 exact/two unsupported layouts; canonical 23 exact/six unsupported, no observed
+mismatch. 55 frozen native prompts prepared; **native NOT_RUN**. All-stack
+novelty NOT_ESTABLISHED. Codec remains unwired.
+
+Fresh canonical replay: **29 identical wires / 11,962 tokens**. Category totals:
+prose 1770, ops/tabular 8078, code/struct 2013, other 101. Local absolute saving
+leaders: email 486, ls-l 1310, JSON 653, cue 101; ops relative leader prices 118.
+These are finite-corpus leaders, not universal optima; full list in
+`bench/x193/receipts/leaders.json`. Whole-stack known-chunk dispatch speed probe
+rejected: 24 identical wires, CPU B/A 0.993406, wall 0.992356, lane regressions;
+no significant speed gain or production patch. Eight final validation commands
+passed, including TypeScript and Vite. Research, six independent mechanism
+branches and unresolved interfaces: `bench/x193/{README,model,portfolio,novelty,research}.md`.

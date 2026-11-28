@@ -1,0 +1,1 @@
+{"checks":31084,"scope":"Known-chunk dispatch versus generic short strings; whitespace resegmentation, lone surrogates, both encodings and cache clears"}

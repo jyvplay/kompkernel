@@ -1,0 +1,8 @@
+{
+  "checks": 4145,
+  "coreChecks": 4129,
+  "freshChecks": 16,
+  "malformedRejected": 16,
+  "native": "NOT_RUN",
+  "independentPersonnel": false
+}

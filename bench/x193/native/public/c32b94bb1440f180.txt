@@ -1,0 +1,55 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 4 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§ڕlistings/ch04-understanding-ownership۱ڕ/no-listing-ک}}
+```
+
+چ/src/main.rsڼچ:hereکل,، file-name="src/main.rs۲:
+
+<Listing،">
+
+ېک</Listing>
+
+ن `ا`ذنsاڻ/output.txtکړ 4-6؛ing-04-06ه
+گهاي theأل weة ^شHere’sة435ِينprintln!څ-dangling-referenceەStringائن&عهtheډ intoهاcalculate_lengthخة44ك aظهtoب itسب’sصة119ژ don’tڌ۱12-immutable-and-mutable-not-allowedَه{{#rustdoc_includeق ../ڈ```rustَق۱۰```rustلignoreلdoes_not_compileَقٓ:
+
+ڈی.ږ۱10-multiple-mut-not-allowedےs1اطة20آنrضLet’s١چ:hereېد referenceت toج ofو thatر isم valueف dataز inہ andح.
+
+ۇ withغ codeى you¶## Referencesہ Borrowing
+
+The issueۇي tuple codeز Listing 4-5رو we haveت returnيگەتي calling function so ^14 can still useينە afterع callتنcalculate_lengthال because ^29 was movedډای Insteadأ can provideكدطنەم.
+Aدر like a pointer inوس an address ^41 followت accessعف stored atو address;وفر owned by some other variableیهUnlike a pointerلخر guaranteedت pointتك validمجكهparticular type forي lifeجودحHere is howى would define and useكنcalculate_lengthا functionو hasكهreferenceت an object as a parameter insteadج taking ownership ofيم۲ڈ07-referenceچ:allېFirst, noticeو all ^7 ^9 the variable declaration andيهfunction returnمر goneی Secondل note ^14 passئےډاہلز its definitionأ takeئە rather thanگەی These ampersands represent referencesلہ they allowىت referتهsomeمۇout ^117 ofبی Figureړ depicts this conceptح<img alt="Three tables: the table for s contains only ^52ط tableهfor s1. Theة177 s1 containsي stack data for s1 and pointsتيهstring data onي heap." src="img/trpl04-06.svg" class="center" />
+
+<span class="caption">Figureړ: A diagramجئەذ pointing atگەنے</span>
+
+> Note: The opposite of referencing by usingئا is _dereferencing_, whichره> accomplished ^6 dereference operatorلن*`. We’ll see some uses ofيه> dereference operator in Chapter 8 and discuss detailsج dereferencingزه> Chapter 15حض take a closer look atي function call hereٓ07-referenceڼTheئے syntax lets us createخو _refers_طة86 اےهbut does not ownبی Becauseيدة273 own itليم it pointsظ will not be dropped when ^278 stops being usedحLikewiseلي signatureص function usesئات indicateوي typeجع parameterذر aدی ض add some explanatory annotationsٓ08-reference-with-annotationsڼThe scope in which ^129 ^309 validري same as any functionهparameter’s scopeل but ^283 pointedت by ^278 is not droppedهwhenذة293 usedل becauseذ doesn’t have ownershipی When functionsهhave references as parameters ^115 the actual valuesأ won’t needتهreturnيمs in orderت give back ownershipل because we never hadهownershipحWe callي actionج creatingخ _borrowing_. Asز real lifeل ifكهperson owns somethingلى can borrowب from themی Whenى’re doneلى haveظ giveب backی Youژ ownبحSo, what happens if we try to modify something we’re borrowing? TryيغزهListingړی Spoiler alert: It doesn’t work!
+
+<Listing number="4-6"،" caption="Attempting ^412 a borrowedم">
+
+۰ڕ/list؛چېHere’s the error:
+
+```console
+{{#includeقڕ/list؛ڻJust as variables are immutable by defaultل so are referencesی We’re notهallowed ^412 something ^15خت.
+
+### Mutable References
+
+We can fix ^418 from Listingړت allow us ^430 borrowedمهwith just a few small tweaks that useل insteadلك _mutable reference_۲ڈ09-fixes-list؛چېFirstأ changeذت beنmutای Thenأ create a mutableدۇها&mut sا where we ^374 اchangeا function and update ^257 signatureظ accept ^490 referenceۇنsome_string: &mut Stringای This makesبهvery clear ^304 ^498 will mutate ^283 it borrowsحMutable references have one big restriction: Ifى have ^505تهaملة389 have no other referencesتومی Thisغوهattemptsت create two mutable ^537ذ will fail۲۰ږ١شقږڻThis error saysو thisغر invalid ^370 cannot borrowذ asهmutable more than once at a timeی The first mutable borrowرزآ1اہ mustهlast untilس used inِال but betweenي creationجوهmutableد and its usageأ tried ^544 another mutableدهinآ2او borrows ^326 data asآ1`.
+
+The restriction preventing multiple ^547 ^608 atيهsame time allows for mutation butز a very controlled fashionی It’s somethingهthat new Rustaceans struggleۇ because most languages letى mutateهwheneverى’d likeی The benefitج having this restriction ^13 Rust canهpreventف races at compile timeی A _data race_ is similar ^83 raceهcondition and happens when these three behaviors occur:
+
+- Two or more pointers access ^615 ^326 timeیه- At least oneص pointers is being used to writeطفیه- There’s no mechanism ^682 to synchronize accessطفحData races cause undefined behavior and can be difficultت diagnose and fixهwhenى’re trying to track them down at runtime; Rust prevents this problem byهrefusingت compileغۇف races!
+
+As alwaysلة41 use curly brackets ^544 a new scopeل allowing forهmultiple mutable referencesل just not _simultaneous_ onesٓ11-muts-in-separate-scopesڼRust enforces a similar rule for combining mutable and immutable referencesیهThis code results in an error:
+
+۰ڌڼشقڌڻWhew! We _also_ cannot ^529 while ^15 an immutable oneظة326محUsersجة768 referenceژ expect ^283 to suddenly change outهfrom under them! Howeverل multiple immutable references are allowed because noهone who is just readingيف hasي abilityتكffect anyone else’s
+readingصفحNoteوك reference’s scope starts from whereبر introduced and continuesهthroughي last timeوة49 usedی For instanceلة559 willهcompile because ^820 usageصة787 ^578ِ`,
+beforeية491 is introducedٓ13-reference-scope-endsڼThe scopes ^833 ^580آ2` end afterِاهwhere they are last usedل which is before ^838آ3ارهcreated. These scopesژ overlapل so ^559 is allowed: The compiler canهtell ^304 ^49 no longer ^682 ^571 point beforeي endجع scopeحEven though borrowing errors may be frustrating at timesل rememberوسع Rust compiler pointing out a potential bug early (at compile time ratherهthan at runtime) and showingى exactly where the problemری Thenلىژهhaveة711 down why your data isn’t whatى thought it wasح### Dangling References
+
+In languagesۇ pointersلس easyت erroneously ^489 _danglingهpointer_—a pointerودs a location in memoryو may have beenهgivenت someone else—by freeing some memory while preserving ^52 toوهmemoryی In Rustل by contrastلي compiler guarantees ^941 willهnever be dangling references: ^527 haveخت some dataليهcompiler will ensure ^304فة287 go out of scope beforeيهreferenceطف doesحض ^411 ^489 danglingدت see how ^717 themۇكهcompile-time error۲۰۱14څچېشق۱14څڻThis error message refers ^83 feature we haven’t covered yet: lifetimesی We’ll
+discuss lifetimes in detail ^241 10. Butل ifى disregardي partsهabout lifetimesلي message does containي keyت why ^864 a problem:
+
+```textهthis function's return type contains ^431مل but there is noمهforبة484 borrowed fromگا`
+
+ضة252 ^254 at exactly what’s happening at each stage of ourهاdangleاغ۲۰۱15څ-annotated١Because ^309 created insideنdangleال when ^418جنdangleار finishedله`s` will be deallocatedی Butة599 ^17 ^976بی That meansهthisد would be pointing ^109 invalidنەی That’s no good! Rustهwon’t let us do thisحThe solution hereرة17 ^29 directlyٓ16-no-dangleڼThis works without any problemsی Ownershipر moved outلہ nothingرهdeallocatedح### The Rulesج Referencesههض recap what we’ve discussed about references:
+
+- At any given timeلة533 _either_ one ^491 _or_ any
+  numberج immutable referencesیه- References must always be validحNextأ’ll ^255 a different kindجد: slicesیه

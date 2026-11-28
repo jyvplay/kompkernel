@@ -1,0 +1,4 @@
+{
+  "checks": 14,
+  "scope": "Structure-specific ambiguous trail, ambiguous sum, duplicate/scattered postings, side-stream arity, interval bounds and overlap"
+}

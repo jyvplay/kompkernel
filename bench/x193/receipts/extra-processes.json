@@ -1,0 +1,138 @@
+[
+  {
+    "path": "bench/holdout-x41/ps-aux-real.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-10.json",
+    "status": "complete",
+    "wallSeconds": 49.868571471999985,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-aux-real.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-11.json",
+    "status": "complete",
+    "wallSeconds": 50.98576996700001,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-12.json",
+    "status": "complete",
+    "wallSeconds": 13.064558861999899,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-13.json",
+    "status": "complete",
+    "wallSeconds": 14.381510313000035,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-14.json",
+    "status": "complete",
+    "wallSeconds": 11.45914209600005,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-15.json",
+    "status": "complete",
+    "wallSeconds": 11.146246725000083,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout/code-ts.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-17.json",
+    "status": "complete",
+    "wallSeconds": 32.698122856000055,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout/code-ts.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-16.json",
+    "status": "complete",
+    "wallSeconds": 38.30978374899985,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-18.json",
+    "status": "complete",
+    "wallSeconds": 24.06684819299994,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-19.json",
+    "status": "complete",
+    "wallSeconds": 24.31843241499996,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-20.json",
+    "status": "complete",
+    "wallSeconds": 21.077021653999964,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-21.json",
+    "status": "complete",
+    "wallSeconds": 21.170045859000084,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-23.json",
+    "status": "complete",
+    "wallSeconds": 8.159282068000039,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-22.json",
+    "status": "complete",
+    "wallSeconds": 17.891013509000004,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "alternative-width",
+    "output": "bench/x193/receipts/paid-24.json",
+    "status": "complete",
+    "wallSeconds": 8.057664393000096,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+    "mode": "fresh-source",
+    "output": "bench/x193/receipts/paid-26.json",
+    "status": "complete",
+    "wallSeconds": 35.72002358300006,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+    "mode": "fresh-source",
+    "output": "bench/x193/receipts/paid-25.json",
+    "status": "complete",
+    "wallSeconds": 166.56869601900007,
+    "capSeconds": 180
+  }
+]
