@@ -1,0 +1,5 @@
+{
+  "checks": 1824,
+  "kernel": "NOT_RUN",
+  "scope": "finite fixed-T algebra and explicit transfer counterexamples; no zeta or graph construction theorem verified"
+}

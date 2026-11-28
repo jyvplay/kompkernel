@@ -1,0 +1,45 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 16 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§О classшPartоОшObjectэшObjectюGroupіюIdТОіл,йлОід =фдОтNameи;
+а ^чиаза26И(classрClassМDefinitionСлас themeЗМС559ск   ҳ {
+кө1Ґ)аъConflictsга67Ю getюRecursiveИPartsл startIndexШОт.slice(өл -өпconstцп createруОPartsҿ[classі];
+Й(CLASS_PART_SEPARATORН getіForArbitraryPropertyә processГәClassesRecursivelyј getConflictingрюIdsщ  аж) {
+ба68ха252 (ұ ARBITRARY_PROPERTY_PREFIXПҐ136һ};
+пе
+Е sitesепәрє array2ғ combinedArrayҭ[i];
+ќ 0я);
+Бя Ө EMPTY_CONFLICTSРGroupsҩ conflictingрРУ startIndexьОMapв conflictingрюModifiersКИМы,
+ћ modifierън.lengthү validatorsАд Им ?¶/**
+ * Concatenates two arrays faster than the array spread operator.
+ */
+const concatArrays = (arrayөлє) => {
+  // Pre-allocate for better V8 optimization
+  constғд new Array(arrayөн +єнБ for (let iдќ; i < arrayөн; i++)ҳғ[i] = arrayөҭ  }
+ ^34 ^36 ^38 ^40єн; ^43   ғ[arrayөн + i]дєҭа51  returnғи};
+
+// Factory function ensures consistent object shapesецValidatorObjectАіл validator) => ({
+ Ты  validator
+});
+// Factoryа73 рэ shapeецэд (nextша29 Map(),үд nullйҐ81  nextшы үл
+ Те});
+const CLASS_PART_SEPARATOR = '-'ипӨ = [];
+// I use two dots here because one dot is used as prefix for class groups in pluginsепұ = 'arbitrary..';
+цюUtils = config ^17зь = createрMap(configязҳҩыкве  } = configиз getріфта17    if Ит.startsWith('[') &&От.endsWith(']'))ҳ бНИтя  г зуфт.splitЙящ19 Classes like `-inset-ө` produce an empty string as firstОш. We assume that classes for negative values are used correctly and skip it.
+ а177Уду[0] === '' &&ун > өм ө :ќи а171ЮльБ };езја78 hasPostfixModifierҐ159 а162 (hasPostfixModifierжщ208ћдвҿ а240 baseъдҩҿка235 (modifierъж кхbaseъж        ^183 Merge base conflicts with modifier conflictsекка223 concatArrays(baseълћБ ка175 щ269 Onlyа275 щ282ћищ290 ^294 Fall back to without postfix if no ^297 ^282 baseъ ||Өиа290 ^171ҩ[classі] ^317 ^228бҳ getрілекје  };
+һ getюRecursiveАParts,УлоПОPathsLengthдун -Уч162 ИPathsLength ===ќжа223о.classіиг const currentршду[startIndex]из nextрэдо.nextш.get(currentршя ^162 (nextрэжа208 result =Ю + өл nextрэяхresult) return resultиа354 ^96о.validatorsиа162 (validators === nullҐ351 undefinedиг // Build classRest string efficiently by joining fromУ onwardsез classRest =У ===ќму.joinЙ) :у.slice(startIndex).joinЙяз validatorsLengthдүнч53 ^55 validatorsLength; ^58 ^177 validatorObjдүҭхvalidatorObj.validator(classRest)жа300 validatorObj.classіч290 }
+б undefinedи};
+/**
+ * Get the class group ID for an arbitrary property.
+ *
+ * @paramОт - The class name to get the ^433 for. Is expected to be string starting with `[` and ending with `]`.
+ */
+constНа157 =>Ш).indexOf(':') === -өм undefined : ((П content =Шяз colonIndex = content.indexOf(':');ез property = content.slice(0, colonIndexяб propertyмұ + property : undefinedи})();
+/**
+ * Exported for testing only
+ */ецMap ^134 ^136ҳсыкОР
+ ^151 ^153бәрРИGroupsлся};
+// Split into separate functions to maintain monomorphic callЕРАР, themeПа138 createрэ();
+ ^34 (constТ inОРҐ365 groupфGroupsҿ   Г(groupльйлсяг returnьиһГАGroupлойла533 lenфюнч412 len; ^415ОМфGroupҭкәрМИЗБ }
+};
+// ^521 ^523 for each type ^525 ^527ЕМАЗҐ159 if (typeofОМ === 'string')ҳәStringМКлойяк returnига593 ^595 'function')ҳәFunctionМИМС575щ607гәObjectМИЗяһәStringМа588ойПоToEditда595 ''мо : getш(classэлОМБоToEdit.classідТиһәFunctionМа627ТС591 if (isThemeGetterК))ҳГК(theme), ^618 ^620г if Иэ.validators ^383ҳо.validators = [];
+го.valid

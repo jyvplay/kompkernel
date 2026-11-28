@@ -1,0 +1,512 @@
+{
+  "frontier": {
+    "identicalWires": 29,
+    "tokens": 11962
+  },
+  "paid": [
+    {
+      "file": "bench/x193/receipts/paid-01.json",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "mode": "selected",
+      "width": 16,
+      "tokens": 1250,
+      "baseline": 980,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-02.json",
+      "path": "bench/holdout-work/llm-answer.md",
+      "mode": "selected",
+      "width": 4,
+      "tokens": 775,
+      "baseline": 664,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-03.json",
+      "path": "bench/holdout-work/email-thread.txt",
+      "mode": "selected",
+      "width": 4,
+      "tokens": 600,
+      "baseline": 486,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-04.json",
+      "path": "bench/holdout/code-ts.txt",
+      "mode": "selected",
+      "width": 8,
+      "tokens": 1132,
+      "baseline": 949,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-05.json",
+      "path": "bench/holdout-x41/node-help.txt",
+      "mode": "selected",
+      "width": 4,
+      "tokens": 980,
+      "baseline": 846,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-06.json",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "mode": "selected",
+      "width": 8,
+      "tokens": 546,
+      "baseline": 385,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-07.json",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "mode": "selected",
+      "width": 16,
+      "tokens": 550,
+      "baseline": 381,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-08.json",
+      "path": "bench/holdout-work/kb-article.txt",
+      "mode": "selected",
+      "width": 4,
+      "tokens": 762,
+      "baseline": 620,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-09.json",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "mode": "selected",
+      "width": 2,
+      "tokens": 541,
+      "baseline": 411,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-10.json",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 1157,
+      "baseline": 980,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-11.json",
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 1264,
+      "baseline": 980,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-12.json",
+      "path": "bench/holdout-work/llm-answer.md",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 776,
+      "baseline": 664,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-13.json",
+      "path": "bench/holdout-work/llm-answer.md",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 772,
+      "baseline": 664,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-14.json",
+      "path": "bench/holdout-work/email-thread.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 601,
+      "baseline": 486,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-15.json",
+      "path": "bench/holdout-work/email-thread.txt",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 600,
+      "baseline": 486,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-16.json",
+      "path": "bench/holdout/code-ts.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 1101,
+      "baseline": 949,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-17.json",
+      "path": "bench/holdout/code-ts.txt",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 1132,
+      "baseline": 949,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-18.json",
+      "path": "bench/holdout-x41/node-help.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 979,
+      "baseline": 846,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-19.json",
+      "path": "bench/holdout-x41/node-help.txt",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 980,
+      "baseline": 846,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-20.json",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 552,
+      "baseline": 385,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-21.json",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 555,
+      "baseline": 385,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-22.json",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 508,
+      "baseline": 381,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-23.json",
+      "path": "bench/holdout-work/kb-article.txt",
+      "mode": "alternative-width",
+      "width": 2,
+      "tokens": 763,
+      "baseline": 620,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-24.json",
+      "path": "bench/holdout-work/kb-article.txt",
+      "mode": "alternative-width",
+      "width": 16,
+      "tokens": 762,
+      "baseline": 620,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-25.json",
+      "path": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+      "mode": "fresh-source",
+      "width": 4,
+      "tokens": 3790,
+      "baseline": null,
+      "status": "exact"
+    },
+    {
+      "file": "bench/x193/receipts/paid-26.json",
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "mode": "fresh-source",
+      "width": 4,
+      "tokens": 1995,
+      "baseline": 1829,
+      "status": "exact"
+    }
+  ],
+  "processes": [
+    {
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-01.json",
+      "status": "complete",
+      "wallSeconds": 54.24758805700003,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/llm-answer.md",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-02.json",
+      "status": "complete",
+      "wallSeconds": 11.43169793100003,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/email-thread.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-03.json",
+      "status": "complete",
+      "wallSeconds": 9.066128726999978,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout/code-ts.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-04.json",
+      "status": "complete",
+      "wallSeconds": 29.344204553000054,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/node-help.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-05.json",
+      "status": "complete",
+      "wallSeconds": 21.39068211299991,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x42/findmnt.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-06.json",
+      "status": "complete",
+      "wallSeconds": 20.838769490000004,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/ps-real.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-07.json",
+      "status": "complete",
+      "wallSeconds": 12.998290179000037,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/kb-article.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-08.json",
+      "status": "complete",
+      "wallSeconds": 7.642718160999948,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/unified-diff.patch",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-09.json",
+      "status": "complete",
+      "wallSeconds": 5.5246897859999535,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/ls-l-real.txt",
+      "mode": "selected",
+      "output": "bench/x193/receipts/paid-00.json",
+      "status": "timeout",
+      "wallSeconds": 180.02561805899995,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-10.json",
+      "status": "complete",
+      "wallSeconds": 49.868571471999985,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-11.json",
+      "status": "complete",
+      "wallSeconds": 50.98576996700001,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/llm-answer.md",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-12.json",
+      "status": "complete",
+      "wallSeconds": 13.064558861999899,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/llm-answer.md",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-13.json",
+      "status": "complete",
+      "wallSeconds": 14.381510313000035,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/email-thread.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-14.json",
+      "status": "complete",
+      "wallSeconds": 11.45914209600005,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/email-thread.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-15.json",
+      "status": "complete",
+      "wallSeconds": 11.146246725000083,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout/code-ts.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-17.json",
+      "status": "complete",
+      "wallSeconds": 32.698122856000055,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout/code-ts.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-16.json",
+      "status": "complete",
+      "wallSeconds": 38.30978374899985,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/node-help.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-18.json",
+      "status": "complete",
+      "wallSeconds": 24.06684819299994,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/node-help.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-19.json",
+      "status": "complete",
+      "wallSeconds": 24.31843241499996,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x42/findmnt.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-20.json",
+      "status": "complete",
+      "wallSeconds": 21.077021653999964,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x42/findmnt.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-21.json",
+      "status": "complete",
+      "wallSeconds": 21.170045859000084,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/kb-article.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-23.json",
+      "status": "complete",
+      "wallSeconds": 8.159282068000039,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-x41/ps-real.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-22.json",
+      "status": "complete",
+      "wallSeconds": 17.891013509000004,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/holdout-work/kb-article.txt",
+      "mode": "alternative-width",
+      "output": "bench/x193/receipts/paid-24.json",
+      "status": "complete",
+      "wallSeconds": 8.057664393000096,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "mode": "fresh-source",
+      "output": "bench/x193/receipts/paid-26.json",
+      "status": "complete",
+      "wallSeconds": 35.72002358300006,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+      "mode": "fresh-source",
+      "output": "bench/x193/receipts/paid-25.json",
+      "status": "complete",
+      "wallSeconds": 166.56869601900007,
+      "capSeconds": 180
+    }
+  ],
+  "heldoutBaselines": [
+    {
+      "path": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+      "status": "timeout",
+      "wallSeconds": 180.054701539,
+      "capSeconds": 180
+    },
+    {
+      "path": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+      "status": "complete",
+      "wallSeconds": 47.147438432999934,
+      "capSeconds": 180,
+      "tokens": 1829,
+      "file": "bench/x193/receipts/heldout-baseline-1.jsonl"
+    }
+  ],
+  "wins": [],
+  "broadAccepted": false,
+  "native": "NOT_RUN",
+  "novelty": "NOT_ESTABLISHED",
+  "speed": {
+    "cpuMs": 0.993406084631057,
+    "wallMs": 0.9923558615121714,
+    "laneRatios": {
+      "bench/holdout-work/kb-article.txt": {
+        "cpuMs": 0.9695724121948907,
+        "wallMs": 0.9803006153780625
+      },
+      "bench/holdout/json-pkg.txt": {
+        "cpuMs": 0.9927370397311406,
+        "wallMs": 0.992722932660137
+      },
+      "bench/holdout-x41/ps-real.txt": {
+        "cpuMs": 1.0160931946644465,
+        "wallMs": 1.020240308333419
+      },
+      "bench/holdout-work/email-thread.txt": {
+        "cpuMs": 0.9425567901119746,
+        "wallMs": 0.9375485251600929
+      },
+      "bench/holdout-work/unified-diff.patch": {
+        "cpuMs": 1.0176343621292392,
+        "wallMs": 1.0170692258549252
+      },
+      "bench/holdout-x41/node-help.txt": {
+        "cpuMs": 1.0015521821615707,
+        "wallMs": 0.994761885381211
+      }
+    },
+    "accepted": false,
+    "identicalWires": 24
+  }
+}

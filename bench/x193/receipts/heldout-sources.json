@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "git/git",
+    "path": "Documentation/git-maintenance.adoc",
+    "commit": "acba8bf9753134d9bde89f94369f775838a8c5fe",
+    "file": "bench/x193/fixtures/git_git-git-maintenance.adoc",
+    "bytes": 20377,
+    "sha256": "d2b90a30ac7225b690422d1326d6c0ca2e9011daa56e497dc5cfef320b2b706f",
+    "role": "fresh external-source discovery, not blinded native evaluation"
+  },
+  {
+    "repo": "rust-lang/book",
+    "path": "src/ch04-02-references-and-borrowing.md",
+    "commit": "c976903459e37407cfa6964530ea3469957b3549",
+    "file": "bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md",
+    "bytes": 10608,
+    "sha256": "7d983eec6235630df6e85c7a5b4cfbdfc7c380c780f60774df65ba2fa1d05ca4",
+    "role": "fresh external-source discovery, not blinded native evaluation"
+  }
+]

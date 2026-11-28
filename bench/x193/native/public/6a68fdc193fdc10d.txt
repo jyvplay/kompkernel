@@ -1,0 +1,29 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 2 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§л/src/lib/omegaул/ariadne.tsел/chiron.tsс0т,р сарxя], [сxытасп+ и;
+А  let total =рин
+м 100644н--- aӡ+   ^ҳ total += r.countибdiff --git aв:Л', labelв 'ӣ+   ТGain(rulesво+      [сxү', loвад b¶беденindex 3f8a1c2..9d4e7bсмен+++ден@@ -140,6 +140,7 @@ export interface ChironScript {
+   labelв stringи   loв numberи   hiв numberип ranges?: Array<[number, number]>;
+ }
+ 
+ export const CHIRON_SCRIPTS: ChironScript[] = [
+@@ -152,6 +153,18 @@ export ^35 ^37 [
+   { nameв 'khmerЛKhmer letterү178ст hiва1800 },
+   ^46 'cjkЛChinese characterү4e00, hiваa000 },
+п {
+ӣ nameв 'polyglot',
+ӡ17 'Greek, Hebrewт Armenianт Georgianт Thai or Indic letter',
+ӡ21ас370,
+ӡ25 ^84   rangesв [но037ста040ся053ста059ся059ста060ся090сы980],но098сыa00ясa0сыa80ясa8сыb00ясb8сыc00],
+ӣ ],
+п },
+ ];
+ 
+ const poolCache = new Map<string, string[]>();
+будунindex 1a2b3c4..5e6f7a8мун+++дун@@ -848,10 +848,14 @@ function assignmentТ Rule[], poolв string[]): number {
+-А-  for (const r of rules)ҳ-  return totalи+Ап ^153 r ^156 {
+ӣҳӣ if (r.adjacent) total += r.adjacent * с.5ип }
+п return Math.round(total);
+ }
+ 
+ function searchТ ^142 string[], budgetMs: number): number {

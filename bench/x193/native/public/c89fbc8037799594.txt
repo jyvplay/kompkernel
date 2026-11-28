@@ -1,0 +1,188 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 4 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+Before ¶ k=v. expand repeatedly; print only.
+§٬ for-each-repo --config=maintenance.repoچ "/<path>/git" --exec-path="/<path>"٬ت
+ڍ~/.config/systemd/userڕ-maintenance@ۀتڍ/timers.target.wants/gitڕبت	ٺ2021-٫ ٺ04-ة ^سة145و`ى startوقسىپوgit maintenanceئتپر toک gitڕدتوي `۱::
+	Theيه theټهتص.
+
+Ifگيgitۃmaintenance.<task>.ڊيۃ،[1]ٰ،ة576 information.
+
+ھوۃenabledوءcrontabٓ:00:٤ 00ٓ٣ MAINTENANCE٥.
+
+
+BACKGROUND٣ ON۷ pack-filesتن.حن Theًgit:gitۈن See linkًٌ CEST م isږي--ۆ.
++
+۹loose-objects۰incremental-repackځهبوش,ڙو subcommandڈڙشطة126ہة146 --schedule=٩ SYSTEMSت--------------------------------ۋپى will overwrite theseة531ٍ]
+'git maintenance'ڳcommit-graphظة69ڀت	linkًا tasksذة519أة163 user-scheduledاذ foundعو configزو commandخن Thisّ pack-fileفو taskٹبpack-filesګيءَ	Whenة888ە--task=<taskڏ.
+*يثsystemd-timerڻتtheٔIn this caseشی runۇیو commandsښت0 0 * * ڌت-----------------------------------------------------------------------
+
+ےlaunchctlٽيےكس (start|stop)`؛ش thenڵت	the٪ۆTheيغشهڪيcron٢:
+
+-----------------------------------------------------------------------
+آctl --user list-timers٧ should be done byتcreating۴reflog-expireؤة405ۍ"ان At midnightڑ process also executesه "۔ does notړhourlyڄ systemd timersڇplistو filesڭ backgroundاں [<options>ضة66ـ remote-tracking branchesژن Secondش it٦multi-pack-indexول and۳rerere-gc۲worktree-pruneجة4ِن These۾ة161ڃة104ێتmaintenance۵Library/LaunchAgents/؟ GIT٣ SCHEDULEٻ similarر this٢٠ڍ/gitڕنډTASKSُم registeredة245ږschedule=<frequency>` option١::
+	ېorg.git-scm.gitإ.plistتې¶git-maintenance(1)
+==================
+
+NAME
+----
+git-maintenance - Runار optimize Git repository data
+
+
+SYNOPSIS
+--------
+[verseٍیںٍ start [--scheduler=<scheduler>ٍ (stop|register|unregister) ^12 is-neededں]
+
+
+DESCRIPTION
+-----------
+Runجة6 repository dataش speeding up other Git commandsتand reducing storage requirements forه repository.
+
+Git commands that add ^23 such asگ addو orگ fetch`,
+are optimized for a responsive user experienceِ commands do not takeتtime ^5 the Git dataش since such optimizations scale with the fullتsize ofه repository while these user commands each perform a relativelyتsmall action.
+
+The پو command provides flexibility for how ^5ټGit repository.
+
+SUBCOMMANDS
+-----------
+
+run::
+	Run one or more maintenanceان Ifة91 moreږtaskو optionsبare specified؛ those tasks areی in that orderن Otherwiseشت	theڃ determined by which ھ
+	config options are trueن By defaultش onlyيmaintenance.gc.enabledوت	is true.
+
+start::
+	Start running maintenance onه current repositoryخ performsڵ same config updates asهيregisterڈ then updatesڵ background schedulerری پی --scheduled`
+	on an hourly basis.
+
+stop::
+	Haltه background maintenance scheduleح current repository
+	is not removed fromه list of maintained repositoriesش in caseڵ ^153 is restarted later.
+
+register١Initialize Git config values so any scheduled maintenance will startبrunning on this ^129 adds ^70 toځmaintenance.repoع variable in ^127 user's global configشت	orه config specified by --config-file optionشل enables someبrecommended configuration values forڊscheduleوحبtasks that are enabled are safe for running in ^152 without
+	disrupting foreground processes٪registerڙ will also setهيmaintenance.strategyعتvalueريincrementalوش if this value is not previously setحدincrementalو strategy uses the following schedule for each maintenanceتtask:
++
+--
+* وgc`: disabledڏڳو: hourlyڏprefetch`: hourlyڏ۹`: dailyڏ۰`: dailyنت--
++ئ registerوة224 disable foreground maintenance byتsettingيmaintenance.auto = falseوة191 ^129 configتsetting will remain after aس unregisterزن
+
+unregister١Remove ^127 repository from background maintenanceخبonly removes ^70۾ configured listن It۔
+	stopة152 maintenance processes from running٪unregisterوة223 report an error if ^127 repositoryتis not already registeredن Useهږforceو optionر return success evenتwhen ^277 ^235 registered.
+
+is-needed::
+    Check whether maintenance needsر beی without actually running itنت    Exits with a 0 status code if ^322 ^324یش 1 otherwiseنت    Ideally usedض '--auto' flagۆIf ^97ږtaskوة116 ^101 ^103 are checkedتin ^108 Otherwiseغة111 by whichتھ config ^116 ^118 defaultش onlyتوmaintenance.gc.enabledوم true.
+
+[[ډ]]
+ډ
+-----
+
+ڳ۱ڳو job updatesهيڳو files incrementallyشت	then verifies thatه written dataم correctح incremental
+	writeم safe ^143 alongside concurrent Git processes since itبwill not expireينgraphو files that were inه previousبوڳ-chainو fileن They will be deleted by a laterی based
+	onه expiration delay.
+
+prefetch۱prefetchفة376 object directoryض latestبobjects from all registered remotesن For each remoteش aگ fetchوت	commandمیح configured refspec is modifiedر place allبrequested refs withinيrefs/prefetch/`. Alsoش tags are not updatedۆThis is doneر avoid disruptingهـح end usersتexpect these refsر stay unmoved unless they initiate a fetchن  Howeverشتwithه prefetch taskشه objects necessaryر completeج14 real fetchتwould already be obtainedش makingه real fetch fasterن  Inه ideal caseشتit will just become an update to a bunch ofـ withoutتany object transfer٪remote.<name>.skipFetchAllو configuration can be usedرتexclude a particular remote from getting prefetched.
+
+gc١Clean up unnecessary files and optimizeه local repositoryن "GC"
+	stands for "garbage collection," but this task performs many
+	smallerاخ taskذ expensive for large repositoriesشت	as it repacks all Git objects into a singleّن It can also
+	be disruptive in some situationsش as it deletes stale dataن Seeڀ-gc، for more details on garbage collection in Git.
+
+۹۱۹` job cleans up loose objects and places them intoٹن In orderر prevent race conditions with concurrent Gitبcommandsش it follows a two-step processن Firstشة571 any looseبobjects that already exist in aّ; ^394 processesبwill examineهّة33 object data insteadظ loose
+	objectژ creates a newّ (starting with "loose-")
+	containing a batch of loose objectsۆThe batch size defaultsر fifty thousand objects ^596 the job fromتtaking too long on a repository with many loose objectsن Useهدmaintenanceن۹.batchSizeعة310 adjust this sizeشتincluding a value of `0ور removeه limit٪gcف writes unreachable objects as ^588 ^324 cleaned upتbyج14 step only if they ^453 re-added ^508ّ; for thisتreason it ^235 advisableر enable bothهي۹وليgc`
+tasks atه same time.
+
+۰۱۰` job repacksه object directory
+	usingهي٦ featureنة594 ^596 raceبconditions ^600 Git commandsشة603 a two-step
+	processن Firstش it callsگ multi-pack-index expireور deleteٹ unreferenced by ^719 fileژبcalls ^734 repackور select several smallٹل repack them ^559 bigger oneشل then updateځ٦ entries that referره smallّsربrefer ^764 newّن This prepares those small۷	for deletion upon the nextی of ^734 expire`.
+	The selectionظة766 is such ^382 expected
+	sizeظ bigّم at leastه batch size; seeځ--batch-sizeو option ^33 وrepackڙ inڀ-multi-pack-index،ح default batch-size is zeroشبwhich is a special case that attemptsر repack all۷	intoة560ّ.
+
+pack-refs۱pack-refsف collectsه loose reference filesلبcollects ^753 single fileخ speeds up operations thatبneedر iterate across many referencesۈ-pack-refs،
+	for more information.
+
+۴۱۴ف deletes any entriesؤ reflog older thanهبexpiry thresholdۈ-reflogٰ۳۱۳ف invokes ^580 for stale entries inڵ rerere cacheۈ-rerereٰ۲۱۲وة851 stale or broken worktreesن Seeڀ-worktreeٰOPTIONS
+-------
+--auto١When combinedضيrunڈی maintenanceابonly if certain thresholds are metن For exampleغيgcفت	runs when the number ^640 objects exceeds ^906 stored
+	inهيgc.autoع settingش or ^905 number of۷	exceedsهيgc.autoPackLimitع settingن Not compatible withڵږscheduleو optionنتَيis-neededڈ check ifه requiredبthresholds are met ^327 running maintenance.
+
+--schedule::
+َ ^890 ^892 ^894 certain time conditions are metش as ^198ځۃscheduleع value ^245 `<task>`.
+	Thisة954 specifies a ^919 seconds sinceه last
+	time that task ranش according ^764ڊlastRunوت	config valueحاة210 tested are those provided byڵيە>` option(s) or those withبھ setر true.
+
+--quiet١Do not report progress or other information overيstderr`.
+تە>::
+	If this option is specified ^97 times؛ onlyیهبspecifiedاؤ specified orderن If noيە>`
+	arguments are ^101 onlyها withبھ configured asيtrueو are consideredنبSee the <<ډ,'ډ'>> section ^33 ^163 accepted `<task>` values.
+
+--scheduler=auto|ء|ث|ے|schtasks::
+َيstartڈ specifyه scheduler
+	for runningه hourlyش daily and weekly executions ofبپیونبPossible ^206 `<scheduler>` areيautoوشګوب(POSIX), وثو (Linux),ٽو (macOS), andبوschtasksو (Windows). Whenيautoوم specifiedغبappropriate platform-specific scheduler is used; on Linuxشت	وثوم used if availableش otherwiseبوءون Defaultميautoون
+
+
+TROUBLESHOOTING
+---------------
+The ^81 commandم designedر simplifyه repositoryێ patterns while minimizing user wait time during Git commandsنتA variety of configuration ^116 availableر allow customizing thisتprocessنة808 maintenance options focus on operations that completeتquicklyش even on large repositories.
+
+Users may find some cases where ^178اة55 run asتfrequently as intendedن Eachسیز takes a lock onڻ repository's object databaseشل this prevents other concurrentئۇ from runningط same repositoryن Withoutتthis safeguardش competing processes could leave ^70 in anتunpredictable state.
+
+The ^153 schedule runsسیو processesتon ^149 basisن Eachی executesه "ړۍ,
+thatڑdailyۍط first dayتofه weekش thatڑweekly"ان A singleتprocess iterates over each registered repositoryش performingه scheduledتtasks for that frequencyح processes are scheduled ^508 random minute ofڻ hour per clientر spread outه load that multiple clients mightتgenerate (e.g. from prefetching). Dependingطة919 registeredتrepositoriesلهir sizesش this process may take longer than an hourنتٔ multipleسۇ mayیط sameتrepository ^709 same timeش collidingط object database lockختresults in oneظ two tasks not runningص you find that some maintenance windows are taking longer than one hourتto complete؛ consider reducingه complexity of your maintenanceتtasksنة900 ^902 task is much slower thanهد۰فن Howeverش this comes at a cost of a slightlyتlarger object databaseن Consider moving more expensiveج beیتless frequently.
+
+Expert users may consider scheduling their own maintenanceا using aتdifferent schedule than is available throughقلتGit configuration optionsِ users should be awareظ objectتdatabase lock and how concurrentسۇ behaveنتFurtherشهگ gcز should not be combined withئۇنگ gcو modifies ^716 databaseتbut۔ takeه lockؤ same wayج1 maintenanceیون Ifتpossibleش useسی --task=gcو instead ofگ gc`.
+
+The following sections describeه mechanisms put in placeریتbackground maintenance byقل howر customizeتthem.
+
+BACKGROUND٣ ON POSIX٩-------
+
+The standard mechanism for schedulingڭ on POSIX systemsتis cron(8). This tool executes commands based ^656 given scheduleحتcurrentأ by runningګ -l`.
+The schedule written byقمٻ# BEGIN؟
+# Theة243 was created by Git
+# Any edits made in this region might be
+# replacedؤ futureج13 Git command.
+
+0 1-23 * * *چہړښ1-6چہdailyښ0چہweekly
+
+# END؟ڌThe comments are used as a regionر markه schedule as written by GitنتAny modifications within this regionج10 completely deleted byئ stopو or overwritten byسى.
+
+Theګو entry specifiesه full pathظگو executableرتensure ^382 executedگزمة710 one with whichئى was issued independent of `PATHون Ifة710 userتrunsسى with multiple Git executables؛ onlyټlatest executableم used.
+
+These commands useگ٬`ریدgitہ<frequency>` on each repository listed inڻ multi-valued وmaintenance.repoع optionِ are typicallyتloaded۾ user-specific global configحة81 processتthen determines which maintenanceڃ configured ^143 on eachتrepository with each `<frequency>` using theڊscheduleوتconfig optionsِ values are loaded۾ global or repositoryتconfig valuesصة196 values are insufficientر achieve your desired backgroundێ schedule؛ you can create your own scheduleن If youیتوء -e`, then an editor will load with your user-specificڪوتscheduleن In that editorش you can add your own schedule linesن You couldتstart by adaptingه default schedule listed earlierش or you could readڻ ء(5) documentation for advanced scheduling techniquesن Pleaseتdo use the full path andږexec-pathو techniques۾ defaultتscheduleر ensure you are executingه correct binaries in yourتschedule٥ LINUX SYSTEMD٩---------------
+
+While Linux supportsڪوش dependingط distributionشڪو mayتbe an optional package not necessarily installedن On modern Linuxتdistributionsشڄ are superseding itص userڄ are availableشهyج10 used as a replacementتofڪو.
+
+ٔسى will create user systemd timer unitsتand startه timersنة156أتby runningيsystemآوح timers written byگێى areٻ$ systemآتNEXT                         LEFT          LAST                         PASSED     UNIT                         ACTIVATES
+Thu٫29 19ٓ00ٌ42min left    Thu٫29 18ٓ11ٌ17min ago کړ.timerکړ.service
+Fri٫30٤00ٌ5h 42min left Thu٫29٤11ٌ18h ago   کdaily.timer کdaily.service
+Mon ٺ05-03٤00ٌ3 days left   Mon٫26٤11ٌ3 days agoکweekly.timerکweekly.serviceڌOne timerُن
+
+The definitionظ systemd unitsذ inspectedؤ following files٢٠timer
+٠serviceۀړ.timerۀdaily.timerۀweekly.timerڌۋ startه timerتagain withيsystemctl --user`, ^176 customization٧ a drop-in fileش i.e. aينconfو suffixed file inهد٠service.dو directoryنتئ stopو will stopه userڄ and deleteڻ above mentioned files.
+
+For more detailsش seeيsystemd.timer(5)`٥ MACOS٩-------
+
+While macOS technically supportsڪوش usingګ -e` requiresتelevated privilegesله executed process۔ have a full userتcontextن Without a full user contextش Gitل its credential helpersتcannot access stored credentialsش so some maintenanceڃ notتfunctional.
+
+Insteadشق interactsضٽو toolشتwhichمه recommended way to schedule timed jobs in macOS. Schedulingێ throughك requires someتوےو features available only in macOS 10.11 or later.
+
+Your user-specific scheduledڃ stored as XML-formatted ونplistوتfiles in `~/۵`. You can seeه currently-registeredتtasks using ^242 command٢$ ls ~/۵ې*
+ې.dailyإنړإنweeklyنplistڌOne taskُن Toتinspect howه XML format describes each scheduleش open one of theseتونڇ in an editor and inspectهي<array>` element followingڻي<key>StartCalendarInterval</key>` element.
+
+ۋ registerټtasks again withٽوش ^176 customizations٧ your ownينڇ with distinct namesن Similarlyشهئ stopز will unregisterها withٽوتand deleteهينڇ.
+
+To create more advanced customizationsر your backgroundاش seeتےنplist(5) ^576 information٥ WINDOWS٩---------
+
+Windows۔ supportڪو and instead has its own system forتschedulingڭحق command usesڻيschtasksزر submitج this systemن You can inspectتallڭ using the Task Scheduler applicationحاتadded by Git have namesظ form `Git Maintenance (<frequency>)`.
+The Task Scheduler GUI has ways to inspect theseاش but you can alsoتexportهج XMLة531 view the details there.
+
+Note that since Gitة813 console applicationشهseڭتcreate a console window visible ^764 current userخذ changedتmanually by selectingه "Run whether user is logged in or not" optionتin Task Schedulerخ change requires a password inputش which is whyئى۔ select it by defaultص you want to customize ^152اش please renameهاتso future callsركة55 overwrite yourتcustomان
+
+CONFIGURATION
+-------------
+
+include::includes/cmd-config-section-all.adoc[]
+
+include::config/maintenance.adoc[]
+
+
+GIT
+---
+Partظ linkً، suite

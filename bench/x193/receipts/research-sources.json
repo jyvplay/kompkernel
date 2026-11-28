@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "anthropics/zeta-23-lean",
+    "path": "zeta23/Zeta23/Assembly/Certificate.lean",
+    "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "file": ".cache/x193/research/anthropics-Certificate.lean",
+    "sha256": "b8307fb1e879d8bf50c9afcc14ae9ed17ac7ea39a10d650704c0c64f5c5bb081",
+    "kernel": "NOT_RUN"
+  },
+  {
+    "repo": "anthropics/zeta-23-lean",
+    "path": "zeta23/Zeta23/Final.lean",
+    "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "file": ".cache/x193/research/anthropics-Final.lean",
+    "sha256": "46ffcd80ca80b3d5021c08b9829ac1c03a371fee7cecbbc9eeb76fcc1fb1cae6",
+    "kernel": "NOT_RUN"
+  },
+  {
+    "repo": "openai/math",
+    "path": "lean/OAI/Computability/Superstring/HostComplete.lean",
+    "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "file": ".cache/x193/research/openai-HostComplete.lean",
+    "sha256": "a019124eb5f37036a747f97c8c304b9ef26b66aaf512e768846ba775b8866ab0",
+    "kernel": "NOT_RUN"
+  }
+]

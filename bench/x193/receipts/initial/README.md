@@ -1,0 +1,1 @@
+Historical pre-clarification evidence only. AUXESIS key said characters rather than UTF-16 code units. No native test ran. Main paid jobs completed nine/one timeout; supplemental run was stopped before completion. Final repaired receipts live one directory above.

@@ -1,0 +1,45 @@
+Decode payload first. Split on ASCII spaces retaining empty fields. Start an empty dictionary numbered from 1. Each literal field emits itself; ^N emits dictionary phrase N. After each emission except the first, append previous emitted phrase plus current emitted phrase to the dictionary if together at most 4 fields and 2048 UTF-16 code units including spaces, and dictionary has fewer than 1024 entries. Duplicates count. References use only prior entries. Join emitted fields with ASCII spaces; preserve all other characters; print only.
+Understanding Retention Policies in Northgate Vault
+
+A retention policy determines how long Northgate Vault keeps a document before it becomes
+eligible for permanent deletion. Every document inherits exactly one retention policy, and that
+policy is resolved at the moment the document is created. Changing a policy later affects only
+documents created after the change; it never retroactively alters the disposition date of a
+document that already exists. This behaviour is deliberate, because retroactive changes would
+make it impossible to prove to an auditor what ^55 schedule was at any given point
+in the past.
+
+Policies are evaluated in a fixed order. The system first looks for ^42 attached directly to
+the document. If none exists, it ^97 ^99 to the folder that contains the
+document, then to that folder's parent, and so on up ^109 workspace root. If no policy is found
+anywhere on that path, the workspace default applies. The ^136 cannot be removed,
+only changed, which guarantees that every document always resolves to some policy.
+
+There are three kinds of disposition. Soft deletion moves ^37 to a recycle bin where it
+remains visible to administrators for a further thirty days. Hard deletion removes the document
+content but keeps an immutable audit stub recording that ^15 existed, who created it, and
+when it was disposed. Purge removes everything, including the audit stub, and is only available
+to workspaces operating under a legal regime that requires it; most customers should never enable
+purge, because it destroys the evidence that the ^7 was followed.
+
+A legal hold suspends all disposition for the documents it covers. Holds take precedence over
+every policy, including purge, and they ^141 overridden by an administrator. Only a user with
+the Legal Hold Officer role may place or release a hold, and every placement and release is
+written ^109 audit log with the reason supplied by that user. When a hold is released, the
+affected documents return to their normal schedule; if their ^56 has already passed,
+they become eligible immediately and will be processed in the next nightly sweep.
+
+The nightly sweep runs at 02:00 ^314 workspace's configured timezone. It processes documents in
+creation order, oldest first, and stops after four hours regardless of how much work remains.
+Anything not processed is picked up by ^315 sweep. Because the sweep is time-bounded rather
+than work-bounded, a workspace with a very large backlog may take several nights to catch up, and
+administrators sometimes mistake this ^173 failure. The sweep report, available under Reports and
+Audit, shows exactly how many documents were considered, ^390 were disposed, and how many
+remained ^314 queue when ^355 stopped.
+
+Two questions come up repeatedly in support tickets. The first is why ^15 with an expired
+disposition date is still visible. Almost always the answer is either an active ^235 or a
+backlogged sweep, both of which ^355 report will show. The second is whether a retention
+policy can be shortened. It can, but only for future documents, and the interface deliberately
+makes this awkward in order to prevent an administrator from accidentally believing that existing
+documents have been reshuffled onto the shorter schedule.

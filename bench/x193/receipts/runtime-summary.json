@@ -1,0 +1,32 @@
+{
+  "cpuMs": 0.993406084631057,
+  "wallMs": 0.9923558615121714,
+  "laneRatios": {
+    "bench/holdout-work/kb-article.txt": {
+      "cpuMs": 0.9695724121948907,
+      "wallMs": 0.9803006153780625
+    },
+    "bench/holdout/json-pkg.txt": {
+      "cpuMs": 0.9927370397311406,
+      "wallMs": 0.992722932660137
+    },
+    "bench/holdout-x41/ps-real.txt": {
+      "cpuMs": 1.0160931946644465,
+      "wallMs": 1.020240308333419
+    },
+    "bench/holdout-work/email-thread.txt": {
+      "cpuMs": 0.9425567901119746,
+      "wallMs": 0.9375485251600929
+    },
+    "bench/holdout-work/unified-diff.patch": {
+      "cpuMs": 1.0176343621292392,
+      "wallMs": 1.0170692258549252
+    },
+    "bench/holdout-x41/node-help.txt": {
+      "cpuMs": 1.0015521821615707,
+      "wallMs": 0.994761885381211
+    }
+  },
+  "accepted": false,
+  "identicalWires": 24
+}
