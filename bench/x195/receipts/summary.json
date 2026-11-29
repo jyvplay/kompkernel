@@ -1,0 +1,60 @@
+{
+  "canonicalLanes": 29,
+  "canonicalTokens": 11962,
+  "identicalCanonical": true,
+  "supported": 16,
+  "unsupported": 13,
+  "prices": 13809,
+  "wins": [
+    {
+      "path": "bench/holdout-work/email-thread.txt",
+      "baseline": 486,
+      "tokens": 485,
+      "saved": 1
+    },
+    {
+      "path": "bench/holdout-x42b/vmstat.txt",
+      "baseline": 144,
+      "tokens": 143,
+      "saved": 1
+    }
+  ],
+  "cutWinningMoves": 0,
+  "categories": {
+    "OPS/TABULAR": {
+      "canonical": 8078,
+      "optional": 8077,
+      "lanes": 22
+    },
+    "CODE/STRUCT": {
+      "canonical": 2013,
+      "optional": 2013,
+      "lanes": 3
+    },
+    "PROSE": {
+      "canonical": 1770,
+      "optional": 1769,
+      "lanes": 3
+    },
+    "OTHER": {
+      "canonical": 101,
+      "optional": 101,
+      "lanes": 1
+    }
+  },
+  "heldout": [
+    {
+      "path": "bench/x195/fixtures/git_git-git-check-mailmap.adoc",
+      "baseline": 368,
+      "candidate": 368
+    },
+    {
+      "path": "bench/x195/fixtures/rust-lang_book-ch00-00-introduction.md",
+      "baseline": 1959,
+      "candidate": 1959
+    }
+  ],
+  "native": "NOT_RUN",
+  "novelCodingPrimitive": "NOT_ESTABLISHED",
+  "production": false
+}

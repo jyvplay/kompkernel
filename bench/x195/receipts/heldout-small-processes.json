@@ -1,0 +1,14 @@
+[
+  {
+    "path": "bench/x195/fixtures/git_git-git-check-mailmap.adoc",
+    "status": "complete",
+    "seconds": 22.98246007199998,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/x195/fixtures/rust-lang_book-ch00-00-introduction.md",
+    "status": "complete",
+    "seconds": 128.55375556400008,
+    "capSeconds": 180
+  }
+]

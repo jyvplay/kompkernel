@@ -1,0 +1,33 @@
+[
+  {
+    "term": "researchportal.ip-paris.fr",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "optimization-online.org",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "2610.32298",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x106/overlap.ts",
+      "HEAD:bench/x51/X51.md",
+      "HEAD:docs/codec-abbreviations.md",
+      "HEAD:docs/codecs.md",
+      "HEAD:docs/x107-section.md"
+    ]
+  },
+  {
+    "term": "10.1007/s10107-024-02059-2",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "2312.07860",
+    "alreadyReferenced": false,
+    "matches": []
+  }
+]

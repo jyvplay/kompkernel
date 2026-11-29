@@ -1,0 +1,12 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {encode} from 'gpt-tokenizer/encoding/o200k_base';
+import {kymatiaPlans,kymatiaRead,kymatiaLift,kymatiaHalf} from '../../src/lib/omega/kymatia';import {fotiaPlans,fotiaRead,fotiaBlock} from '../../src/lib/omega/fotia';import {pinakasPlans,pinakasRead,pinakasInsert,pinakasRemove} from '../../src/lib/omega/pinakas';import {kyklografPlans,kyklografRead,kyklografTransform} from '../../src/lib/omega/kyklograf';import {monodromosPlans,monodromosRead,monodromosWalk,monodromosGraph} from '../../src/lib/omega/monodromos';
+const families:[string,(s:string)=>any[],(s:string)=>string][]=[['Integer lifting',kymatiaPlans,kymatiaRead],['Foata rearrangement',fotiaPlans,fotiaRead],['Schensted tableau',pinakasPlans,pinakasRead],['Bijective word BWT',kyklografPlans,kyklografRead],['Euler edge reconstruction',monodromosPlans,monodromosRead]];
+const files=JSON.parse(fs.readFileSync('bench/x194/receipts/screen.json','utf8')).rows.map((r:any)=>r.path);const rows=[];let checks=0,attacks=0;
+for(const [family,plans,read] of families)for(const path of files){const source=fs.readFileSync(path,'utf8');let pp;try{pp=plans(source);}catch(e){rows.push({family,path,refused:String(e)});continue;}for(const p of pp){assert.equal(read(p.message),source);assert.equal(p.tokens,encode(p.message).length);checks+=2;}rows.push({family,path,raw:encode(source).length,plans:pp});}
+assert.equal(kymatiaHalf(-3n),-2n);attacks++;
+assert.throws(()=>pinakasInsert([]));assert.throws(()=>pinakasRemove([[],[]]));attacks+=2;
+for(let n=1;n<40;n++)for(const level of [1,2,4]){const a=Array.from({length:n},(_,i)=>BigInt((i*13)%17));assert.deepEqual(kymatiaLift(kymatiaLift(a,level),level,true),a);attacks++;}
+for(let n=0;n<120;n++){const a=Array.from({length:1+n%35},(_,i)=>['','a','aa','b'][(i*i+n)%4]);const table=pinakasInsert(a);assert.deepEqual(pinakasRemove([table.trace,table.rows]),a);assert.deepEqual(fotiaBlock(fotiaBlock(a,'forward'),'inverse'),a);const s=a.join(' ');assert.equal(kyklografTransform(kyklografTransform(s,32),32,true),s);attacks+=3;}
+const unicode=['😀','a','a','é',''];assert.deepEqual(fotiaBlock(fotiaBlock(unicode,'forward'),'inverse'),unicode);attacks++;
+assert.throws(()=>monodromosWalk(monodromosGraph('a b a c a')));attacks++;
+fs.writeFileSync('bench/x195/receipts/portfolio.json',JSON.stringify({checks,attacks,sources:files.length,rows},null,2));console.log({checks,attacks,sources:files.length});

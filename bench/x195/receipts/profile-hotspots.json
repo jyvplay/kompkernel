@@ -1,0 +1,182 @@
+[
+  {
+    "function": "(garbage collector)",
+    "line": 0,
+    "samples": 503,
+    "url": ""
+  },
+  {
+    "function": "countLongRaw",
+    "line": 2322,
+    "samples": 310,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "vocabByScript",
+    "line": 5976,
+    "samples": 139,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "getBpeRankFromString",
+    "line": 369,
+    "samples": 122,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "countLongRaw",
+    "line": 2322,
+    "samples": 111,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "chunkCountFast",
+    "line": 2262,
+    "samples": 109,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "__init",
+    "line": 3,
+    "samples": 93,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "bytePairMerge",
+    "line": 478,
+    "samples": 93,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "put",
+    "line": 1538,
+    "samples": 85,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "enumerateTokenSpans",
+    "line": 3472,
+    "samples": 79,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "countLongRaw",
+    "line": 2322,
+    "samples": 76,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "",
+    "line": 11803,
+    "samples": 74,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "encode",
+    "line": 351,
+    "samples": 71,
+    "url": "node:internal/encoding"
+  },
+  {
+    "function": "scoreRunCostDeltaSlots",
+    "line": 6438,
+    "samples": 67,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "scoreRunCostDeltaSlots",
+    "line": 6438,
+    "samples": 66,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "scoreRunCostDeltaSlots",
+    "line": 6438,
+    "samples": 66,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "renderBest",
+    "line": 6744,
+    "samples": 62,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "decodeUTF8",
+    "line": 0,
+    "samples": 62,
+    "url": ""
+  },
+  {
+    "function": "compileSourceTextModule",
+    "line": 344,
+    "samples": 61,
+    "url": "node:internal/modules/esm/utils"
+  },
+  {
+    "function": "bodyStr",
+    "line": 34027,
+    "samples": 60,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "rankAt",
+    "line": 1656,
+    "samples": 58,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "renderBest",
+    "line": 6744,
+    "samples": 58,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "chunkCountFast",
+    "line": 2262,
+    "samples": 57,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "countLongRaw",
+    "line": 2322,
+    "samples": 56,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "countTokens3",
+    "line": 2373,
+    "samples": 55,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "chunkCountFast",
+    "line": 2262,
+    "samples": 55,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "renderBest",
+    "line": 6744,
+    "samples": 54,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "countTokens3",
+    "line": 2373,
+    "samples": 54,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "scoreRunCostDeltaSlots",
+    "line": 6438,
+    "samples": 53,
+    "url": "file:///home/user/kompkernel/bench/x195/speed-A.mjs"
+  },
+  {
+    "function": "RegExp: [^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]*[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]+(?:'(?:[sStT]|[rR][eE]|[vV][eE]|[mM]|[lL][lL]|[dD]))?|[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]+[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]*(?:'(?:[sStT]|[rR][eE]|[vV][eE]|[mM]|[lL][lL]|[dD]))?|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n/]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+",
+    "line": 0,
+    "samples": 53,
+    "url": ""
+  }
+]

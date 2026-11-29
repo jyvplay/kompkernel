@@ -1,0 +1,7 @@
+{
+  "cutOptima": 700,
+  "grammarRoundtrips": 80,
+  "structuralCounterexamples": 5,
+  "native": "NOT_RUN",
+  "independentPersonnel": false
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "repo": "git/git",
+    "path": "Documentation/git-worktree.adoc",
+    "commit": "acba8bf9753134d9bde89f94369f775838a8c5fe",
+    "file": "bench/x195/fixtures/git_git-git-worktree.adoc",
+    "bytes": 22060,
+    "sha256": "d3d1197049cd18cb7812a329b1fa9824071d96e80b51769c881d1119c0377cdc",
+    "codecSHA256BeforeRetrieval": "4fbef307669b5bfe8dce92a4cd4904c57ca282a44a09097b962b6551d0b535a1"
+  },
+  {
+    "repo": "rust-lang/book",
+    "path": "src/ch15-05-interior-mutability.md",
+    "commit": "c976903459e37407cfa6964530ea3469957b3549",
+    "file": "bench/x195/fixtures/rust-lang_book-ch15-05-interior-mutability.md",
+    "bytes": 18548,
+    "sha256": "44b89630fd7ba91ef3916854e849623118219d900adb94ad1e13a870a3dba8ed",
+    "codecSHA256BeforeRetrieval": "4fbef307669b5bfe8dce92a4cd4904c57ca282a44a09097b962b6551d0b535a1"
+  },
+  {
+    "repo": "git/git",
+    "path": "Documentation/git-check-mailmap.adoc",
+    "commit": "acba8bf9753134d9bde89f94369f775838a8c5fe",
+    "file": "bench/x195/fixtures/git_git-git-check-mailmap.adoc",
+    "bytes": 1580,
+    "sha256": "b09bb945c211290820eba06ba8cf46168dc08929747c1e3bdae0448272b6921c",
+    "codecSHA256BeforeRetrieval": "4fbef307669b5bfe8dce92a4cd4904c57ca282a44a09097b962b6551d0b535a1",
+    "selection": "Supplemental complete shorter documents after both large trials timed out; not selected by candidate gains"
+  },
+  {
+    "repo": "rust-lang/book",
+    "path": "src/ch00-00-introduction.md",
+    "commit": "c976903459e37407cfa6964530ea3469957b3549",
+    "file": "bench/x195/fixtures/rust-lang_book-ch00-00-introduction.md",
+    "bytes": 10839,
+    "sha256": "2eba711175d633b5c6bf2585bcb6382fef4eec2b39f18689a1a2b9134dd9d273",
+    "codecSHA256BeforeRetrieval": "4fbef307669b5bfe8dce92a4cd4904c57ca282a44a09097b962b6551d0b535a1",
+    "selection": "Supplemental complete shorter documents after both large trials timed out; not selected by candidate gains"
+  }
+]

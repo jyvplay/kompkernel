@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "git/git",
+    "path": "Documentation/git-worktree.adoc",
+    "commit": "acba8bf9753134d9bde89f94369f775838a8c5fe",
+    "file": "bench/x195/fixtures/git_git-git-worktree.adoc",
+    "bytes": 22060,
+    "sha256": "d3d1197049cd18cb7812a329b1fa9824071d96e80b51769c881d1119c0377cdc",
+    "codecSHA256BeforeRetrieval": "4fbef307669b5bfe8dce92a4cd4904c57ca282a44a09097b962b6551d0b535a1"
+  },
+  {
+    "repo": "rust-lang/book",
+    "path": "src/ch09-02-recoverable-errors-with-result.md",
+    "commit": "c976903459e37407cfa6964530ea3469957b3549",
+    "file": "bench/x195/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md",
+    "bytes": 26432,
+    "sha256": "dab3e88d324cdde74cf96356c58a423747a5735ac6848d8d4592dc7c13637c62",
+    "codecSHA256BeforeRetrieval": "4fbef307669b5bfe8dce92a4cd4904c57ca282a44a09097b962b6551d0b535a1"
+  }
+]

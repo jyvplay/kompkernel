@@ -13081,3 +13081,36 @@ wall B/A 0.98169831; **rejected** against ≥10% whole-stack gate. Production BP
 unchanged. TypeScript/Vite passed. Full evidence and explicit unmet requirements:
 `bench/x194/README.md`; six artifacts and individual lab reviews in its companion
 portfolio/research files. Publication is not scientific acceptance.
+
+
+### X195 — TOMOGRAFI (ΤΟΜΟΓΡΑΦΙ), experimental graph-cut grammar search
+
+New executable search module `src/lib/omega/tomografi.ts`, same CHIRON wire:
+measure full-message singleton/pair macro-elimination costs, solve attractive
+quadratic min-cut proposal models, then accept only actually cheaper,
+source-exact messages. Classical graph-cut/submodular energy ancestry, not a
+new coding primitive. SYNAIRESIS and ANAPLASIS remain nearest neighbors.
+
+Greedy status: each cut is globally optimal for its **surrogate only**; two
+monotone outer rounds are heuristic, not globally optimal paid BPE search.
+CPU-bound: 50k-unit inputs, 128 grammar rules, up to 64 proposal variables,
+33 cuts/round, at most two rounds; whole-message token calls are charged work.
+No internal clock deadline. New literature contrast: Xu–Liberti (2024), DOI
+10.1007/s10107-024-02059-2; retrieved institutional abstract, not a theorem about
+BPE submodularity. Source and hypothesis caveats in `bench/x195/research.md`.
+
+Fresh canonical replay: **29 identical wires / 11,962 tokens**. Category totals:
+prose 1770, ops 8078, code 2013, other 101. Local absolute-saving leaders remain
+email 486, ls-l 1310, JSON 653, cue 101; ops relative leader prices 118. Search:
+16 admitted parents / 13 refusals / 13,809 paid prices. Email 486→485 and vmstat
+144→143 are both one-token pair-control gains **already matched by SYNAIRESIS**;
+zero graph-cut winning moves. Optional 11960 is not a new all-stack frontier.
+Two fresh completed heldouts tie (368 and 1959); two larger parents time out.
+
+950 JS unit checks; separate Python cut/byte checks; five mechanism controls:
+1650 inverse/price assertions +482 attacks. Native: 31 frozen handoffs,
+**NOT_RUN**, zero model trials. Decoder-memo speed probe: 24 identical wires,
+CPU B/A 0.99041654, wall 0.98608284, lane regressions; rejected. Production
+unchanged. TypeScript and final isolated Vite build passed; earlier killed build
+attempts retained. Full receipts and unmet novelty/broad-gain/native/speed gates:
+`bench/x195/README.md`. A PR merge is publication, not scientific acceptance.
