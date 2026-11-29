@@ -1,0 +1,8 @@
+{
+  "checks": 3,
+  "scope": [
+    "uniform marginals vs sequence complexity",
+    "positions without literals cannot reconstruct",
+    "positive density vs universal claim"
+  ]
+}

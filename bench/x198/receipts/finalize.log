@@ -1,0 +1,103 @@
+{
+  "completedLanes": 29,
+  "missing": [],
+  "completedTokens": 11962,
+  "changes": [],
+  "paid": [
+    {
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "baseline": 980,
+      "candidate": 1115,
+      "saved": -135,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/llm-answer.md",
+      "baseline": 664,
+      "candidate": 763,
+      "saved": -99,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/email-thread.txt",
+      "baseline": 486,
+      "candidate": 581,
+      "saved": -95,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/node-help.txt",
+      "baseline": 846,
+      "candidate": 972,
+      "saved": -126,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x42/findmnt.txt",
+      "baseline": 385,
+      "candidate": 535,
+      "saved": -150,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/ps-real.txt",
+      "baseline": 381,
+      "candidate": 473,
+      "saved": -92,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/kb-article.txt",
+      "baseline": 620,
+      "candidate": 708,
+      "saved": -88,
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/unified-diff.patch",
+      "baseline": 411,
+      "candidate": 507,
+      "saved": -96,
+      "status": "exact"
+    }
+  ],
+  "paidWins": 0,
+  "native": "NOT_RUN",
+  "novelty": "NOT_CERTIFIED",
+  "speed": {
+    "cpuMs": 0.9966791896648892,
+    "wallMs": 0.9996023950357783,
+    "laneRatios": {
+      "bench/holdout-work/kb-article.txt": {
+        "cpuMs": 0.9302122365046507,
+        "wallMs": 0.9139237142965647
+      },
+      "bench/holdout/json-pkg.txt": {
+        "cpuMs": 1.0182695058129372,
+        "wallMs": 1.0261316529239888
+      },
+      "bench/holdout-x41/ps-real.txt": {
+        "cpuMs": 0.9658729574282353,
+        "wallMs": 0.9725777890944438
+      },
+      "bench/holdout-work/email-thread.txt": {
+        "cpuMs": 0.9980448049017889,
+        "wallMs": 1.0002995168234665
+      },
+      "bench/holdout-work/unified-diff.patch": {
+        "cpuMs": 0.9854469239293508,
+        "wallMs": 0.974649665031392
+      },
+      "bench/holdout-x41/node-help.txt": {
+        "cpuMs": 1.019787449162145,
+        "wallMs": 1.0231507561941855
+      }
+    },
+    "accepted": false,
+    "identicalWires": 24
+  },
+  "speedCaveat": "Light overlapping tooling during portions; failed gate regardless. Not clean isolated causal evidence.",
+  "tscExit": 0,
+  "buildExit": 0,
+  "concurrentBuildExit": 137
+}

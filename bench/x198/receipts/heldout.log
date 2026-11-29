@@ -1,0 +1,12 @@
+[
+  {
+    path: 'bench/x197/fixtures/ch09-01-unrecoverable-errors-with-panic.md',
+    plans: 9,
+    best: 2422
+  },
+  {
+    path: 'bench/x197/fixtures/git-symbolic-ref.adoc',
+    plans: 4,
+    best: 774
+  }
+]

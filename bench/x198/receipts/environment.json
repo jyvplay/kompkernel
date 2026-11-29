@@ -1,0 +1,9 @@
+{
+  "node": "v22.22.3",
+  "python": "3.11.2",
+  "branch": "arena/736a5b90-kompkernel",
+  "nativeRuns": 0,
+  "independentAgents": 0,
+  "theoremKernelRuns": 0,
+  "dateCutoff": "2026-11-14"
+}

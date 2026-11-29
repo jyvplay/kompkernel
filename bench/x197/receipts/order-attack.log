@@ -1,0 +1,6 @@
+{
+  edges: 145168,
+  forward: 1385,
+  overlap: 25,
+  checks: 'every emitted copy edge strictly descends suffix rank; overlapping grounded vs self-cycle boundary'
+}

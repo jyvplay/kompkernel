@@ -41,9 +41,11 @@
  * earlier definitions, so keep substituting in reverse order".
  *
  * Imported results, restated with the hypotheses actually needed:
- *   · Smallest grammar is NP-hard and hard to approximate within any
- *     constant factor (Charikar et al. 2002/2005); practical grammars are
- *     heuristic. LOGOS therefore never CLAIMS optimality: every admission
+ *   · For general input strings and grammar size measured by total RHS
+ *     symbols, Charikar et al. (2005, DOI 10.1109/TIT.2005.850116) rule out
+ *     polynomial-time approximation ratio <8569/8568 unless P=NP. This does
+ *     NOT rule out every constant factor and is not a paid-BPE hardness result.
+ *     Practical grammars here are heuristic; LOGOS never CLAIMS optimality: every admission
  *     decision is scored against the complete live-BPE wire, and the final
  *     candidate must strictly beat the complete PROTEUS result or it is
  *     discarded. Pareto safety is by construction, not by hope.

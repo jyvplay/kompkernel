@@ -13144,3 +13144,28 @@ wall1.01681, additional64MiB table: **rejected**. Production unchanged.
 TypeScript and isolated Vite build pass. Novelty, broad gain, native and speed
 gates unmet; see `bench/x196/README.md`, `model.md`, `portfolio.md`,
 `research.md` and receipts. A merge publishes evidence, not acceptance.
+
+## X197 work in progress
+See [DROMOS and pending repair gates](../bench/x197/STATUS.md).
+DROMOS is experimental/unwired, with no confirmed paid gain or native-chat
+verification. The only production algorithm edit so far restricts OURA's
+'dot' shorthand to one decimal-point insertion: a comma restoration was
+otherwise falsely advertised as a dot. No new frontier is declared until the
+post-repair29-lane replay completes. The last complete frontier is X196,
+11962 tokens; existing category/local leaders are retained in
+`codec-abbreviations.md`. LOGOS's grammar-hardness comment was also corrected;
+its compiled code is unchanged.
+
+## X198 — completed repair replay and EPOMENO experiment
+The X197 pending replay is now superseded: **29 identical canonical messages,
+11962 tokens**, after the OURA public-instruction correction. Full category/local
+leaders and timing caps are in `bench/x198/README.md` and receipts.
+
+New `epomeno.ts` implements adaptive last-follower prediction runs; greedy bounded
+parameter enumeration, no external dictionary or model logits. It is an exact
+experimental reference codec, not a proven native-readable or all-stack-novel
+mechanism. All8 fully paid tests lose by88–150 tokens. It remains unregistered.
+TypeScript and isolated build pass;24 speed A/B wires agree, but the negligible
+aggregate speed difference and lane regressions fail the gate. No speed patch
+is promoted. Native32 handoffs are prepared; **NOT_RUN**. Publication records a
+correctness repair and failed candidates, not a compression breakthrough.

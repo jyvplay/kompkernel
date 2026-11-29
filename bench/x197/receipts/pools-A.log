@@ -1,0 +1,1 @@
+{"checks":365899,"hash":"bae3609c4bc8a0e3fb1c4a5f71322b4c255eb8c3fe9fb3fb710f42d2271d0786","scope":"all singleton IDs including invalid/partial UTF8/BOM/special IDs; all scripts, both encodings and four dual modes; BMP memberships"}

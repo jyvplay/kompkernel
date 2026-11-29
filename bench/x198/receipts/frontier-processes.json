@@ -1,0 +1,176 @@
+[
+  {
+    "path": "bench/holdout-tbl/df-h.txt",
+    "status": "complete",
+    "wallSeconds": 17.497410432000038,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-tbl/kubectl-get-pods.txt",
+    "status": "complete",
+    "wallSeconds": 63.769181900000035,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-tbl/markdown-table.md",
+    "status": "complete",
+    "wallSeconds": 11.36818636399994,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-tbl/psql-output.txt",
+    "status": "complete",
+    "wallSeconds": 12.993880865999927,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "status": "complete",
+    "wallSeconds": 13.901427229999967,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "status": "complete",
+    "wallSeconds": 7.453271556999994,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "status": "complete",
+    "wallSeconds": 15.910618193000005,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/unified-diff.patch",
+    "status": "complete",
+    "wallSeconds": 7.674116371999958,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x40/cue-sheet.md",
+    "status": "complete",
+    "wallSeconds": 15.47082241299995,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x40/metrics.tsv",
+    "status": "complete",
+    "wallSeconds": 18.74263269200003,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x40/prices.csv",
+    "status": "complete",
+    "wallSeconds": 14.492628114000013,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/df-real.txt",
+    "status": "complete",
+    "wallSeconds": 12.575420067999971,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/du-real.txt",
+    "status": "complete",
+    "wallSeconds": 7.054731238999921,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ls-real.txt",
+    "status": "complete",
+    "wallSeconds": 15.74812766499997,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "status": "complete",
+    "wallSeconds": 22.885075472999915,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-aux-real.txt",
+    "status": "complete",
+    "wallSeconds": 65.15876236100007,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "status": "complete",
+    "wallSeconds": 17.962337777000016,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/df-h.txt",
+    "status": "complete",
+    "wallSeconds": 13.768535846999953,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/dpkg-l.txt",
+    "status": "complete",
+    "wallSeconds": 42.485325707000015,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "status": "complete",
+    "wallSeconds": 20.271625245999985,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/lsblk.txt",
+    "status": "complete",
+    "wallSeconds": 3.8593541089999235,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/ps-ef.txt",
+    "status": "complete",
+    "wallSeconds": 15.135519594000016,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42b/free-m.txt",
+    "status": "complete",
+    "wallSeconds": 4.372017847000052,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42b/uptime-w.txt",
+    "status": "complete",
+    "wallSeconds": 4.115850952999949,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42b/vmstat.txt",
+    "status": "complete",
+    "wallSeconds": 4.065367820000006,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout/code-ts.txt",
+    "status": "complete",
+    "wallSeconds": 41.16029825700002,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout/json-pkg.txt",
+    "status": "complete",
+    "wallSeconds": 21.324838777999958,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/apt-real.txt",
+    "status": "complete",
+    "wallSeconds": 111.41413757999999,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ls-l-real.txt",
+    "status": "timeout",
+    "wallSeconds": 180.03653713699987,
+    "capSeconds": 180
+  }
+]

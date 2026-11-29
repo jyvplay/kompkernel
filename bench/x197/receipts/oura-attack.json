@@ -1,0 +1,888 @@
+{
+  "checks": 83,
+  "rows": [
+    {
+      "sep": ".",
+      "suf": [
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: . goes before the last 1 digits.",
+        "A run of 3 or more digits: . before its last 1 digits.",
+        "3+ digits: dot the last 1."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: . goes before the last 1 digits.",
+        "A run of 5 or more digits: . before its last 1 digits.",
+        "5+ digits: dot the last 1."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: . goes before the last 1 digits.",
+        "A run of 8 or more digits: . before its last 1 digits.",
+        "8+ digits: dot the last 1."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: . goes before the last 2 digits.",
+        "A run of 3 or more digits: . before its last 2 digits.",
+        "3+ digits: dot the last 2."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: . goes before the last 2 digits.",
+        "A run of 5 or more digits: . before its last 2 digits.",
+        "5+ digits: dot the last 2."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: . goes before the last 2 digits.",
+        "A run of 8 or more digits: . before its last 2 digits.",
+        "8+ digits: dot the last 2."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: . goes before the last 1,2 digits.",
+        "A run of 3 or more digits: . before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: . goes before the last 1,2 digits.",
+        "A run of 5 or more digits: . before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: . goes before the last 1,2 digits.",
+        "A run of 8 or more digits: . before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: . goes before the last 2,1 digits.",
+        "A run of 3 or more digits: . before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: . goes before the last 2,1 digits.",
+        "A run of 5 or more digits: . before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: . goes before the last 2,1 digits.",
+        "A run of 8 or more digits: . before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: . goes before the last 2,2 digits.",
+        "A run of 3 or more digits: . before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: . goes before the last 2,2 digits.",
+        "A run of 5 or more digits: . before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ".",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: . goes before the last 2,2 digits.",
+        "A run of 8 or more digits: . before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: , goes before the last 1 digits.",
+        "A run of 3 or more digits: , before its last 1 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: , goes before the last 1 digits.",
+        "A run of 5 or more digits: , before its last 1 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: , goes before the last 1 digits.",
+        "A run of 8 or more digits: , before its last 1 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: , goes before the last 2 digits.",
+        "A run of 3 or more digits: , before its last 2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: , goes before the last 2 digits.",
+        "A run of 5 or more digits: , before its last 2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: , goes before the last 2 digits.",
+        "A run of 8 or more digits: , before its last 2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: , goes before the last 1,2 digits.",
+        "A run of 3 or more digits: , before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: , goes before the last 1,2 digits.",
+        "A run of 5 or more digits: , before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: , goes before the last 1,2 digits.",
+        "A run of 8 or more digits: , before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: , goes before the last 2,1 digits.",
+        "A run of 3 or more digits: , before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: , goes before the last 2,1 digits.",
+        "A run of 5 or more digits: , before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: , goes before the last 2,1 digits.",
+        "A run of 8 or more digits: , before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: , goes before the last 2,2 digits.",
+        "A run of 3 or more digits: , before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: , goes before the last 2,2 digits.",
+        "A run of 5 or more digits: , before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ",",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: , goes before the last 2,2 digits.",
+        "A run of 8 or more digits: , before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: : goes before the last 1 digits.",
+        "A run of 3 or more digits: : before its last 1 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: : goes before the last 1 digits.",
+        "A run of 5 or more digits: : before its last 1 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: : goes before the last 1 digits.",
+        "A run of 8 or more digits: : before its last 1 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: : goes before the last 2 digits.",
+        "A run of 3 or more digits: : before its last 2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: : goes before the last 2 digits.",
+        "A run of 5 or more digits: : before its last 2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: : goes before the last 2 digits.",
+        "A run of 8 or more digits: : before its last 2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: : goes before the last 1,2 digits.",
+        "A run of 3 or more digits: : before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: : goes before the last 1,2 digits.",
+        "A run of 5 or more digits: : before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: : goes before the last 1,2 digits.",
+        "A run of 8 or more digits: : before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: : goes before the last 2,1 digits.",
+        "A run of 3 or more digits: : before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: : goes before the last 2,1 digits.",
+        "A run of 5 or more digits: : before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: : goes before the last 2,1 digits.",
+        "A run of 8 or more digits: : before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: : goes before the last 2,2 digits.",
+        "A run of 3 or more digits: : before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: : goes before the last 2,2 digits.",
+        "A run of 5 or more digits: : before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": ":",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: : goes before the last 2,2 digits.",
+        "A run of 8 or more digits: : before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: / goes before the last 1 digits.",
+        "A run of 3 or more digits: / before its last 1 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: / goes before the last 1 digits.",
+        "A run of 5 or more digits: / before its last 1 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: / goes before the last 1 digits.",
+        "A run of 8 or more digits: / before its last 1 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: / goes before the last 2 digits.",
+        "A run of 3 or more digits: / before its last 2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: / goes before the last 2 digits.",
+        "A run of 5 or more digits: / before its last 2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: / goes before the last 2 digits.",
+        "A run of 8 or more digits: / before its last 2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: / goes before the last 1,2 digits.",
+        "A run of 3 or more digits: / before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: / goes before the last 1,2 digits.",
+        "A run of 5 or more digits: / before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: / goes before the last 1,2 digits.",
+        "A run of 8 or more digits: / before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: / goes before the last 2,1 digits.",
+        "A run of 3 or more digits: / before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: / goes before the last 2,1 digits.",
+        "A run of 5 or more digits: / before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: / goes before the last 2,1 digits.",
+        "A run of 8 or more digits: / before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: / goes before the last 2,2 digits.",
+        "A run of 3 or more digits: / before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: / goes before the last 2,2 digits.",
+        "A run of 5 or more digits: / before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": "/",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: / goes before the last 2,2 digits.",
+        "A run of 8 or more digits: / before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: - goes before the last 1 digits.",
+        "A run of 3 or more digits: - before its last 1 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: - goes before the last 1 digits.",
+        "A run of 5 or more digits: - before its last 1 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: - goes before the last 1 digits.",
+        "A run of 8 or more digits: - before its last 1 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: - goes before the last 2 digits.",
+        "A run of 3 or more digits: - before its last 2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: - goes before the last 2 digits.",
+        "A run of 5 or more digits: - before its last 2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: - goes before the last 2 digits.",
+        "A run of 8 or more digits: - before its last 2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: - goes before the last 1,2 digits.",
+        "A run of 3 or more digits: - before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: - goes before the last 1,2 digits.",
+        "A run of 5 or more digits: - before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        1,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: - goes before the last 1,2 digits.",
+        "A run of 8 or more digits: - before its last 1,2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: - goes before the last 2,1 digits.",
+        "A run of 3 or more digits: - before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: - goes before the last 2,1 digits.",
+        "A run of 5 or more digits: - before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2,
+        1
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: - goes before the last 2,1 digits.",
+        "A run of 8 or more digits: - before its last 2,1 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 3,
+      "clauses": [
+        "Digits of 3+: - goes before the last 2,2 digits.",
+        "A run of 3 or more digits: - before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 5,
+      "clauses": [
+        "Digits of 5+: - goes before the last 2,2 digits.",
+        "A run of 5 or more digits: - before its last 2,2 digits."
+      ]
+    },
+    {
+      "sep": "-",
+      "suf": [
+        2,
+        2
+      ],
+      "minLen": 8,
+      "clauses": [
+        "Digits of 8+: - goes before the last 2,2 digits.",
+        "A run of 8 or more digits: - before its last 2,2 digits."
+      ]
+    }
+  ],
+  "counterexample": {
+    "oldClause": "3+ digits: dot the last 2.",
+    "bare": "33834",
+    "literalReading": "338.34",
+    "required": "338,34"
+  },
+  "productionRepair": true
+}

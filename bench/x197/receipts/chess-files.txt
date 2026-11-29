@@ -1,0 +1,8 @@
+.dockerignore	.dockerignore
+.gitignore	.gitignore
+Dockerfile	Dockerfile
+LICENSE	LICENSE
+README.md	README.md
+data	data
+lean	lean
+src	src

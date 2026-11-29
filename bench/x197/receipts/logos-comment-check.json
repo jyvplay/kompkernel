@@ -1,0 +1,5 @@
+{
+  "identicalCompiledCode": true,
+  "sha256": "453e2881a0e47c83ceff65444df9deb30bed11dfa88f8de27e6492dcbd099dd1",
+  "change": "Corrected all-constant-factor hardness overclaim to <8569/8568 unless P=NP for general grammar RHS size; not paid BPE."
+}
