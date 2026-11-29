@@ -12482,3 +12482,25 @@ roundtrips exact. JS782 checks/Python769 pairs; native32 prepared handoffs,
 **0 model executions**. CPU speed probe B/A0.996679,wall0.999602 with regressions:
 rejected, not promoted. OURA83 clause tests; compiler and isolated build pass.
 Both new experimental modules remain unwired. No broad Pareto or native claim.
+
+### X199 — DIAKENON (two-sided historical-gap references; experimental)
+DIAKENON (gap): JSON null restores a uniquely valued nonempty historical substring
+between the last k decoded scalars and first k scalars of the next literal.
+All antecedents must agree; no transmitted length/address. k=8/16,gap≤256,
+source≤6000 Unicode scalars. Greedy≤5 length proposals per site, not optimal;
+conservative O(n²Gk) reference search, CPU-bound, parent trials180s wall capped.
+Classical context-copy ancestry, compared with DEIKTIS/ANAPHORA-FOLD; all-stack
+semantic novelty NOT certified. Related paper Ellert/Kociumaka2026,
+arXiv2602.11324 concerns word-RAM synchronizing sets, not this codec's bound.
+
+Fresh29-lane replay: **11962 tokens, all messages identical to X198**. Ops8078,
+code2013,prose1770,other101. Leaders remain ls-l5194→1310, JSON1152→653,
+email629→486,cue513→101; relative ops prices582→118. Optional existing
+SYNAIRESIS email485/vmstat143 retained. Full generalized list:
+`bench/x199/receipts/leaders.json`.
+
+Parent-aware tournament30 exact trials (23 EPOMENO+7 DIAKENON),zero frontier
+wins. Alternate DIAKENON widths save14 tokens against direct-best choices,
+but still lose88/138 against email/findmnt incumbents. JS471 checks,Python460
+pairs; five control families1650 checks/482 attacks. Native2 handoffs,0 runs;
+no new whole-stack speed gain. Compiler/build pass. No production wiring.

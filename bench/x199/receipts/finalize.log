@@ -1,0 +1,102 @@
+{
+  "canonicalCompleted": 29,
+  "canonicalTokens": 11962,
+  "missing": [],
+  "changed": [],
+  "paidTrials": 30,
+  "groups": [
+    {
+      "kind": "diakenon",
+      "path": "bench/holdout-work/email-thread.txt",
+      "plans": 2,
+      "exact": 2,
+      "baseline": 486,
+      "directBestParentTokens": 588,
+      "parentBestTokens": 574,
+      "bestRank": 1,
+      "saved": -88
+    },
+    {
+      "kind": "diakenon",
+      "path": "bench/holdout-work/unified-diff.patch",
+      "plans": 2,
+      "exact": 2,
+      "baseline": 411,
+      "directBestParentTokens": 506,
+      "parentBestTokens": 506,
+      "bestRank": 0,
+      "saved": -95
+    },
+    {
+      "kind": "diakenon",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "plans": 1,
+      "exact": 1,
+      "baseline": 381,
+      "directBestParentTokens": 471,
+      "parentBestTokens": 471,
+      "bestRank": 0,
+      "saved": -90
+    },
+    {
+      "kind": "diakenon",
+      "path": "bench/holdout-x42/findmnt.txt",
+      "plans": 2,
+      "exact": 2,
+      "baseline": 385,
+      "directBestParentTokens": 537,
+      "parentBestTokens": 523,
+      "bestRank": 1,
+      "saved": -138
+    },
+    {
+      "kind": "epomeno",
+      "path": "bench/holdout-work/email-thread.txt",
+      "plans": 8,
+      "exact": 8,
+      "baseline": 486,
+      "directBestParentTokens": 581,
+      "parentBestTokens": 578,
+      "bestRank": 2,
+      "saved": -92
+    },
+    {
+      "kind": "epomeno",
+      "path": "bench/holdout-work/kb-article.txt",
+      "plans": 4,
+      "exact": 4,
+      "baseline": 620,
+      "directBestParentTokens": 708,
+      "parentBestTokens": 708,
+      "bestRank": 0,
+      "saved": -88
+    },
+    {
+      "kind": "epomeno",
+      "path": "bench/holdout-work/llm-answer.md",
+      "plans": 4,
+      "exact": 4,
+      "baseline": 664,
+      "directBestParentTokens": 763,
+      "parentBestTokens": 754,
+      "bestRank": 1,
+      "saved": -90
+    },
+    {
+      "kind": "epomeno",
+      "path": "bench/holdout-x41/ps-real.txt",
+      "plans": 7,
+      "exact": 7,
+      "baseline": 381,
+      "directBestParentTokens": 473,
+      "parentBestTokens": 473,
+      "bestRank": 0,
+      "saved": -92
+    }
+  ],
+  "native": "NOT_RUN",
+  "novelty": "NOT_CERTIFIED",
+  "speed": "NO_NEW_WHOLE_STACK_GAIN",
+  "tsc": 0,
+  "build": 0
+}

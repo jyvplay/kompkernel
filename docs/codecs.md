@@ -13169,3 +13169,16 @@ TypeScript and isolated build pass;24 speed A/B wires agree, but the negligible
 aggregate speed difference and lane regressions fail the gate. No speed patch
 is promoted. Native32 handoffs are prepared; **NOT_RUN**. Publication records a
 correctness repair and failed candidates, not a compression breakthrough.
+
+## X199 — DIAKENON and full-parent candidate ranking
+`diakenon.ts` is an experimental two-sided historical-gap codec. It transmits
+neither copy length nor address, but refuses any differing historical gap.
+Greedy bounded proposals, not globally optimal;6000-scalar domain. No claim of
+all-stack novelty or native LLM correctness. See `bench/x199/model.md`.
+
+All30 parent-aware trials decode exactly but lose to canonical. Parent ranking
+can differ from standalone ranking (up to14 tokens recovered here), without
+implying frontier improvement. Fresh canonical replay confirms29 unchanged
+messages/11962 tokens. `bench/x199/README.md` lists tests, grouped leaders,
+resource/timeouts, research scope and remaining gaps. No speed patch or new
+experimental codec is promoted to production.

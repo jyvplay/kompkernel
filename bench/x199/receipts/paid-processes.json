@@ -1,0 +1,242 @@
+[
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-00.json",
+    "status": "complete",
+    "wallSeconds": 27.625511809999978,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-01.json",
+    "status": "complete",
+    "wallSeconds": 23.978498135999985,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-02.json",
+    "status": "complete",
+    "wallSeconds": 26.339821578,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-03.json",
+    "status": "complete",
+    "wallSeconds": 11.19722232700002,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-04.json",
+    "status": "complete",
+    "wallSeconds": 17.315375379999978,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-05.json",
+    "status": "complete",
+    "wallSeconds": 17.503441030999966,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-06.json",
+    "status": "complete",
+    "wallSeconds": 20.35267240899998,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-07.json",
+    "status": "complete",
+    "wallSeconds": 23.319299008999963,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-08.json",
+    "status": "complete",
+    "wallSeconds": 20.27301508300002,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-09.json",
+    "status": "complete",
+    "wallSeconds": 19.404709330000003,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-10.json",
+    "status": "complete",
+    "wallSeconds": 17.707961152999985,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-11.json",
+    "status": "complete",
+    "wallSeconds": 16.32924270000001,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-12.json",
+    "status": "complete",
+    "wallSeconds": 18.820054874999983,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-13.json",
+    "status": "complete",
+    "wallSeconds": 18.600426555000013,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-14.json",
+    "status": "complete",
+    "wallSeconds": 18.92669024899999,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-15.json",
+    "status": "complete",
+    "wallSeconds": 19.215005534,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-16.json",
+    "status": "complete",
+    "wallSeconds": 21.29155359500004,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-17.json",
+    "status": "complete",
+    "wallSeconds": 21.485873751999975,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-18.json",
+    "status": "complete",
+    "wallSeconds": 20.072589677999986,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-19.json",
+    "status": "complete",
+    "wallSeconds": 8.657930747999899,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-20.json",
+    "status": "complete",
+    "wallSeconds": 9.35701660199993,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-21.json",
+    "status": "complete",
+    "wallSeconds": 8.061257645999945,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-22.json",
+    "status": "complete",
+    "wallSeconds": 9.409908148999989,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-23.json",
+    "status": "complete",
+    "wallSeconds": 17.227489856000034,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-24.json",
+    "status": "complete",
+    "wallSeconds": 18.318849065999984,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-25.json",
+    "status": "complete",
+    "wallSeconds": 18.176956957000016,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-26.json",
+    "status": "complete",
+    "wallSeconds": 18.571051249999982,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-27.json",
+    "status": "complete",
+    "wallSeconds": 25.411964686000033,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/unified-diff.patch",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-28.json",
+    "status": "complete",
+    "wallSeconds": 9.533198943999992,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/unified-diff.patch",
+    "mode": "all-plans",
+    "output": "bench/x199/receipts/paid-29.json",
+    "status": "complete",
+    "wallSeconds": 10.220667326000012,
+    "capSeconds": 180
+  }
+]

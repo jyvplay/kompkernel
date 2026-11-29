@@ -1,0 +1,12 @@
+[
+  {
+    path: 'bench/x197/fixtures/ch09-01-unrecoverable-errors-with-panic.md',
+    plans: undefined,
+    refused: 'Error: DIAKENON domain'
+  },
+  {
+    path: 'bench/x197/fixtures/git-symbolic-ref.adoc',
+    plans: 2,
+    refused: undefined
+  }
+]
