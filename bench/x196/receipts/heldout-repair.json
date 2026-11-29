@@ -1,0 +1,4 @@
+{
+  "reason": "Stopped initial heldout before result: baseline field used nonexistent base.tokens. Corrected to reference encode(base.message).length and store full baseline; affected trials restarted from scratch.",
+  "native": "NOT_RUN"
+}

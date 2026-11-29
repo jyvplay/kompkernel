@@ -1,0 +1,23 @@
+{
+  "codecSha256": "ebde33436a5de7cf041c76bfd898c65afc4dd49f47cbd0064826a0cbf695337b",
+  "sources": [
+    {
+      "repo": "git/git",
+      "commit": "acba8bf9753134d9bde89f94369f775838a8c5fe",
+      "path": "Documentation/git-check-ref-format.adoc",
+      "local": "bench/x196/fixtures/git-check-ref-format.adoc",
+      "bytes": 5051,
+      "sha256": "d8275b0a52e7caf8e3700de256c92a29a5c72fb23105c1a4a8a321608228663a",
+      "priorMatches": []
+    },
+    {
+      "repo": "rust-lang/book",
+      "commit": "c976903459e37407cfa6964530ea3469957b3549",
+      "path": "src/ch06-03-if-let.md",
+      "local": "bench/x196/fixtures/ch06-03-if-let.md",
+      "bytes": 6634,
+      "sha256": "f6fcaea8b33c8a39aedc4209b7b8bb57a389ab8c64ff051a1793f0c0e025e1da",
+      "priorMatches": []
+    }
+  ]
+}

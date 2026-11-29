@@ -1,0 +1,13 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {encode} from 'gpt-tokenizer/encoding/o200k_base';import {dekaphonPlans,dekaphonRead,dekaphonUndo,dekaphonLengths} from '../../src/lib/omega/dekaphon';
+let checks=0,seed=196;const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed;};const weights=[];
+for(let i=0;i<300;i++){const w=Array.from({length:1+random()%100},()=>1+random()%200),lengths=dekaphonLengths(w);assert.ok(lengths.reduce((s,l)=>s+10**(12-l),0)<=10**12);weights.push({weights:w,lengths});checks++;}
+const pairs:any[]=[],sources=['',' ','  ','a a a','000 01 000\r\n','😀 a 😀\t\0 a\r\n','a\r\nb\n','é e\u0301 😀','0123456789'];
+for(let n=0;n<=6;n++)for(let i=0;i<3**n;i++){let code=i;const a=[];for(let j=0;j<n;j++){a.push(['alpha','bravo',''][code%3]);code=Math.floor(code/3);}sources.push(a.join(' '));}
+for(const source of sources)for(const p of dekaphonPlans(source)){assert.equal(dekaphonRead(p.message),source);assert.equal(p.tokens,encode(p.message).length);pairs.push({folded:p.folded,mode:p.mode,source});checks+=2;}
+const attacks=['[]\n0','[["a","a"]]\n0','[["a"]]\n','[["a"]]\n1','[["a"]]\n0\n','[["a"]]\n-0','[["a"],[]]\n0',JSON.stringify([Array.from({length:11},(_,i)=>String(i))])+'\n0','[[1]]\n0','[["a"]]\n'+'0'.repeat(12001),'[["'+('a'.repeat(128))+'"]]\n'+'0'.repeat(500),'[["\\ud800"]]\n0'];
+for(const body of attacks){assert.throws(()=>dekaphonUndo(body,'space'));checks++;}assert.throws(()=>dekaphonLengths([]));assert.throws(()=>dekaphonLengths([0]));assert.throws(()=>dekaphonPlans('\ud800'));assert.deepEqual(dekaphonPlans('<|endoftext|>'),[]);checks+=4;
+// Leading zero codes are text, never a numeric scalar.
+assert.equal(dekaphonUndo('[[],["a","b"]]\n000100','space'),'a b a');checks++;
+const files=JSON.parse(fs.readFileSync('bench/x194/receipts/screen.json','utf8')).rows.map((r:any)=>r.path);const rows=[];
+for(const path of files){const source=fs.readFileSync(path,'utf8'),start=performance.now(),plans=dekaphonPlans(source);for(const p of plans){assert.equal(dekaphonUndo(p.folded,p.mode),source);assert.equal(p.tokens,encode(p.message).length);pairs.push({folded:p.folded,mode:p.mode,source});checks+=2;}rows.push({path,raw:encode(source).length,ms:performance.now()-start,plans});console.log(path,plans.length,plans[0]?.tokens);}
+fs.writeFileSync('bench/x196/receipts/screen.json',JSON.stringify({checks,sources:files.length,rows},null,2));fs.writeFileSync('bench/x196/receipts/unit-pairs.json',JSON.stringify(pairs));fs.writeFileSync('bench/x196/receipts/weights.json',JSON.stringify(weights));fs.writeFileSync('bench/x196/receipts/attacks.json',JSON.stringify(attacks));console.log({checks,pairs:pairs.length});

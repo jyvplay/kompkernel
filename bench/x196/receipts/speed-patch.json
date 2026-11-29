@@ -1,0 +1,22 @@
+{
+  "production": false,
+  "scope": "Replace 3-byte open-addressed rank lookup by flat 24-bit Int32 table. 64 MiB table, not memory-neutral; related X176 paged radix attempt acknowledged.",
+  "edits": [
+    [
+      "/const H3_BITS = 18;[\\s\\S]*?const H3_VAL = new Int32Array\\(H3_SIZE\\);/",
+      "const PAIR3 = new Int32Array(1 << 24).fill(-1);"
+    ],
+    [
+      "/    const put3 = \\(k: number, rank: number\\) => \\{[\\s\\S]*?\\n    \\};/",
+      "    const put3 = (k: number, rank: number) => { PAIR3[k]=rank; };"
+    ],
+    [
+      "/    H3_KEY.fill\\(-1\\);/",
+      "    PAIR3.fill(-1);"
+    ],
+    [
+      "/  if \\(n === 3\\) \\{\\n    \\/\\/ X82 SPEED:[\\s\\S]*?\\n  \\}\\n  if \\(n === 4\\)/",
+      "  if (n === 3) { const v=PAIR3[(b[s]<<16)|(b[s+1]<<8)|b[s+2]]; return v<0?INF:v; }\n  if (n === 4)"
+    ]
+  ]
+}
