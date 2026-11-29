@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "wallSeconds": 398.6821915329999,
+  "capSeconds": 480,
+  "reason": "Isolated larger-budget rerun of timed-out canonical lane; original timeout retained"
+}

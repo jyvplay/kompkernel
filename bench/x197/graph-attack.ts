@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import {dromosUndo} from '../../src/lib/omega/dromos';let checks=0,accepted=0;
+for(let n=1;n<=5;n++)for(let code=0;code<(n+1)**n;code++){let q=code;const edges:number[]=[];for(let i=0;i<n;i++){edges.push(q%(n+1)-1);q=Math.floor(q/(n+1));}let valid=true;for(let i=0;i<n;i++){const seen=new Set<number>();let p=i;while(p>=0&&!seen.has(p)){seen.add(p);p=edges[p];}if(p>=0){valid=false;break;}}
+ const wire=JSON.stringify(edges.map(p=>p<0?'a':[p,1]));if(valid){assert.equal(dromosUndo(wire),'a'.repeat(n));accepted++;}else assert.throws(()=>dromosUndo(wire));checks++;}
+const out={checks,accepted,refused:checks-accepted,scope:'all literal/copy functional graphs through five characters, including self loops and unreachable cycles'};fs.writeFileSync('bench/x197/receipts/graph-attack.json',JSON.stringify(out,null,2));console.log(out);

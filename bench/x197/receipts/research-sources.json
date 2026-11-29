@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "anthropics/zeta-23-lean",
+    "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "path": "zeta23/Zeta23/MV/Spacing.lean",
+    "file": ".cache/x197/research/anthropics-Spacing.lean",
+    "sha256": "2a5ef294bdf97c606bdb01d60d90425b0580dbca8d0a7b6cf4f5c5bfb9858626",
+    "kernel": "NOT_RUN"
+  },
+  {
+    "repo": "openai/math",
+    "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "path": "lean/OAI/Computability/Superstring/CountSort.lean",
+    "file": ".cache/x197/research/openai-CountSort.lean",
+    "sha256": "3988d79c02080a8fc2d2a7d67c10c4fb0c5b93b5b9fa64f2c1984a6de6b24256",
+    "kernel": "NOT_RUN"
+  },
+  {
+    "repo": "openai/math",
+    "commit": "204e5f8f8a301d647f4bea76a5834e04fd2399ff",
+    "path": "history.md",
+    "file": ".cache/x197/research/openai-history.md",
+    "sha256": "f065ee13679f380356359eb09242b93187efe1a864e92780ed5a8b5b23ed4484",
+    "kernel": "NOT_RUN"
+  }
+]

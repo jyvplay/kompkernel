@@ -1,0 +1,6 @@
+{
+  checks: 8476,
+  accepted: 1441,
+  refused: 7035,
+  scope: 'all literal/copy functional graphs through five characters, including self loops and unreachable cycles'
+}

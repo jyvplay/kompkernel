@@ -1,0 +1,334 @@
+{
+  "pgnSha256": "cfdcc3e15ff40d5b38da3b13dec1ebbf6f54ab33a08a113594c9d1844f21a5da",
+  "legalPlies": 190,
+  "fen": "1Q1Qn1b1/Q3P2q/2k2r2/Q3QN2/pP1Q1P2/b1NKB2r/2Rn2R1/1q1q3B w - - 11 96",
+  "library": "python-chess",
+  "version": "1.11.2",
+  "legal": 63,
+  "checking": 63,
+  "mate": 23,
+  "moves": [
+    {
+      "move": "d8e8",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d8c8",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "d8d7",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d8c7",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "d8d6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "d8b6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d8d5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "b8c8",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "b8a8",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "b8c7",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "b8b7",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "b8d6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "b8b6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "b8b5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a7a8",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a7d7",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a7c7",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "a7b7",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a7b6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a7a6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a7c5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "e5c7",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "e5f6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "e5e6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "e5d6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "e5d5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "e5c5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "e5b5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "e5e4",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "a5c7",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "a5b6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a5a6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a5d5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "a5c5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a5b5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "a5a4",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d4d7",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d4d6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "d4b6",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d4d5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "d4c5",
+      "check": true,
+      "mate": true
+    },
+    {
+      "move": "d4e4",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "d4c4",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3d5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3b5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3e4",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3a4",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3e2",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3a2",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3d1",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "c3b1",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g8",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g7",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g6",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g5",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g4",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g3",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2h2",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2f2",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2e2",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2d2",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "g2g1",
+      "check": true,
+      "mate": false
+    },
+    {
+      "move": "b4b5",
+      "check": true,
+      "mate": false
+    }
+  ],
+  "repo": "double-ai/double-check",
+  "commit": "d2fc22e3bc0b675acc18dd53d8e3003c8eceae3a",
+  "readmeSha256": "ee1bcc3600a94ad8a19b2cc1fae3f5493a69d7108c3b9079e4f67e24bd004dc5",
+  "reachability": "190 legal plies from standard initial position",
+  "upperBound": "NOT_RUN",
+  "Lean": "NOT_RUN",
+  "scope": "finite witness and reaching-game replay only; no proof of maximum"
+}

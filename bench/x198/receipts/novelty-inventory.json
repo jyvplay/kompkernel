@@ -1,0 +1,1789 @@
+{
+  "scope": "all omega TS files; lexical screen only, not semantic novelty certification",
+  "files": [
+    {
+      "file": "src/lib/omega/abacus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aeon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aether.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aetos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aither.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/akolouthia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/akolouthia2.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/akribeia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/akribos-parent.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/akrostichis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aleph.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aleph.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/allomorph.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/alphafold.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ambient.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/amphora.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anadiplosis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anagnorisis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anagraphe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anakykli.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anamnesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ananke.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anaphora-fold.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anaphora.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anaplasis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/anastrophe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/antikleis-parent.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/antikleis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/antiphon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/apeiron.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/apex.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/apex.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/apographe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/apotome.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/apousia.ts",
+      "terms": [
+        "finite-context"
+      ]
+    },
+    {
+      "file": "src/lib/omega/arche.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/archetypon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ariadne.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/arithmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/arkesis-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/arkesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/astraea.ts",
+      "terms": [
+        "adaptive context"
+      ]
+    },
+    {
+      "file": "src/lib/omega/astral.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/athroismos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/atlas.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/atom-codec-v3.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/atom-codec-v3.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/atom-codec.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/atom-codec.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/atx-release.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/aurora.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/austere.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/auxesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/axiom.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/banyan.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bathmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bematismos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bifront.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bpe-audit.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bpe-fast.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bpe.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/bpe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/brachylogia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/brachys.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/cadmus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/caesura.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/canon-catalog.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chimera.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chiron.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chrismata.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chronos-arena.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chronos-arena.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chronos-v6.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chronos-v6.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/chronos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/circe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/cjk-contractor.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/clock.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/cm.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/cm.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/codec-synthesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/colex.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/column.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/count-memo-generations.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/crasis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/crown.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ctxcopy.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/daedalus-dual.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/daedalus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/decimal-token-count.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/deiktis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dekaphon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dendron.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dendrons.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/desmi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diadochi.ts",
+      "terms": [
+        "finite-context"
+      ]
+    },
+    {
+      "file": "src/lib/omega/diagraphe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diameris.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diaphora.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diastema.before.d.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diastema.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diathesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diexodos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diglossia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dike.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diorthosi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dipigi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/diptychon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dirfold-a.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dirfold.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ditto.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dragi-full.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dragi-full.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/echo.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eclipse.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eidolon.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eidolon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eidos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eikon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eirmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ekdysis-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ekdysis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/elleipsis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/enallage.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/engram.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/engramma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/enkibotismos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/enthymeme.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/epagoge.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/epipsephisis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/episteme.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/epistle.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/epitypos-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/epitypos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eupraxia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/euros.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eustochia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/eutaxia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/euteleia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/euthynteria.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/exodus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/fotar.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/fotia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/gefyra.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/geiton.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/genesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/gennadas.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/glossia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/gnomon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/gramma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/grammikos-parent.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/haplographe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/harmonia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/harmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/helix.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hemera.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hermes-contract.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hermes-fractal.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hermes.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/heuresis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/homoios.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/homosema-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/homosema.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hora.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/horion-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/horion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hydra.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hyle.ts",
+      "terms": [
+        "PPM"
+      ]
+    },
+    {
+      "file": "src/lib/omega/hypercube-v5.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hypercube-v5.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hypergraph.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/hyperion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/icarus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ichnos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/input-memory.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/iris.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/isomorphia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/isoskeles.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/isostathmia-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/isostathmia-parent.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/isostathmia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/janus.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/janus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/json-escape-fold.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kairos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kalligraphos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kallos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kampyli.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kannabos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kanon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kappa.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kartes.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kenoma-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kenoma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kenon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kephalaion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kerma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kernel.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/khoros-operads.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/khoros.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kinetic.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kiones.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kladios.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/klados.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/klimax-parent.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/klimax.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/koine.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kolumn.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/krema.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kryptolysis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kyklograf-frequency.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kyklograf.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kyklos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/kymatia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lakonikos-d.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lakonikos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lattice.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lcp-native.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lethe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lexarithmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lexis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/logistike.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/logos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/logtpl.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ltp.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ltp.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/lumen.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/martys.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/megaepanalipsis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/mekos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/meridian.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/merismos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/meson.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metabole.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metataxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metathesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metatron.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metonomasia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metrida.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/metron.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/mnema.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/mnemosyne.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/moira.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/monodromos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/morph.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/morph.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/morphe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/mosaic.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/nebula.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/nemesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/nest.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/nexus.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/nexus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/noesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/nyx.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/oikonomia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/omega-e8seed.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/omega-e8seed.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/omni-operads.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/omni.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/onomasia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/oracle.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/orbit.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/orion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/orothesia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/orthos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/oura.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/padtab.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/padtab2.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/palimpsest.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/palindromos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/panacea.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/panoptes.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/pantheon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/paradeigma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/parataxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/peras.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/periballon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/perikopi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/periodos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/persistent-dict.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/persistent-dict.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a1.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a10.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a2.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a3.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a4.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a5.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a6.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a7.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a8.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx-a9.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx2.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx3.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phalanx4.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phoenix.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/phrase.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/pinakas.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/pinax.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/platos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/plexus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/plinthos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/polaris.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/polysteli.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/polytropos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/praxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/proagoge.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/probole.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/procrustes.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/prokeno.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/prolepsis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/prometheus-icdm.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/prometheus-icdm.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/pronoia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/prosopon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/prosphysis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/protasis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/protaxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/proteus.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/psephos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/psifida.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ptyche.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/pulse.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/pyknosis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/quantum.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/quasar.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/rank-hash.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/recall.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/registry.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/registry.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/repair.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/reprise.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/rhizoma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/ropi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/rosetta.ts",
+      "terms": [
+        "adaptive context"
+      ]
+    },
+    {
+      "file": "src/lib/omega/scalar.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/schema.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sequoyah.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sibling-template.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sibyl.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sigma.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sigma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/signet.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/solaris.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sphragis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/splice.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stadion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/starlight-inline.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/starlight.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stathmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/steli.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stencil.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stencil.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stentor.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stichomythia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stichos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stigme.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stoibas-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stoibas.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stoichedon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stoicheion.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stoichos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/stoichothetes.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/strand-book.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/strand.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/strata.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/strofos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/sygkollesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syllogismos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/symfraz.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/symmetron.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/symphyia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/symploke.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synairesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synaphe.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synapse.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synarmoge.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synartesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syncope.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syndesmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syndyasmos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synecheia-frontier.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synecheia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synedria.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synergy.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synizesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synkope.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synkrisis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syntagma.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syntaxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/synthesis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syntomia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syntomos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syzeuxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/syzygia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tabmin.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tachos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tachygrafia.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tachys.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tagstack.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tau.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/taxinomasis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/taxis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/telos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tensor.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tessera.ts",
+      "terms": [
+        "PPM"
+      ]
+    },
+    {
+      "file": "src/lib/omega/themis.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/thesi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/thoth.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/timema.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tmematismos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/tomografi.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/trie.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/typos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/utf8-wire.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/uuidfold.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/valence.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/valkyrie.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veltistos.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-a.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-c.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-g.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-k.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-m.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-n.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-p.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-q.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-r.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-s.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-u.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas-w.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/veritas.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/workmeter.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/wrapcanon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/zenith.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/zero.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/zeta.orig.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/zeta.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/zygon.ts",
+      "terms": []
+    },
+    {
+      "file": "src/lib/omega/dromos.ts",
+      "terms": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "path": "bench/holdout-x41/ps-aux-real.txt",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-00.json",
+    "status": "complete",
+    "wallSeconds": 55.085393299999964,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-01.json",
+    "status": "complete",
+    "wallSeconds": 22.611096089000057,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-02.json",
+    "status": "complete",
+    "wallSeconds": 21.404015199000014,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-03.json",
+    "status": "complete",
+    "wallSeconds": 17.70642432300008,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-04.json",
+    "status": "complete",
+    "wallSeconds": 18.703526098999987,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-05.json",
+    "status": "complete",
+    "wallSeconds": 15.373293022999974,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-06.json",
+    "status": "complete",
+    "wallSeconds": 8.059530045999963,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/unified-diff.patch",
+    "mode": "selected",
+    "output": "bench/x198/receipts/paid-07.json",
+    "status": "complete",
+    "wallSeconds": 8.339018495999994,
+    "capSeconds": 180
+  }
+]

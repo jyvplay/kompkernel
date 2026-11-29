@@ -260,7 +260,9 @@ export function ouraClausesFor(
   } else {
     bare.push(`Digits of ${shape.minLen}+: ${sep} goes before the last ${tail} digits.`);
     bare.push(`A run of ${shape.minLen} or more digits: ${sep} before its last ${tail} digits.`);
-    bare.push(`${shape.minLen}+ digits: dot the last ${tail}.`);
+    // X197: "dot" denotes '.', not an arbitrary shape separator. The old
+    // wording also conflated multiple group widths with one insertion point.
+    if (sep === '.' && !many) bare.push(`${shape.minLen}+ digits: dot the last ${tail}.`);
   }
   return bare;
 }

@@ -1,0 +1,5 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {dromosSuffixes,dromosUndo} from '../../src/lib/omega/dromos';let edges=0,forward=0,overlap=0;
+for(const p of JSON.parse(fs.readFileSync('bench/x197/receipts/unit-pairs.json','utf8'))){const a=[...p.source],q=dromosSuffixes(a);let pos=0;for(const r of JSON.parse(p.folded)){if(typeof r==='string'){pos+=[...r].length;continue;}const [at,n]=r;forward+=Number(at>pos);overlap+=Number(Math.max(at,pos)<Math.min(at+n,pos+n));for(let k=0;k<n;k++){assert.equal(a[pos+k],a[at+k]);assert.ok(q.inv[at+k]<q.inv[pos+k]);edges++;}pos+=n;}assert.equal(pos,a.length);}
+// Copy-block self-reference need not be a character cycle: these overlap and terminate.
+assert.equal(dromosUndo('[[1,4],"a"]'),'aaaaa');assert.throws(()=>dromosUndo('[[0,4],"a"]'));
+const out={edges,forward,overlap,checks:'every emitted copy edge strictly descends suffix rank; overlapping grounded vs self-cycle boundary'};fs.writeFileSync('bench/x197/receipts/order-attack.json',JSON.stringify(out,null,2));console.log(out);

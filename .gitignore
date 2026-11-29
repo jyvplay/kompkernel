@@ -350,3 +350,11 @@ bench/x195/*.mjs
 bench/x196/*.mjs
 !bench/x196/*-build.mjs
 .cache/x196/
+
+# X197 generated artifacts
+bench/x197/*.mjs
+!bench/x197/*-build.mjs
+.cache/x197/
+
+# X198 reproducible generated bundles
+/bench/x198/*.mjs

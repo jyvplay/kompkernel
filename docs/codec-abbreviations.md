@@ -12442,3 +12442,43 @@ wall1.01681, additional64MiB table: **rejected**. Production unchanged.
 TypeScript and isolated Vite build pass. Novelty, broad gain, native and speed
 gates unmet; see `bench/x196/README.md`, `model.md`, `portfolio.md`,
 `research.md` and receipts. A merge publishes evidence, not acceptance.
+
+### X197 — DROMOS (experimental; gates pending)
+DROMOS is a final-output-addressed bidirectional macro-scheme implementation:
+JSON literal strings and [scalar-position,length] copies, including forward and
+overlapping references, resolved by a cycle-checking character dependency graph.
+Greedy lexicographic-predecessor LCP search at thresholds8/16/32; not globally
+optimal and not a new mathematical primitive. Fully paid observed trials and
+all12 alternate-parent trials lose to the existing frontier; native NOT_RUN.
+See `bench/x197/model.md`, `portfolio.md`, `research.md` and `STATUS.md`.
+The last complete baseline remains X196:29 lanes/11962 tokens; ops8078,
+code2013,prose1770,other101. X197 pre-repair replay has22/22 identical wires
+so far; a full post-repair replay is pending, so no new leader is asserted.
+Absolute-saving category leaders remain ls-l5194→1310, JSON1152→653,
+email629→486, cue513→101. Optional existing SYNAIRESIS email485/vmstat143
+are still stronger local controls. The OURA 'dot' shorthand contract repair is
+production code and must pass the post-repair frontier before publication.
+
+### X198 — EPOMENO (adaptive last-follower prediction runs; experimental)
+EPOMENO: JSON strings emit ASCII-space fields retaining empties; positive integers
+emit counted predictions from a map of each last-k-field context to its most
+recent follower. Update on every emitted field. No shipped rule dictionary,
+FIFO follower queues, model logits, or private source state. Context widths1/2/3
+and minimum runs1/2/4/8 give up to12 greedy maximal-run plans, not an optimum.
+Expected linear direct transform/inverse under fixed widths and caps; CPU-bound,
+with180s wall caps on inherited parent trials. Classical finite-context/predictive
+coding ancestry, not certified all-stack novelty. Related2024 primary source
+Delta-Rice (DOI10.21105/joss.06598) illustrates downstream-dependent preprocessing,
+not the origin of a claimed novel predictor or a theorem for paid BPE.
+
+**Completed X198 verification supersedes pending X197 notes above:**29 identical
+canonical wires/11962 tokens after OURA repair; ops22/8078, code3/2013,
+prose3/1770,other1/101. Category absolute leaders remain ls-l5194→1310,
+JSON1152→653,email629→486,cue513→101; relative ops prices582→118.
+Existing optional SYNAIRESIS email485/vmstat143 remain stronger local controls.
+See `bench/x198/receipts/leaders.json` for every lane grouped by category.
+EPOMENO205 direct plans and8 fully paid parent trials: **zero wins**, all8 parent
+roundtrips exact. JS782 checks/Python769 pairs; native32 prepared handoffs,
+**0 model executions**. CPU speed probe B/A0.996679,wall0.999602 with regressions:
+rejected, not promoted. OURA83 clause tests; compiler and isolated build pass.
+Both new experimental modules remain unwired. No broad Pareto or native claim.

@@ -1,0 +1,129 @@
+[
+  {
+    "term": "2410.07602",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "researchportal.helsinki.fi",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x192/research.md"
+    ]
+  },
+  {
+    "term": "inria.hal.science",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "2506.14734",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x144b/research.md",
+      "HEAD:bench/z51/REPORT.md",
+      "HEAD:docs/codec-abbreviations.md"
+    ]
+  },
+  {
+    "term": "2602.10177",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x46/X46.md"
+    ]
+  },
+  {
+    "term": "lexicographic pars",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "bidirectional macro",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x138/research.md",
+      "HEAD:bench/x146/research.md",
+      "HEAD:bench/x155/research.md",
+      "HEAD:bench/x174/research.md",
+      "HEAD:bench/x186/research.md",
+      "HEAD:bench/x191/research.md"
+    ]
+  },
+  {
+    "term": "Daciuk",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/z53/REPORT.md"
+    ]
+  },
+  {
+    "term": "Tunstall",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "rd.ntt",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "lex-parse",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x155/research.md"
+    ]
+  },
+  {
+    "term": "DROMOS",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x115/research/docs-draft.md",
+      "HEAD:bench/x115/research/protocol.md",
+      "HEAD:bench/x173/README.md",
+      "HEAD:bench/x173/research.md",
+      "HEAD:bench/x174/README.md",
+      "HEAD:bench/x178/research.md",
+      "HEAD:bench/x180/README.md",
+      "HEAD:bench/x180/research.md",
+      "HEAD:bench/x181/research.md",
+      "HEAD:bench/x182/research.md",
+      "HEAD:bench/x183/research.md",
+      "HEAD:bench/x184/portfolio.md",
+      "HEAD:bench/x185/model.md",
+      "HEAD:bench/x188/research.md",
+      "HEAD:bench/x189/portfolio.md",
+      "HEAD:bench/x190/model.md",
+      "HEAD:bench/x191/README.md",
+      "HEAD:bench/x191/model.md",
+      "HEAD:bench/x191/novelty.md",
+      "HEAD:bench/x192/novelty.md",
+      "HEAD:bench/x193/novelty.md",
+      "HEAD:bench/x193/portfolio.md",
+      "HEAD:bench/x194/portfolio.md",
+      "HEAD:bench/x195/portfolio.md",
+      "HEAD:bench/x196/portfolio.md",
+      "HEAD:bench/x196/research.md",
+      "HEAD:docs/codec-abbreviations.md",
+      "HEAD:docs/codecs.md",
+      "HEAD:src/lib/omega/monodromos.ts",
+      "HEAD:src/lib/omega/palindromos.ts"
+    ]
+  },
+  {
+    "term": "final-output-addressed",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "maxwell-chess-record-63-checks",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/x136/research.md",
+      "HEAD:bench/x144/research.md",
+      "HEAD:bench/x166/research.md",
+      "HEAD:bench/x173/research.md",
+      "HEAD:bench/x174/research.md",
+      "HEAD:bench/x187/research.md"
+    ]
+  }
+]

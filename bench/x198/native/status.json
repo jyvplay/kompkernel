@@ -1,0 +1,7 @@
+{
+  "status": "NOT_RUN",
+  "cases": 32,
+  "canonical": 29,
+  "candidates": 3,
+  "reason": "No model endpoint used. Public prompts only; grader/source inaccessible to participant."
+}

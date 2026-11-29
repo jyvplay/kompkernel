@@ -1,0 +1,98 @@
+[
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "alternate-1",
+    "output": "bench/x197/receipts/alternate-00.json",
+    "status": "complete",
+    "wallSeconds": 69.00835481600006,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "alternate-2",
+    "output": "bench/x197/receipts/alternate-01.json",
+    "status": "complete",
+    "wallSeconds": 88.00858844699997,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "alternate-1",
+    "output": "bench/x197/receipts/alternate-02.json",
+    "status": "complete",
+    "wallSeconds": 50.84246014100006,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "alternate-2",
+    "output": "bench/x197/receipts/alternate-03.json",
+    "status": "complete",
+    "wallSeconds": 50.446360488000096,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "alternate-1",
+    "output": "bench/x197/receipts/alternate-04.json",
+    "status": "complete",
+    "wallSeconds": 64.89220902,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "alternate-2",
+    "output": "bench/x197/receipts/alternate-05.json",
+    "status": "complete",
+    "wallSeconds": 64.16456706999998,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "alternate-1",
+    "output": "bench/x197/receipts/alternate-06.json",
+    "status": "complete",
+    "wallSeconds": 40.51753875099996,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "alternate-2",
+    "output": "bench/x197/receipts/alternate-07.json",
+    "status": "complete",
+    "wallSeconds": 47.926336754999966,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "alternate-1",
+    "output": "bench/x197/receipts/alternate-08.json",
+    "status": "complete",
+    "wallSeconds": 39.72380003000001,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "alternate-1",
+    "output": "bench/x197/receipts/alternate-10.json",
+    "status": "complete",
+    "wallSeconds": 40.56628987799991,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "alternate-2",
+    "output": "bench/x197/receipts/alternate-09.json",
+    "status": "complete",
+    "wallSeconds": 64.97365054299996,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "alternate-2",
+    "output": "bench/x197/receipts/alternate-11.json",
+    "status": "complete",
+    "wallSeconds": 39.47463355799994,
+    "capSeconds": 180
+  }
+]
