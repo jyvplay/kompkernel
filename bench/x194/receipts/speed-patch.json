@@ -1,0 +1,4 @@
+{
+  "production": false,
+  "change": "Dispatch chunks >128 bytes to existing exact adjacency heap, versus >1024. No search budget or token model change."
+}

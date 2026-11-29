@@ -12355,3 +12355,27 @@ rejected: 24 identical wires, CPU B/A 0.993406, wall 0.992356, lane regressions;
 no significant speed gain or production patch. Eight final validation commands
 passed, including TypeScript and Vite. Research, six independent mechanism
 branches and unresolved interfaces: `bench/x193/{README,model,portfolio,novelty,research}.md`.
+
+
+### X194 — PROTAXIS (ΠΡΟΤΑΞΙΣ), experimental lexical rank codec
+
+Bounded distinct-word move-to-front references: 24 Greek markers, ASCII words,
+minimum lengths 4/8/12, exact separators/case, no rescanning. Full instruction
+key and parent wire paid. Local token-greedy substitutions and six-configuration
+search are **not globally optimal**. Classical MTF ancestry; overlap with MNEMA
+means all-stack novelty **NOT_ESTABLISHED**. Unwired; domain and inverse invariant
+in `bench/x194/model.md`, exact implementation `src/lib/omega/protaxis.ts`.
+
+3,569 JS checks; Python 1,782 roundtrips/nine malformed refusals; five existing
+controls rerun for 681 roundtrips/41 files. Ten paid parent jobs: eight exact,
+two timeouts, **zero wins**. Native: eight frozen prompts, **NOT_RUN**, zero actual
+trials. No broad paid improvement or fresh heldout superiority established.
+
+Fresh canonical replay: **29 identical wires / 11,962 tokens**. Category totals
+unchanged: prose 1770, ops 8078, code 2013, other 101. Local absolute-saving
+leaders: email 486, ls-l 1310, JSON 653, cue 101; ops relative prices 118.
+Earlier heap-dispatch speed trial: 24 identical wires, CPU B/A 0.98048544,
+wall B/A 0.98169831; **rejected** against ≥10% whole-stack gate. Production BPE
+unchanged. TypeScript/Vite passed. Full evidence and explicit unmet requirements:
+`bench/x194/README.md`; six artifacts and individual lab reviews in its companion
+portfolio/research files. Publication is not scientific acceptance.

@@ -1,0 +1,10 @@
+Decode payload first. Scan ASCII words and single Greek markers left to right, without rescanning replacements. Markers αβγδεζηθικλμνξοπρστυφχψω index a list from 1. Initially empty. After each decoded word of at least 4 letters, remove its old entry, prepend it, and retain the first 24 distinct words. A marker emits its indexed word before updating the list. Preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§ه     ا ر0فار.دفرافي:ة      ا05يضهدرةحض50 [خ
+    از]خت]
+های/ل1میلصیليق4پ]
+   اجیرہيرH-eventsۇ/uقيب βطحrcuش γء_wqزىض49 [سة49اینδك2وd¶# sourceي ps -eo pid,user,pcpu,pmem,etime,args --sort=-εا(real)
+    PID USERه%CPU %MEM     ELAPSED COMMAND
+ اال553 κ     الرق 15.7 اهركي59 nodeایtmpی_run_ل539.mjs
+ اال229 rootهفقافقةقرایusr/bin/envd
+    294بىkworkerۇ3-extق-rsv-conversionپ لقشط_preemptپ كل βحنصر-mm_percpuء لشهدكة50 یsbin/initخقرشىεصلH-kblockوز63شىγۇ2-events_unboundز24 نحنۇل-events_نت9 نحنۇر-flush-254يرپ284شهدلسlib/systemویα-journalوخ67شىεجيلH-θز19شحmigrationمپ252بىjbوك/vda-8پ كر αحksoftirqdمپ306 η+ دكسlibیαیα-networkوخ13 نحنجپ320 _chrony ادرسusrیξیchronydا-F لخ16 εحκجيل-eventsتكشحkthreadوت3بط_gpتق αط_par_gpت5 αحslub_flushwqت6شحnetnsت8بحηجہ_highpriپ لر δحmm_φء11بط_tasks_kthreadپ لكشط_tasks_trace_نز15 نحτجز17بحcpuhpجز18بحβمز22بحκمہ_κز25 نحkdevtmpfsز26بحinet_fragء27شحkauditوز28بحθصل-mm_ξء29شحkhungtaskوز30بحoom_reaperز31بحwriteback]

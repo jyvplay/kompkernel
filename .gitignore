@@ -335,3 +335,8 @@ bench/x192/*.mjs
 bench/x193/*.mjs
 !bench/x193/*-build.mjs
 .cache/x193/
+
+# X194 generated bundles
+bench/x194/*.mjs
+!bench/x194/*-build.mjs
+.cache/x194/
