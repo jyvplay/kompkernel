@@ -1,0 +1,30 @@
+Decode payload first. Scan ASCII words and single Greek markers left to right, without rescanning replacements. Markers αβγδεζηθικλμνξοπρστυφχψω index a list from 1. Initially empty. After each decoded word of at least 4 letters, remove its old entry, prepend it, and retain the first 24 distinct words. A marker emits its indexed word before updating the list. Preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§ҽ/src/lib/ү bҽβ/β.ts
+о0н,ҡ огҡxКонгр], [оxйнгот:утгіу037о,
++   Тdiff --git aҽomegaь+   вт 'Д  for (const r ofа;
+џ γ += r.countаю  єью [оxя+ Г.tsүindex ж 100644
+--- aҽγ/γ.ts
++++ү@@ -и εш loц {
+е00л hiмaы α¶Т/chironГ3f8a1c2..9d4e7bож140,6 +140,7 @@ export interface ChironScriptцю labelт stringаюшт numberаю hiтыая ranges?: Array<[numberны]>;
+ }
+ 
+ θ const CHIRON_SCRIPTS: κ[] = [
+@@ -152,6 +153,18 @@ии ε_εти[] = [
+   { nameвkhmer', μвKhmer letter',шу178онлу1800 },
+ ю{ивcjk', δвChinese character',шу4eен hiумео },
+яць δвpolyglot',
+ьивGreek, Hebrewн Armenianн Georgianн Thai or Indic μ',
+ьшілі χт [
+є037К04ер053К059ор059К06ер09ей980],
+є098Комеромейм8ором80йbероb80йc00],
+ь ],
+я },
+ ];
+ 
+ τ poolCache = new Map<stringны[]>();
+Т/ariadneГ1a2b3c4..5e6f7a8ж848,10 +848,14 @@ function assignmentGain(rulesт Rule[], poolт κ[]): numberц-  let total =ҡа-Д η)џ-  return γая letы =ҡа+Ди)цьџь if (r.adjacent) γ += r.β * о.5ая }
+я ζ Math.round(total);
+ }
+ 
+ ξ searchGain(ιт ξ[], ξт ξ[], budgetMs: ο):ыц

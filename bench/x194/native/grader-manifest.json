@@ -1,0 +1,58 @@
+[
+  {
+    "id": "paid-02",
+    "prompt": "bench/x194/native/public/paid-02.txt",
+    "promptSHA256": "255cf2e1d5e59002a2d1c538ebda5ec22b95fa2003b0d60a38f35ba8d0bdcd8a",
+    "expectedSHA256": "7c5c7f1929a6da13fad81a2a6f5c55106cf70105c356a03deca8c5cb15c280bf",
+    "source": "bench/holdout-work/llm-answer.md"
+  },
+  {
+    "id": "paid-03",
+    "prompt": "bench/x194/native/public/paid-03.txt",
+    "promptSHA256": "4fd874433be54f170d4707700f8c0f3c9779ea5c0ef545f5a537638c7e1ac114",
+    "expectedSHA256": "fb609b06e6f995f5fd1465b86e19da67e52c75643015e2ab8ef654644ae01324",
+    "source": "bench/holdout-work/email-thread.txt"
+  },
+  {
+    "id": "paid-04",
+    "prompt": "bench/x194/native/public/paid-04.txt",
+    "promptSHA256": "c2bfe0f980c34e38a8f477ce01fb20d324e20158cb4f3bd0a4c1d4026d1a4143",
+    "expectedSHA256": "9567accc566c445b81a6c035c865aec6d7078e3bb56c62784de3f176aac8017d",
+    "source": "bench/holdout/code-ts.txt"
+  },
+  {
+    "id": "paid-05",
+    "prompt": "bench/x194/native/public/paid-05.txt",
+    "promptSHA256": "d2e004be4fa9c3de5e1d75390422cd7b7e9fbdf6df2258c6418f150cdd30504d",
+    "expectedSHA256": "197c018cbe936e15fb52b81073b14b30b2f9042fe11ad806a129406a48586c3e",
+    "source": "bench/holdout-x41/node-help.txt"
+  },
+  {
+    "id": "paid-06",
+    "prompt": "bench/x194/native/public/paid-06.txt",
+    "promptSHA256": "7b8ca0b9faddc307eb16f17047e9ffa11def4cd2274f0ddd26f0bef0905053af",
+    "expectedSHA256": "cd9d8d7ba73a8762626f591c6e9acbc0d761f78356eac923f83a490ebe26ead9",
+    "source": "bench/holdout-x42/findmnt.txt"
+  },
+  {
+    "id": "paid-07",
+    "prompt": "bench/x194/native/public/paid-07.txt",
+    "promptSHA256": "f5c73d8230986debbf2f3f578991cc11bb7ec62e5b3635e4c969341c353296d7",
+    "expectedSHA256": "a52339a22f70d2d4a3503f5f1ea86b7b232710d9e1074df6aca8dc3448b59eb4",
+    "source": "bench/holdout-x41/ps-real.txt"
+  },
+  {
+    "id": "paid-08",
+    "prompt": "bench/x194/native/public/paid-08.txt",
+    "promptSHA256": "92f6781f4979d6c47c95eb9bbb93faaa6254730c008fddc569ee963932c7aae8",
+    "expectedSHA256": "d220bfb7a912670e0217b99760f41d40f41e7fab5ceda93f552aebf5ee4744c6",
+    "source": "bench/holdout-work/kb-article.txt"
+  },
+  {
+    "id": "paid-09",
+    "prompt": "bench/x194/native/public/paid-09.txt",
+    "promptSHA256": "dd1e9ca02096d37a3a1efa9c0eb588d40852f295626071ca6b9e16a39fb17259",
+    "expectedSHA256": "ff6cc959f8d6c19505c6d1939b667a3ea3bfcf2a57a3e77d5c8ce9d255823d30",
+    "source": "bench/holdout-work/unified-diff.patch"
+  }
+]

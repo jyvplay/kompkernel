@@ -1,0 +1,7 @@
+{
+  "status": "NOT_RUN",
+  "prompts": 8,
+  "actualTrials": 0,
+  "reason": "No native model endpoint exposed. Public prompts contain only paid wire; private grading manifest is not model input.",
+  "conditions": "One user message, no special system prompt, skills, tools, training or source access. Compare returned UTF-8 bytes exactly; no whitespace cleanup."
+}

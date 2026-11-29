@@ -1,0 +1,206 @@
+Euler edge multiset bench/holdout-x41/ls-l-real.txt 2
+Euler edge multiset bench/holdout-x41/ps-aux-real.txt 1
+Euler edge multiset bench/holdout-x42/dpkg-l.txt 1
+Euler edge multiset bench/holdout/json-pkg.txt 4
+Euler edge multiset bench/holdout-x40/metrics.tsv 0
+Euler edge multiset bench/holdout-x41/ls-real.txt 5
+Euler edge multiset bench/holdout-x42/df-h.txt 1
+Euler edge multiset bench/holdout-work/llm-answer.md 6
+Euler edge multiset bench/holdout-tbl/df-h.txt 0
+Euler edge multiset bench/holdout-work/email-thread.txt 6
+Euler edge multiset bench/holdout-x41/du-real.txt 1
+Euler edge multiset bench/holdout-x42/lsblk.txt 1
+Euler edge multiset bench/holdout-x42b/uptime-w.txt 1
+Euler edge multiset bench/holdout-tbl/kubectl-get-pods.txt 0
+Euler edge multiset bench/holdout/code-ts.txt 8
+Euler edge multiset bench/holdout-x41/apt-real.txt 1
+Euler edge multiset bench/holdout-x41/node-help.txt 7
+Euler edge multiset bench/holdout-x42/findmnt.txt 1
+Euler edge multiset bench/holdout-x40/cue-sheet.md 0
+Euler edge multiset bench/holdout-x42/ps-ef.txt 1
+Euler edge multiset bench/holdout-x41/df-real.txt 1
+Euler edge multiset bench/holdout-x41/ps-real.txt 1
+Euler edge multiset bench/holdout-x40/prices.csv 0
+Euler edge multiset bench/holdout-tbl/psql-output.txt 1
+Euler edge multiset bench/holdout-tbl/markdown-table.md 0
+Euler edge multiset bench/holdout-work/kb-article.txt 4
+Euler edge multiset bench/holdout-work/unified-diff.patch 5
+Euler edge multiset bench/holdout-x42b/free-m.txt 1
+Euler edge multiset bench/holdout-x42b/vmstat.txt 1
+Euler edge multiset bench/x179/fixtures/python_cpython-classes.rst 3
+Euler edge multiset bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md 6
+Euler edge multiset bench/x179/fixtures/kubernetes_website-debug-service.md 7
+Euler edge multiset bench/x181/fixtures/python_cpython-errors.rst 7
+Euler edge multiset bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc 4
+Euler edge multiset bench/x182/fixtures/gitworkflows.adoc 0
+Euler edge multiset bench/x184/fixtures/git_git-git-restore.adoc 6
+Euler edge multiset bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md 3
+Euler edge multiset bench/x191/fixtures/git_git-gitcredentials.adoc 5
+Euler edge multiset bench/x191/fixtures/rust-lang_book-ch05-01-defining-structs.md 6
+Euler edge multiset bench/x193/fixtures/git_git-git-maintenance.adoc 0
+Euler edge multiset bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md 3
+length-sum constraint bench/holdout-x41/ls-l-real.txt 10
+length-sum constraint bench/holdout-x41/ps-aux-real.txt 11
+length-sum constraint bench/holdout-x42/dpkg-l.txt 0
+length-sum constraint bench/holdout/json-pkg.txt 11
+length-sum constraint bench/holdout-x40/metrics.tsv 9
+length-sum constraint bench/holdout-x41/ls-real.txt 11
+length-sum constraint bench/holdout-x42/df-h.txt 5
+length-sum constraint bench/holdout-work/llm-answer.md 11
+length-sum constraint bench/holdout-tbl/df-h.txt 10
+length-sum constraint bench/holdout-work/email-thread.txt 10
+length-sum constraint bench/holdout-x41/du-real.txt 11
+length-sum constraint bench/holdout-x42/lsblk.txt 0
+length-sum constraint bench/holdout-x42b/uptime-w.txt 0
+length-sum constraint bench/holdout-tbl/kubectl-get-pods.txt 11
+length-sum constraint bench/holdout/code-ts.txt 11
+length-sum constraint bench/holdout-x41/apt-real.txt 0
+length-sum constraint bench/holdout-x41/node-help.txt 11
+length-sum constraint bench/holdout-x42/findmnt.txt 11
+length-sum constraint bench/holdout-x40/cue-sheet.md 1
+length-sum constraint bench/holdout-x42/ps-ef.txt 10
+length-sum constraint bench/holdout-x41/df-real.txt 5
+length-sum constraint bench/holdout-x41/ps-real.txt 11
+length-sum constraint bench/holdout-x40/prices.csv 0
+length-sum constraint bench/holdout-tbl/psql-output.txt 6
+length-sum constraint bench/holdout-tbl/markdown-table.md 0
+length-sum constraint bench/holdout-work/kb-article.txt 11
+length-sum constraint bench/holdout-work/unified-diff.patch 11
+length-sum constraint bench/holdout-x42b/free-m.txt 0
+length-sum constraint bench/holdout-x42b/vmstat.txt 0
+length-sum constraint bench/x179/fixtures/python_cpython-classes.rst 0
+length-sum constraint bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md 11
+length-sum constraint bench/x179/fixtures/kubernetes_website-debug-service.md 9
+length-sum constraint bench/x181/fixtures/python_cpython-errors.rst 0
+length-sum constraint bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc 11
+length-sum constraint bench/x182/fixtures/gitworkflows.adoc 0
+length-sum constraint bench/x184/fixtures/git_git-git-restore.adoc 0
+length-sum constraint bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md 11
+length-sum constraint bench/x191/fixtures/git_git-gitcredentials.adoc 0
+length-sum constraint bench/x191/fixtures/rust-lang_book-ch05-01-defining-structs.md 0
+length-sum constraint bench/x193/fixtures/git_git-git-maintenance.adoc 0
+length-sum constraint bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md 11
+positional scatter bench/holdout-x41/ls-l-real.txt 4
+positional scatter bench/holdout-x41/ps-aux-real.txt 2
+positional scatter bench/holdout-x42/dpkg-l.txt 4
+positional scatter bench/holdout/json-pkg.txt 0
+positional scatter bench/holdout-x40/metrics.tsv 1
+positional scatter bench/holdout-x41/ls-real.txt 4
+positional scatter bench/holdout-x42/df-h.txt 1
+positional scatter bench/holdout-work/llm-answer.md 3
+positional scatter bench/holdout-tbl/df-h.txt 1
+positional scatter bench/holdout-work/email-thread.txt 4
+positional scatter bench/holdout-x41/du-real.txt 3
+positional scatter bench/holdout-x42/lsblk.txt 0
+positional scatter bench/holdout-x42b/uptime-w.txt 0
+positional scatter bench/holdout-tbl/kubectl-get-pods.txt 2
+positional scatter bench/holdout/code-ts.txt 4
+positional scatter bench/holdout-x41/apt-real.txt 4
+positional scatter bench/holdout-x41/node-help.txt 4
+positional scatter bench/holdout-x42/findmnt.txt 4
+positional scatter bench/holdout-x40/cue-sheet.md 1
+positional scatter bench/holdout-x42/ps-ef.txt 2
+positional scatter bench/holdout-x41/df-real.txt 1
+positional scatter bench/holdout-x41/ps-real.txt 2
+positional scatter bench/holdout-x40/prices.csv 0
+positional scatter bench/holdout-tbl/psql-output.txt 1
+positional scatter bench/holdout-tbl/markdown-table.md 0
+positional scatter bench/holdout-work/kb-article.txt 4
+positional scatter bench/holdout-work/unified-diff.patch 3
+positional scatter bench/holdout-x42b/free-m.txt 0
+positional scatter bench/holdout-x42b/vmstat.txt 0
+positional scatter bench/x179/fixtures/python_cpython-classes.rst 4
+positional scatter bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md 4
+positional scatter bench/x179/fixtures/kubernetes_website-debug-service.md 4
+positional scatter bench/x181/fixtures/python_cpython-errors.rst 0
+positional scatter bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc 3
+positional scatter bench/x182/fixtures/gitworkflows.adoc 4
+positional scatter bench/x184/fixtures/git_git-git-restore.adoc 4
+positional scatter bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md 4
+positional scatter bench/x191/fixtures/git_git-gitcredentials.adoc 4
+positional scatter bench/x191/fixtures/rust-lang_book-ch05-01-defining-structs.md 0
+positional scatter bench/x193/fixtures/git_git-git-maintenance.adoc 4
+positional scatter bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md 4
+context-sorted numeric stream bench/holdout-x41/ls-l-real.txt 6
+context-sorted numeric stream bench/holdout-x41/ps-aux-real.txt 6
+context-sorted numeric stream bench/holdout-x42/dpkg-l.txt 0
+context-sorted numeric stream bench/holdout/json-pkg.txt 3
+context-sorted numeric stream bench/holdout-x40/metrics.tsv 6
+context-sorted numeric stream bench/holdout-x41/ls-real.txt 6
+context-sorted numeric stream bench/holdout-x42/df-h.txt 3
+context-sorted numeric stream bench/holdout-work/llm-answer.md 3
+context-sorted numeric stream bench/holdout-tbl/df-h.txt 3
+context-sorted numeric stream bench/holdout-work/email-thread.txt 6
+context-sorted numeric stream bench/holdout-x41/du-real.txt 6
+context-sorted numeric stream bench/holdout-x42/lsblk.txt 3
+context-sorted numeric stream bench/holdout-x42b/uptime-w.txt 3
+context-sorted numeric stream bench/holdout-tbl/kubectl-get-pods.txt 6
+context-sorted numeric stream bench/holdout/code-ts.txt 3
+context-sorted numeric stream bench/holdout-x41/apt-real.txt 0
+context-sorted numeric stream bench/holdout-x41/node-help.txt 3
+context-sorted numeric stream bench/holdout-x42/findmnt.txt 6
+context-sorted numeric stream bench/holdout-x40/cue-sheet.md 3
+context-sorted numeric stream bench/holdout-x42/ps-ef.txt 3
+context-sorted numeric stream bench/holdout-x41/df-real.txt 3
+context-sorted numeric stream bench/holdout-x41/ps-real.txt 6
+context-sorted numeric stream bench/holdout-x40/prices.csv 6
+context-sorted numeric stream bench/holdout-tbl/psql-output.txt 6
+context-sorted numeric stream bench/holdout-tbl/markdown-table.md 3
+context-sorted numeric stream bench/holdout-work/kb-article.txt 3
+context-sorted numeric stream bench/holdout-work/unified-diff.patch 6
+context-sorted numeric stream bench/holdout-x42b/free-m.txt 6
+context-sorted numeric stream bench/holdout-x42b/vmstat.txt 6
+context-sorted numeric stream bench/x179/fixtures/python_cpython-classes.rst 0
+context-sorted numeric stream bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md 3
+context-sorted numeric stream bench/x179/fixtures/kubernetes_website-debug-service.md 6
+context-sorted numeric stream bench/x181/fixtures/python_cpython-errors.rst 0
+context-sorted numeric stream bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc 6
+context-sorted numeric stream bench/x182/fixtures/gitworkflows.adoc 0
+context-sorted numeric stream bench/x184/fixtures/git_git-git-restore.adoc 0
+context-sorted numeric stream bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md 3
+context-sorted numeric stream bench/x191/fixtures/git_git-gitcredentials.adoc 0
+context-sorted numeric stream bench/x191/fixtures/rust-lang_book-ch05-01-defining-structs.md 0
+context-sorted numeric stream bench/x193/fixtures/git_git-git-maintenance.adoc 0
+context-sorted numeric stream bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md 3
+overlap reservoir bench/holdout-x41/ls-l-real.txt 4
+overlap reservoir bench/holdout-x41/ps-aux-real.txt 5
+overlap reservoir bench/holdout-x42/dpkg-l.txt 0
+overlap reservoir bench/holdout/json-pkg.txt 3
+overlap reservoir bench/holdout-x40/metrics.tsv 0
+overlap reservoir bench/holdout-x41/ls-real.txt 2
+overlap reservoir bench/holdout-x42/df-h.txt 0
+overlap reservoir bench/holdout-work/llm-answer.md 3
+overlap reservoir bench/holdout-tbl/df-h.txt 0
+overlap reservoir bench/holdout-work/email-thread.txt 4
+overlap reservoir bench/holdout-x41/du-real.txt 1
+overlap reservoir bench/holdout-x42/lsblk.txt 0
+overlap reservoir bench/holdout-x42b/uptime-w.txt 0
+overlap reservoir bench/holdout-tbl/kubectl-get-pods.txt 1
+overlap reservoir bench/holdout/code-ts.txt 6
+overlap reservoir bench/holdout-x41/apt-real.txt 0
+overlap reservoir bench/holdout-x41/node-help.txt 4
+overlap reservoir bench/holdout-x42/findmnt.txt 3
+overlap reservoir bench/holdout-x40/cue-sheet.md 0
+overlap reservoir bench/holdout-x42/ps-ef.txt 3
+overlap reservoir bench/holdout-x41/df-real.txt 0
+overlap reservoir bench/holdout-x41/ps-real.txt 4
+overlap reservoir bench/holdout-x40/prices.csv 0
+overlap reservoir bench/holdout-tbl/psql-output.txt 0
+overlap reservoir bench/holdout-tbl/markdown-table.md 0
+overlap reservoir bench/holdout-work/kb-article.txt 3
+overlap reservoir bench/holdout-work/unified-diff.patch 4
+overlap reservoir bench/holdout-x42b/free-m.txt 0
+overlap reservoir bench/holdout-x42b/vmstat.txt 0
+overlap reservoir bench/x179/fixtures/python_cpython-classes.rst 0
+overlap reservoir bench/x179/fixtures/rust-lang_book-ch09-02-recoverable-errors-with-result.md 5
+overlap reservoir bench/x179/fixtures/kubernetes_website-debug-service.md 5
+overlap reservoir bench/x181/fixtures/python_cpython-errors.rst 0
+overlap reservoir bench/x181/fixtures/git_git-recover-corrupted-blob-object.adoc 6
+overlap reservoir bench/x182/fixtures/gitworkflows.adoc 0
+overlap reservoir bench/x184/fixtures/git_git-git-restore.adoc 0
+overlap reservoir bench/x184/fixtures/rust-lang_book-ch10-03-lifetime-syntax.md 6
+overlap reservoir bench/x191/fixtures/git_git-gitcredentials.adoc 0
+overlap reservoir bench/x191/fixtures/rust-lang_book-ch05-01-defining-structs.md 0
+overlap reservoir bench/x193/fixtures/git_git-git-maintenance.adoc 0
+overlap reservoir bench/x193/fixtures/rust-lang_book-ch04-02-references-and-borrowing.md 5
+{ checks: 681, sources: 41 }

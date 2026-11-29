@@ -1,0 +1,46 @@
+Decode payload first. Scan ASCII words and single Greek markers left to right, without rescanning replacements. Markers αβγδεζηθικλμνξοπρστυφχψω index a list from 1. Initially empty. After each decoded word of at least 8 letters, remove its old entry, prepend it, and retain the first 24 distinct words. A marker emits its indexed word before updating the list. Preserve all other characters; print only.
+¶ k=v. expand repeatedly; print only.
+§о д =Бо0юPartObjectл }
+гольconstъгон constа   В {
+ак;
+Акъз,С => {
+оҳ)Св classс if (б; i++) {
+ап);
+шз themeпро for (let iдБ; i <Л) {
+ОЛайд (өь createClassҷ(CLASS_PART_SEPARATORҭ getGroupIdForArbitraryPropertyИз themeҳӣнве1ң.slice(ез -ет
+у     Кто }д configкі ηЪ};
+ьійδҠ ARBITRARY_PROPERTY_PREFIXє array2ы δЭ EMPTY_CONFLICTSя βЇ call sitesтьүз εТӣMapд createClassЫDefinition(γүүши γЕсtypeofи === 'х) => ({
+оў =>Всαӯ(βч returnНачАР[i];
+Ізыж,
+м.lengthә αэ θ¶/**
+ * Concatenates two arrays faster than the array spread operator.
+ */
+const concatArraysдо(arrayезєҳ // Pre-allocate for better V8 optimizationтон combinedArray = new Array(arrayемо+ємпр arrayембә[i] = arrayеРгрємбә[arrayем + i]дєР л чәк};
+
+// Factory function ensures consistent object shapesтөValidatorObjectдо(classGroupId, validatorхяжоят});
+// Factory ensuresы Classю shapeтөюйnextPart = new Map(), validators = nullзіхиж ижоит});
+const CLASS_PART_SEPARATOR = '-';
+constЭ = [];
+// I use two dots here because one dot is used as prefix forвоgroups in pluginsтьҠдо'arbitrary..'көGroupUtils = configСТMap(configпонВ conflictingClassGroupsжа conflictingClassGroupModifiersКон getClassGroupIdдвNameў.startsWith('[') && β.endsWith(']')Лучҭ(γпо ган classPartsдя.splitҷпа // Classes like `-inset-е` produce an empty string as first classPart. We assume that classes for negative values are used correctly and skip it.тан startIndexді[0] === '' &&әм > е ? е :Бкач getGroupRecursiveӯзи, πпо };
+ н getConflictingClassGroupIdsйψ, hasPostfixModifier)ўО он modifierConflicts = σ[δ]кун baseConflicts = υ[γ]кусεО асδЛ          // Merge base conflicts with modifierята уч concatArrays(δүп уг        // Only ε εтауreturnикаогу // Fall back to without postfix if noиитучы ||Экалачэ[θ] || EMPTY_γко };
+ чВ ωжа μто };
+};
+const πйπз πзвюҳӣPathsLengthдым -ык сγ ===БОчы.ιАн currentClassPart = ζ[ζ];
+ н nextClassю = ζ.nextPart.get(ζпосδОн resultдоι(ηзі + ез δпасresult) return resultАн validatorsдэ.validatorsк сα === nullОч undefinedА // BuildвRest string efficiently by joining fromі onwardsтонидя ===Б ? θ.joinҷ) : β.slice(γ).joinҷпон validatorsLengthдэ.lengthкряб const validatorObjдиРасβ.validator(θ)Луч γ.πкалъч λк};
+/**
+ * Get the class group ID for an arbitrary property.
+ *
+ *о@param className - Theвоname to get the group ID for. Is expected to be string starting with `[` and ending with `]`.
+ */
+ьҭды =>әң).indexOf(':') ===о-е ? η : (()С const contentдяңпон colonIndex = content.indexOf(':');
+ ні = content.slice(0зяпоч β ?Ҡ + γ : ζк})();
+/**
+ * Exported for testing only
+ */төMap = configС constВ themeжавGroupsК ч processClassGroupsӯш};
+// Split into separate functions to maintain monomorphicЇ ζйζИТю();
+  forо(const φ inыОн groupдә[β];
+    processClassesRecursively(groupүзишъчяк};
+constийclassGroupзвюүИн lenдимкр lenбӣDefinitionдяРа processClassЫ л};
+// Split into ξ ξ for each type to ξ ξЇэйθ,эз θИЕstring'О processStringDefinitionӯІІ);
+НЕfunction'О processFunctionЫН processObjectDefinition(δІІшЪІІҳӣюToEditды === '' ? δ : getPart(αзяпо γ.δдәкЪүІИсisThemeGetter(δ)О πӯ(theme), εүшН if ӯ.validators === nullО β.validators = [];
+ъя.valid

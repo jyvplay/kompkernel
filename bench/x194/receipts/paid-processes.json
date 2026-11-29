@@ -1,0 +1,82 @@
+[
+  {
+    "path": "bench/holdout-x41/ls-l-real.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-00.json",
+    "status": "timeout",
+    "wallSeconds": 180.067661667,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-aux-real.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-01.json",
+    "status": "timeout",
+    "wallSeconds": 180.065146437,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-03.json",
+    "status": "complete",
+    "wallSeconds": 39.37397678999997,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/llm-answer.md",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-02.json",
+    "status": "complete",
+    "wallSeconds": 44.761288699999966,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/node-help.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-05.json",
+    "status": "complete",
+    "wallSeconds": 108.54819802599997,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout/code-ts.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-04.json",
+    "status": "complete",
+    "wallSeconds": 117.98208388800003,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x42/findmnt.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-06.json",
+    "status": "complete",
+    "wallSeconds": 49.265795903000026,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-x41/ps-real.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-07.json",
+    "status": "complete",
+    "wallSeconds": 54.43090257999995,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/kb-article.txt",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-08.json",
+    "status": "complete",
+    "wallSeconds": 27.98297499499995,
+    "capSeconds": 180
+  },
+  {
+    "path": "bench/holdout-work/unified-diff.patch",
+    "mode": "selected",
+    "output": "bench/x194/receipts/paid-09.json",
+    "status": "complete",
+    "wallSeconds": 18.953181327999914,
+    "capSeconds": 180
+  }
+]
