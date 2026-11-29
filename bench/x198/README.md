@@ -36,7 +36,7 @@ All eight are message-only reference-reader exact, not merely private encoder-st
 - DROMOS rerun:2933 JS checks,1137 pairs,638 suffix arrays; Python1137 pairs/6 heldout plans/13 malformed/8476 functional graphs.
 - OURA repair:83 clause attacks. Frozen parent reread:41 targeted checks,21/22 exact; the old wrong-dot wire intentionally fails. Recomputed repaired wire1204 tokens decodes exactly. Original invalid wire1200 is not a valid competitor.
 - ARIADNE speed A/B:365899 targeted checks each, identical hashes;24 identical full-stack wires. Aggregate B/A CPU0.996679, wall0.999602; JSON and node-help regress. **Rejected.** Some lightweight tooling overlapped portions, so not pristine causal isolation; no speed patch promoted.
-- TypeScript final check exit0. Isolated Vite build exit0. First concurrent build killed137; retained, not hidden. `git diff --check` passed.
+- TypeScript final check exit0. Isolated Vite build exit0. First concurrent build killed137; retained, not hidden. Source/docs whitespace check passed. The full staged check reports trailing spaces in one exact-byte native prompt and the verbatim Vite log; these bytes are intentionally preserved, not stripped to silence lint.
 -32 frozen native handoffs (29 canonical+3 candidate),14 scorer checks; **zero model responses**. No assertion that an LLM, including this assistant, has source-blind decoded these prompts.
 
 ## Production changes and publication boundary
