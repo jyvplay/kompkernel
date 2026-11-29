@@ -1,0 +1,16 @@
+[
+  {
+    "path": "bench/holdout-work/email-thread.txt",
+    "tomografi": 485,
+    "baseline": 486,
+    "existingSynairesis": 485,
+    "cutOnlyWinningMoves": []
+  },
+  {
+    "path": "bench/holdout-x42b/vmstat.txt",
+    "tomografi": 143,
+    "baseline": 144,
+    "existingSynairesis": 143,
+    "cutOnlyWinningMoves": []
+  }
+]

@@ -1,0 +1,29 @@
+bench/holdout-x41/ls-l-real.txt unsupported 0.3666750000001002
+bench/holdout-x41/ps-aux-real.txt 980->980 prices=2094 2052.97085
+bench/holdout-x42/dpkg-l.txt unsupported 14.35949299999993
+bench/holdout/json-pkg.txt 653->653 prices=1189 489.05789000000004
+bench/holdout-x40/metrics.tsv unsupported 0.04081799999994473
+bench/holdout-x41/ls-real.txt 414->414 prices=1093 307.7781789999999
+bench/holdout-x42/df-h.txt 105->105 prices=98 22.06788299999971
+bench/holdout-work/llm-answer.md 664->664 prices=602 338.52766999999994
+bench/holdout-tbl/df-h.txt unsupported 0.02885199999991528
+bench/holdout-work/email-thread.txt 486->485 prices=1508 507.24877000000015
+bench/holdout-x41/du-real.txt 266->266 prices=285 70.45435199999974
+bench/holdout-x42/lsblk.txt unsupported 0.025482000000010885
+bench/holdout-x42b/uptime-w.txt unsupported 0.01663600000028964
+bench/holdout-tbl/kubectl-get-pods.txt unsupported 0.018417999999655876
+bench/holdout/code-ts.txt 949->949 prices=2090 1326.5073350000002
+bench/holdout-x41/apt-real.txt 813->813 prices=1903 703.9132229999996
+bench/holdout-x41/node-help.txt 846->846 prices=874 461.0403389999992
+bench/holdout-x42/findmnt.txt unsupported 1.6582659999994576
+bench/holdout-x40/cue-sheet.md unsupported 0.016978999999992084
+bench/holdout-x42/ps-ef.txt 296->296 prices=420 99.74709900000016
+bench/holdout-x41/df-real.txt 123->123 prices=98 23.24469500000032
+bench/holdout-x41/ps-real.txt 381->381 prices=474 210.96036300000014
+bench/holdout-x40/prices.csv unsupported 0.11996799999997165
+bench/holdout-tbl/psql-output.txt unsupported 0.020156999999926484
+bench/holdout-tbl/markdown-table.md unsupported 0.016580000000431028
+bench/holdout-work/kb-article.txt 620->620 prices=384 210.54834299999948
+bench/holdout-work/unified-diff.patch 411->411 prices=573 214.4287030000005
+bench/holdout-x42b/free-m.txt unsupported 0.023202999999739404
+bench/holdout-x42b/vmstat.txt 144->143 prices=124 23.571674000000712

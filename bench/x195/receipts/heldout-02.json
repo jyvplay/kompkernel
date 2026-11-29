@@ -1,0 +1,32 @@
+{
+  "path": "bench/x195/fixtures/git_git-git-check-mailmap.adoc",
+  "baseline": 368,
+  "parent": "Before ¶ k=v. expand repeatedly; print only.\n§о$$в<user@host>одmailmapғ any configured др `а--траmailmap-fileл linkgit:gitЦgit-check-дмад-blobн ``янName $$вы`к\nі theс inй andи\tзstdin¶Ц(1)\n====================\n\nNAMEка--\nЦ - Show canonical names and email addresses of contacts\n\n\nSYNOPSISка------\n[verse]\n'git check-mailmap' [<options>] <contact>...\n\n\nDESCRIPTIONка---------\n\nFor eachя'',нов'', orноuser@host$$''\nfrom the command-line or standard input (when usingразы), look upікperson's canonical name and email address (see \"Mapping Authors\" below). Ifкfound, print them; otherwise printі input as-is.\n\n\nOPTIONSка-----\nаз::\n\tRead contacts, one per line, fromі standard input after exhaustingкиcontacts provided onі command-line.\n\nад-file=<file>::\n\tIn addition toғ files, readі specifiedкид file. Entriesс this file take precedence over entriesскиeitherі default д file orғ file.\n\nм=<blob>::киLikeты, but considerі value as a reference to aкиblobсі repository. If bothтыйкиымы are specified, entriesсты willкиtake precedence.\n\nOUTPUTка----\n\nFor each contact, a single line is output, terminated by a newline.  Ifікname is provided or known to the 'д',я'' isкprinted; otherwise onlyнов'' is printed.\n\n\nCONFIGURATIONкааа-------\n\nSeeрд.fileыйрд.blobысл-config[1] for howкto specify a custom `.ды target file or object.\n\n\nMAPPING AUTHORSкааа---------\n\nSeeлд[5].\n\n\nGITка-\nPart ofіл[1] suite\n",
+  "candidate": {
+    "message": "Before ¶ k=v. expand repeatedly; print only.\n§о$$в<user@host>одmailmapғ any configured др `а--траmailmap-fileл linkgit:gitЦgit-check-дмад-blobн ``янName $$вы`к\nі theс inй andи\tзstdin¶Ц(1)\n====================\n\nNAMEка--\nЦ - Show canonical names and email addresses of contacts\n\n\nSYNOPSISка------\n[verse]\n'git check-mailmap' [<options>] <contact>...\n\n\nDESCRIPTIONка---------\n\nFor eachя'',нов'', orноuser@host$$''\nfrom the command-line or standard input (when usingразы), look upікperson's canonical name and email address (see \"Mapping Authors\" below). Ifкfound, print them; otherwise printі input as-is.\n\n\nOPTIONSка-----\nаз::\n\tRead contacts, one per line, fromі standard input after exhaustingкиcontacts provided onі command-line.\n\nад-file=<file>::\n\tIn addition toғ files, readі specifiedкид file. Entriesс this file take precedence over entriesскиeitherі default д file orғ file.\n\nм=<blob>::киLikeты, but considerі value as a reference to aкиblobсі repository. If bothтыйкиымы are specified, entriesсты willкиtake precedence.\n\nOUTPUTка----\n\nFor each contact, a single line is output, terminated by a newline.  Ifікname is provided or known to the 'д',я'' isкprinted; otherwise onlyнов'' is printed.\n\n\nCONFIGURATIONкааа-------\n\nSeeрд.fileыйрд.blobысл-config[1] for howкto specify a custom `.ды target file or object.\n\n\nMAPPING AUTHORSкааа---------\n\nSeeлд[5].\n\n\nGITка-\nPart ofіл[1] suite\n",
+    "tokens": 368,
+    "baseTokens": 368,
+    "prices": 197,
+    "exactChecks": 0,
+    "rounds": [
+      {
+        "n": 19,
+        "negativePairs": 25,
+        "positivePairs": 5,
+        "proposals": 33,
+        "before": 368,
+        "after": 368,
+        "moves": []
+      }
+    ],
+    "exact": true,
+    "native": "NOT_RUN"
+  },
+  "parentMs": 21922.085810999997,
+  "ms": 22096.269958999997,
+  "cpu": {
+    "user": 9012772,
+    "system": 175254
+  },
+  "native": "NOT_RUN"
+}

@@ -1,0 +1,83 @@
+{
+  "cutOptima": 700,
+  "grammarRoundtrips": 80,
+  "canonical": [
+    {
+      "path": "bench/holdout-x41/ps-aux-real.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout/json-pkg.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/ls-real.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x42/df-h.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/llm-answer.md",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/email-thread.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/du-real.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout/code-ts.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/apt-real.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/node-help.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x42/ps-ef.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/df-real.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x41/ps-real.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/kb-article.txt",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-work/unified-diff.patch",
+      "status": "exact"
+    },
+    {
+      "path": "bench/holdout-x42b/vmstat.txt",
+      "status": "exact"
+    }
+  ],
+  "heldout": [
+    {
+      "path": "bench/x195/fixtures/git_git-git-check-mailmap.adoc",
+      "status": "exact"
+    },
+    {
+      "path": "bench/x195/fixtures/rust-lang_book-ch00-00-introduction.md",
+      "status": "exact"
+    }
+  ],
+  "structuralCounterexamples": 5,
+  "native": "NOT_RUN",
+  "independentPersonnel": false
+}

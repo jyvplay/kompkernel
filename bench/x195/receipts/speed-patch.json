@@ -1,0 +1,6 @@
+{
+  "production": false,
+  "scope": "CHIRON pure decoder FIFO memo, exact string keys/results, 2M UTF-16 units including output, entry <=100k; exceptions not cached",
+  "anchor": "export function chironDecode(wire: string): string {",
+  "wrapper": "const x195Cache=new Map<string,string>();let x195Units=0;\nexport function chironDecode(wire:string):string {\n const hit=x195Cache.get(wire);if(hit!==undefined)return hit;\n const out=x195UncachedDecode(wire),cost=wire.length+out.length;\n if(cost<=100000){while(x195Units+cost>2000000&&x195Cache.size){const first=x195Cache.keys().next().value!;x195Units-=first.length+x195Cache.get(first)!.length;x195Cache.delete(first);}x195Cache.set(wire,out);x195Units+=cost;}\n return out;\n}\nfunction x195UncachedDecode(wire: string): string {"
+}
