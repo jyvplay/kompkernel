@@ -1,0 +1,2002 @@
+{
+  "files": [
+    {
+      "path": "src/lib/omega/abacus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aeon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aether.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aetos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aither.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/akolouthia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/akolouthia2.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/akribeia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/akribos-parent.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/akrostichis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aleph.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aleph.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/allomorph.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/alphafold.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ambient.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/amphora.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anadiplosis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anagnorisis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anagraphe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anakykli.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anamnesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ananke.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anaphora-fold.ts",
+      "matches": [
+        "two-sided"
+      ]
+    },
+    {
+      "path": "src/lib/omega/anaphora.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anaplasis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/anastrophe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/antikleis-parent.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/antikleis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/antiphon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/apeiron.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/apex.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/apex.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/apographe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/apotome.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/apousia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/arche.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/archetypon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ariadne.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/arithmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/arkesis-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/arkesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/astraea.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/astral.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/athroismos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/atlas.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/atom-codec-v3.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/atom-codec-v3.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/atom-codec.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/atom-codec.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/atx-release.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/aurora.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/austere.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/auxesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/axiom.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/banyan.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bathmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bematismos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bifront.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bpe-audit.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bpe-fast.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bpe.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/bpe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/brachylogia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/brachys.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/cadmus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/caesura.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/canon-catalog.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chimera.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chiron.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chrismata.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chronos-arena.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chronos-arena.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chronos-v6.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chronos-v6.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/chronos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/circe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/cjk-contractor.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/clock.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/cm.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/cm.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/codec-synthesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/colex.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/column.ts",
+      "matches": [
+        "two-sided"
+      ]
+    },
+    {
+      "path": "src/lib/omega/count-memo-generations.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/crasis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/crown.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ctxcopy.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/daedalus-dual.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/daedalus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/decimal-token-count.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/deiktis.ts",
+      "matches": [
+        "context-addressed"
+      ]
+    },
+    {
+      "path": "src/lib/omega/dekaphon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dendron.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dendrons.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/desmi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diadochi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diagraphe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diameris.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diaphora.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diastema.before.d.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diastema.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diathesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diexodos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diglossia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dike.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diorthosi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dipigi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/diptychon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dirfold-a.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dirfold.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ditto.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dragi-full.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dragi-full.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/dromos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/echo.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eclipse.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eidolon.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eidolon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eidos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eikon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eirmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ekdysis-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ekdysis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/elleipsis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/enallage.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/engram.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/engramma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/enkibotismos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/enthymeme.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/epagoge.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/epipsephisis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/episteme.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/epistle.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/epitypos-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/epitypos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/epomeno.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eupraxia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/euros.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eustochia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/eutaxia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/euteleia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/euthynteria.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/exodus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/fotar.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/fotia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/gefyra.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/geiton.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/genesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/gennadas.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/glossia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/gnomon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/gramma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/grammikos-parent.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/haplographe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/harmonia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/harmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/helix.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hemera.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hermes-contract.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hermes-fractal.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hermes.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/heuresis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/homoios.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/homosema-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/homosema.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hora.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/horion-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/horion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hydra.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hyle.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hypercube-v5.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hypercube-v5.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hypergraph.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/hyperion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/icarus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ichnos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/input-memory.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/iris.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/isomorphia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/isoskeles.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/isostathmia-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/isostathmia-parent.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/isostathmia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/janus.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/janus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/json-escape-fold.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kairos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kalligraphos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kallos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kampyli.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kannabos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kanon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kappa.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kartes.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kenoma-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kenoma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kenon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kephalaion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kerma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kernel.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/khoros-operads.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/khoros.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kinetic.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kiones.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kladios.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/klados.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/klimax-parent.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/klimax.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/koine.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kolumn.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/krema.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kryptolysis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kyklograf-frequency.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kyklograf.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kyklos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/kymatia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lakonikos-d.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lakonikos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lattice.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lcp-native.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lethe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lexarithmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lexis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/logistike.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/logos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/logtpl.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ltp.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ltp.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/lumen.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/martys.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/megaepanalipsis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/mekos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/meridian.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/merismos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/meson.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metabole.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metataxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metathesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metatron.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metonomasia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metrida.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/metron.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/mnema.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/mnemosyne.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/moira.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/monodromos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/morph.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/morph.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/morphe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/mosaic.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/nebula.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/nemesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/nest.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/nexus.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/nexus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/noesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/nyx.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/oikonomia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/omega-e8seed.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/omega-e8seed.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/omni-operads.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/omni.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/onomasia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/oracle.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/orbit.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/orion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/orothesia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/orthos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/oura.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/padtab.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/padtab2.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/palimpsest.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/palindromos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/panacea.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/panoptes.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/pantheon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/paradeigma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/parataxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/peras.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/periballon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/perikopi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/periodos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/persistent-dict.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/persistent-dict.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a1.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a10.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a2.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a3.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a4.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a5.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a6.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a7.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a8.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx-a9.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx2.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx3.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phalanx4.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phoenix.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/phrase.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/pinakas.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/pinax.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/platos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/plexus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/plinthos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/polaris.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/polysteli.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/polytropos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/praxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/proagoge.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/probole.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/procrustes.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/prokeno.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/prolepsis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/prometheus-icdm.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/prometheus-icdm.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/pronoia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/prosopon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/prosphysis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/protasis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/protaxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/proteus.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/psephos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/psifida.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ptyche.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/pulse.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/pyknosis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/quantum.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/quasar.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/rank-hash.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/recall.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/registry.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/registry.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/repair.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/reprise.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/rhizoma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/ropi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/rosetta.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/scalar.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/schema.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sequoyah.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sibling-template.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sibyl.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sigma.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sigma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/signet.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/solaris.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sphragis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/splice.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stadion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/starlight-inline.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/starlight.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stathmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/steli.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stencil.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stencil.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stentor.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stichomythia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stichos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stigme.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stoibas-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stoibas.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stoichedon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stoicheion.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stoichos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/stoichothetes.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/strand-book.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/strand.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/strata.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/strofos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/sygkollesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syllogismos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/symfraz.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/symmetron.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/symphyia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/symploke.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synairesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synaphe.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synapse.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synarmoge.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synartesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syncope.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syndesmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syndyasmos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synecheia-frontier.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synecheia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synedria.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synergy.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synizesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synkope.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synkrisis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syntagma.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syntaxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/synthesis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syntomia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syntomos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syzeuxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/syzygia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tabmin.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tachos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tachygrafia.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tachys.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tagstack.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tau.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/taxinomasis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/taxis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/telos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tensor.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tessera.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/themis.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/thesi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/thoth.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/timema.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tmematismos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/tomografi.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/trie.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/typos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/utf8-wire.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/uuidfold.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/valence.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/valkyrie.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veltistos.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-a.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-c.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-g.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-k.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-m.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-n.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-p.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-q.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-r.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-s.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-u.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas-w.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/veritas.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/workmeter.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/wrapcanon.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/zenith.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/zero.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/zeta.orig.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/zeta.ts",
+      "matches": []
+    },
+    {
+      "path": "src/lib/omega/zygon.ts",
+      "matches": []
+    }
+  ],
+  "prior": {
+    "two-sided": [
+      "HEAD:bench/x101/chronos.mjs",
+      "HEAD:bench/x101/leaders-x101.mjs",
+      "HEAD:bench/x101/loipon.mjs",
+      "HEAD:bench/x101/meizon.mjs",
+      "HEAD:bench/x101/merides.mjs",
+      "HEAD:bench/x101/parakolouthia.mjs",
+      "HEAD:bench/x101/prosthese.mjs",
+      "HEAD:bench/x101/proteros.mjs",
+      "HEAD:bench/x101/stathmos29.mjs",
+      "HEAD:bench/x101/stathmos29b.mjs",
+      "HEAD:bench/x101/stathmos29c.mjs",
+      "HEAD:bench/x101/stathmoscpu.mjs",
+      "HEAD:bench/x102/diacpu.mjs",
+      "HEAD:bench/x102/diagraphe29.mjs",
+      "HEAD:bench/x102/epanalepsis.mjs",
+      "HEAD:bench/x102/epanalepsis2.mjs",
+      "HEAD:bench/x102/palindromos29.mjs",
+      "HEAD:bench/x102/palmembers.mjs",
+      "HEAD:bench/x102/x102cpu.mjs",
+      "HEAD:bench/x104/boundary.mjs",
+      "HEAD:bench/x104/callsites.mjs",
+      "HEAD:bench/x104/clockaudit.mjs",
+      "HEAD:bench/x104/frontier.mjs",
+      "HEAD:bench/x104/junction.mjs",
+      "HEAD:bench/x104/leaders-x105.mjs",
+      "HEAD:bench/x104/llmdecode.mjs",
+      "HEAD:bench/x104/orothesia-big.mjs",
+      "HEAD:bench/x104/orothesia-lsl.mjs",
+      "HEAD:bench/x104/orothesia29.mjs",
+      "HEAD:bench/x104/smoke.mjs",
+      "HEAD:bench/x104/speedsweep.mjs",
+      "HEAD:bench/x104/taxinomasis29.mjs",
+      "HEAD:bench/x104/tiecensus.mjs",
+      "HEAD:bench/x104/trace.mjs",
+      "HEAD:bench/x104/wiredump.mjs",
+      "HEAD:bench/x106/centres.mjs",
+      "HEAD:bench/x106/chainab.mjs",
+      "HEAD:bench/x106/contract.mjs",
+      "HEAD:bench/x106/taxexact.mjs",
+      "HEAD:bench/x107/contractdump.mjs",
+      "HEAD:bench/x107/gate.mjs",
+      "HEAD:bench/x107/legend.mjs",
+      "HEAD:bench/x107/legendoff.mjs",
+      "HEAD:bench/x107/lsl.mjs",
+      "HEAD:bench/x107/perikopi-off.mjs",
+      "HEAD:bench/x107/perikopi29.mjs",
+      "HEAD:bench/x107/perikopi3.mjs",
+      "HEAD:bench/x107/preamble2.mjs",
+      "HEAD:bench/x107/routing.mjs",
+      "HEAD:bench/x107/stich.mjs",
+      "HEAD:bench/x107/why.mjs",
+      "HEAD:bench/x109/adj.mjs",
+      "HEAD:bench/x109/anat.mjs",
+      "HEAD:bench/x109/ari.mjs",
+      "HEAD:bench/x109/diag.mjs",
+      "HEAD:bench/x109/dump.mjs",
+      "HEAD:bench/x109/frontier.mjs",
+      "HEAD:bench/x109/geit.mjs",
+      "HEAD:bench/x109/geit2.mjs",
+      "HEAD:bench/x109/unsub.mjs",
+      "HEAD:bench/x110/chvsf.mjs",
+      "HEAD:bench/x110/costs.mjs",
+      "HEAD:bench/x110/dup.mjs",
+      "HEAD:bench/x138/receipts/novelty-inventory.json",
+      "HEAD:bench/x139/receipts/novelty-inventory.json",
+      "HEAD:bench/x139/receipts/psi-readme.md",
+      "HEAD:bench/x140/receipts/module-heads.txt",
+      "HEAD:bench/x140/receipts/openai-contents.md",
+      "HEAD:bench/x142/receipts/inventory.txt",
+      "HEAD:bench/x143/receipts/inventory.txt",
+      "HEAD:bench/x149/frontier-worker-polysteli.mjs",
+      "HEAD:bench/x149/frontier-worker.mjs",
+      "HEAD:bench/x149/kubectl-confirm.mjs",
+      "HEAD:bench/x149/polysteli-composite.mjs",
+      "HEAD:bench/x149/polysteli-unit.mjs",
+      "HEAD:bench/x149/steli-why.mjs",
+      "HEAD:bench/x163/fixtures/shellharden.md",
+      "HEAD:bench/x165/receipts/module-heads.txt",
+      "HEAD:bench/x184/receipts/stack-headings.txt",
+      "HEAD:bench/x189/receipts/module-inventory.json",
+      "HEAD:bench/x190/receipts/module-inventory.json",
+      "HEAD:bench/x191/receipts/module-inventory.json",
+      "HEAD:bench/x192/receipts/inventory.json",
+      "HEAD:bench/x193/receipts/inventory.json",
+      "HEAD:bench/z57/REPORT.md",
+      "HEAD:src/lib/omega/anaphora-fold.ts",
+      "HEAD:src/lib/omega/column.ts"
+    ],
+    "sandwich": [
+      "HEAD:bench/x101/chronos.mjs",
+      "HEAD:bench/x101/cuecheck.mjs",
+      "HEAD:bench/x101/klimax.mjs",
+      "HEAD:bench/x101/klimax29.mjs",
+      "HEAD:bench/x101/leaders-x101.mjs",
+      "HEAD:bench/x101/loipon.mjs",
+      "HEAD:bench/x101/meizon.mjs",
+      "HEAD:bench/x101/merides.mjs",
+      "HEAD:bench/x101/parakolouthia.mjs",
+      "HEAD:bench/x101/prosthese.mjs",
+      "HEAD:bench/x101/proteros.mjs",
+      "HEAD:bench/x101/psifos.mjs",
+      "HEAD:bench/x101/stathmos29.mjs",
+      "HEAD:bench/x101/stathmos29b.mjs",
+      "HEAD:bench/x101/stathmos29c.mjs",
+      "HEAD:bench/x101/stathmoscpu.mjs",
+      "HEAD:bench/x101/typos29.mjs",
+      "HEAD:bench/x101/typosprobe.mjs",
+      "HEAD:bench/x102/diacpu.mjs",
+      "HEAD:bench/x102/diagraphe29.mjs",
+      "HEAD:bench/x102/epanalepsis.mjs",
+      "HEAD:bench/x102/epanalepsis2.mjs",
+      "HEAD:bench/x102/palindromos29.mjs",
+      "HEAD:bench/x102/palmembers.mjs",
+      "HEAD:bench/x102/x102cpu.mjs",
+      "HEAD:bench/x104/boundary.mjs",
+      "HEAD:bench/x104/callsites.mjs",
+      "HEAD:bench/x104/clockaudit.mjs",
+      "HEAD:bench/x104/frontier.mjs",
+      "HEAD:bench/x104/junction.mjs",
+      "HEAD:bench/x104/leaders-x105.mjs",
+      "HEAD:bench/x104/llmdecode.mjs",
+      "HEAD:bench/x104/megaepanalipsis.mjs",
+      "HEAD:bench/x104/orothesia-big.mjs",
+      "HEAD:bench/x104/orothesia-lsl.mjs",
+      "HEAD:bench/x104/orothesia29.mjs",
+      "HEAD:bench/x104/smoke.mjs",
+      "HEAD:bench/x104/speedsweep.mjs",
+      "HEAD:bench/x104/taxinomasis29.mjs",
+      "HEAD:bench/x104/tiecensus.mjs",
+      "HEAD:bench/x104/trace.mjs",
+      "HEAD:bench/x104/wiredump.mjs",
+      "HEAD:bench/x106/centres.mjs",
+      "HEAD:bench/x106/chainab.mjs",
+      "HEAD:bench/x106/contract.mjs",
+      "HEAD:bench/x106/dump.mjs",
+      "HEAD:bench/x106/exactaccept.mjs",
+      "HEAD:bench/x106/exactaccept2.mjs",
+      "HEAD:bench/x106/mapsize.mjs",
+      "HEAD:bench/x106/mrvariants.mjs",
+      "HEAD:bench/x106/overlap.mjs",
+      "HEAD:bench/x106/tapesecond.mjs",
+      "HEAD:bench/x106/taxexact.mjs",
+      "HEAD:bench/x107/contractdump.mjs",
+      "HEAD:bench/x107/gate.mjs",
+      "HEAD:bench/x107/legend.mjs",
+      "HEAD:bench/x107/legendoff.mjs",
+      "HEAD:bench/x107/lsl.mjs",
+      "HEAD:bench/x107/perikopi-off.mjs",
+      "HEAD:bench/x107/perikopi29.mjs",
+      "HEAD:bench/x107/perikopi3.mjs",
+      "HEAD:bench/x107/preamble.mjs",
+      "HEAD:bench/x107/preamble2.mjs",
+      "HEAD:bench/x107/preamble3.mjs",
+      "HEAD:bench/x107/preamble4.mjs",
+      "HEAD:bench/x107/routing.mjs",
+      "HEAD:bench/x107/stich.mjs",
+      "HEAD:bench/x107/tapebound.mjs",
+      "HEAD:bench/x107/why.mjs",
+      "HEAD:bench/x109/adj.mjs",
+      "HEAD:bench/x109/anat.mjs",
+      "HEAD:bench/x109/ari.mjs",
+      "HEAD:bench/x109/blk.mjs",
+      "HEAD:bench/x109/diag.mjs",
+      "HEAD:bench/x109/dump.mjs",
+      "HEAD:bench/x109/frontier.mjs",
+      "HEAD:bench/x109/geit.mjs",
+      "HEAD:bench/x109/geit2.mjs",
+      "HEAD:bench/x109/kai.mjs",
+      "HEAD:bench/x109/pairs.mjs",
+      "HEAD:bench/x109/sep.mjs",
+      "HEAD:bench/x109/sym.mjs",
+      "HEAD:bench/x109/sym2.mjs",
+      "HEAD:bench/x109/sym3.mjs",
+      "HEAD:bench/x109/unsub.mjs",
+      "HEAD:bench/x110/apt.mjs",
+      "HEAD:bench/x110/chvsf.mjs",
+      "HEAD:bench/x110/costs.mjs",
+      "HEAD:bench/x110/dup.mjs",
+      "HEAD:bench/x110/lift.mjs",
+      "HEAD:bench/x110/mon.mjs",
+      "HEAD:bench/x110/pad.mjs",
+      "HEAD:bench/x110/smoke.mjs",
+      "HEAD:bench/x149/decide.mjs",
+      "HEAD:bench/x149/digitbound.mjs",
+      "HEAD:bench/x149/frontier-worker-polysteli.mjs",
+      "HEAD:bench/x149/frontier-worker.mjs",
+      "HEAD:bench/x149/headroom.mjs",
+      "HEAD:bench/x149/kubectl-confirm.mjs",
+      "HEAD:bench/x149/polysteli-composite.mjs",
+      "HEAD:bench/x149/polysteli-feasibility.mjs",
+      "HEAD:bench/x149/polysteli-unit.mjs",
+      "HEAD:bench/x149/probe-costs.mjs",
+      "HEAD:bench/x149/steli-why.mjs"
+    ],
+    "unique gap": [],
+    "context-addressed": [
+      "HEAD:bench/x165/README.md",
+      "HEAD:bench/x184/receipts/novelty-excerpts.txt",
+      "HEAD:bench/x184/receipts/stack-headings.txt",
+      "HEAD:bench/x189/receipts/module-inventory.json",
+      "HEAD:bench/x190/receipts/module-inventory.json",
+      "HEAD:bench/x191/receipts/module-inventory.json",
+      "HEAD:bench/x192/receipts/inventory.json",
+      "HEAD:bench/x193/receipts/inventory.json",
+      "HEAD:docs/codec-abbreviations.md",
+      "HEAD:docs/codecs.md",
+      "HEAD:src/lib/omega/deiktis.ts"
+    ],
+    "2602.11324": [],
+    "sigport.org": [
+      "HEAD:bench/x66/REPORT.md"
+    ]
+  },
+  "scope": "lexical inventory, not semantic equivalence proof"
+}

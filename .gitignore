@@ -358,3 +358,5 @@ bench/x197/*.mjs
 
 # X198 reproducible generated bundles
 /bench/x198/*.mjs
+
+/bench/x199/*.mjs

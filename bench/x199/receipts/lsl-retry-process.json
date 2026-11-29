@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "wallSeconds": 477.5440485680001,
+  "heapMiB": 1000,
+  "capSeconds": 600,
+  "reason": "Isolated higher-memory retry after480s timeout; original timeout retained"
+}

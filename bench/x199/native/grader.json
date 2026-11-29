@@ -1,0 +1,18 @@
+[
+  {
+    "id": "case-00",
+    "prompt": "bench/x199/native/public/case-00.txt",
+    "promptSha256": "b629fbedb695c79ee3efb24675a294f13e434286a35709623c1631482412dc78",
+    "expected": "bench/holdout-work/email-thread.txt",
+    "expectedSha256": "fb609b06e6f995f5fd1465b86e19da67e52c75643015e2ab8ef654644ae01324",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "case-01",
+    "prompt": "bench/x199/native/public/case-01.txt",
+    "promptSha256": "c4d90f682f4f2e7c798e0897f21f240f83c2bd95133a98a8682e6acbaef7232b",
+    "expected": "bench/holdout-x42/findmnt.txt",
+    "expectedSha256": "cd9d8d7ba73a8762626f591c6e9acbc0d761f78356eac923f83a490ebe26ead9",
+    "status": "NOT_RUN"
+  }
+]
