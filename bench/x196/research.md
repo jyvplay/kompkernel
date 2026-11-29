@@ -1,0 +1,32 @@
+# X196 bounded research audit
+
+Date baseline: **2026-11-14 UTC**. The carried session summary said November 29; that is not the current authoritative date. Live services can return later-dated material. Such claims must not be treated as established as of November 14. In particular a search snippet alleging a November 20 full RH proof is excluded, not repeated as fact. This is a targeted interface audit, not an exhaustive review of mathematics or every lab.
+
+## New literature/site inspections
+- Zavadskyi & Kovalchuk, *Optimization of the canonical Huffman codes for word-based natural language text compression*, journal article page, published December 23, 2025, DOI 10.17721/1812-5409.2025/2.25: https://bphm.knu.ua/bphm/article/view/532 . Read abstract and references: claimed 20–30% canonical-decoder improvement through SIMD/table hybrids. This is byte-code decoder optimization, not a paid BPE or native-chat theorem. Explicitly cites Huffman (1952), Schwartz–Kallick canonical encoding (1964), Moffat–Turpin (1997). DEKAPHON is classical ancestry, not a new prefix-coding primitive.
+- Cantone & Faro, *A New Directly Accessible Compression Scheme*, ICTCS 2024: https://ceur-ws.org/Vol-3811/paper100.pdf . Inspected abstract/introduction and comparison table, not full proof. SFDC layers an accessibility representation over existing variable-length codes; expected access proportional to code length, N+O(n) bits. Different resource objective from whole user-message token count. Not implemented or borrowed as an alleged new invention.
+- Xu et al., *Semantic Huffman Coding using Synonymous Mapping*, 2024: https://arxiv.org/pdf/2401.14634 . Read abstract and synonymous-set construction. Merging syntactic leaves preserves semantic equivalence, not original bytes. Its lower semantic entropy does not meet this task; `independent.py` gives the byte-collision counterexample.
+
+All three URLs were absent from HEAD grep (`receipts/novelty-search.json`); Huffman was already discussed in historical repository material. Novel URL ≠ novel mechanism. Searches also returned generalized SLPs, internal collage systems, BBWT and model-weight Huffman compression; these are search leads, not implemented, verified or accepted here. No claim to have read all papers returned by searches.
+
+## Individual lab claims and transfer interfaces
+### Anthropic
+Primary page reread: https://www.anthropic.com/research/riemann-zeta . It reports a 41.6%→67.2% lower bound, 31 million output tokens, code/tool-assisted exploration and human/formal review; it explicitly says the attempt did NOT prove RH and does not expect these techniques to do so. A density bound is not a statement about every zero.
+
+Fresh pinned source inspection: `anthropics/zeta-23-lean` at `11b6c7e3c927df2658f513b6b68ea7f8929c62c5`, `zeta23/Zeta23/MV/Duality.lean`, SHA256 `5250202b9eda682e5b283c0eddb9c960025908c0e7abf78decccb1905b54862d`. `EigenBound C` quantifies finite admissible frequencies/spacings and unit eigenvectors; `mvDiag_of_eigenBound` requires that bound, and `mvHilbert_of_eigenBound` additionally requires C>0. Earlier inspections followed its callers; this turn did not compile the dependency closure. No Lean executable was found. Spectral inequality hypotheses do not imply unique decodability, paid token savings or model compliance.
+
+### OpenAI
+Primary release reread: https://openai.com/index/sharing-ai-progress-in-mathematics/ (October 6, October 15 update). The release points to formalizations and revision protocols; it is not proof that every manuscript or every desired transfer theorem is correct.
+
+Fresh pinned `openai/math` source at `3344da59991ed94f9ba711217b29c1d760badfa6`, `lean/OAI/Computability/Superstring/RequestAttachment.lean`, SHA256 `ca4111a58746c89109baf1f331952ed0880b0a81f07ec7dacb7694dfe81b198c`. `requestAttachment_realizes` assumes substring closure, singleton membership, a periodic sequence, ordered endpoints, period-width overlap inequalities and admissible endpoint words. It constructs a hierarchical path of cost p visiting a requested word. That path cost is not BPE count; dropping periodicity or endpoint hypotheses invalidates the transfer. No local kernel run.
+
+Retrieved repository history is pinned separately in `receipts/research-sources.json`; its October 7 entry reports three withdrawals due to a sign error and fourteen repairs. Later-dated entries are not accepted as November 14 facts. Repairs reset proof obligations; a repository presence or Comparator claim is not local verification of a codec theorem.
+
+### DoubleAI
+Primary page reread: https://www.doubleai.com/research/advancing-a-decades-old-problem-in-extremal-graph-theory . It reports q³+1 regular families with girth at least (8/5) log_(q³)n−O(1), plus certificate/Lean artifacts. Inspected the quotient-walk argument in https://www.doubleai.com/papers/girth85.pdf (retrieval chunk 3): quotient cycles lift through a locally bijective covering to nonbacktracking walks between orbit-related vertices; a forest excludes closed nonbacktracking walks. Freeness/type-preserving hypotheses from the preceding theorem are essential. This is not uniqueness of arbitrary walks: even a tree allows backtracking. Thus it does not discharge MONODROMOS's identifiability gate. No zip/kernel execution claimed.
+
+### Google DeepMind / Gemini
+Inspected architecture/cost/discussion sections of *Advancing Mathematics Research with AI-Driven Formal Proof Search*, https://arxiv.org/html/2605.22763v1 (chunk 3). The source describes compiler-feedback agents, optional AlphaProof/evolution, per-problem variation, AlphaProof costs omitted from some curves, and a selection/discovery cost over 353 Erdős problems. Reported tool-assisted success cannot be recast as a basic native-chat theorem or an all-problem result. Earlier X195 source inspection covered misformalization/circular-lemma hazards. No local agent recreation or proof kernel run occurred.
+
+## What this research actually changes
+Classical decimal prefix coding is a concrete new repository experiment, with fully paid dictionary and inverse contract. Semantic merging is rejected by exact-byte counterexamples. Graph, spectral and superstring proofs remain hypothesis-sensitive interfaces rather than magical compression guarantees. Highest-information unresolved experiment remains independently executed, source-blind native decoding, alongside full paid heldout cost tests. A compiler/test receipt establishes only the program and cases checked, not universal model behavior.

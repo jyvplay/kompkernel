@@ -1,0 +1,1 @@
+{"checks":98310,"hash":"c5c3394c04ced1a9f8ec6a07b5d85e85c51bb439b2963d10eb6f9f5ff3a24442","scope":"All BMP code units including lone surrogates; 32^3 ASCII triples; BOM, NUL, astral boundaries; before/after reference checks"}

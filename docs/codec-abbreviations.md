@@ -12412,3 +12412,33 @@ CPU B/A 0.99041654, wall 0.98608284, lane regressions; rejected. Production
 unchanged. TypeScript and final isolated Vite build passed; earlier killed build
 attempts retained. Full receipts and unmet novelty/broad-gain/native/speed gates:
 `bench/x195/README.md`. A PR merge is publication, not scientific acceptance.
+
+
+## X196 — DEKAPHON (experimental, not promoted)
+
+**DEKAPHON** = decimal canonical Huffman fields: exact space/LF/letter-run
+splits → ten-ary Huffman lengths → grouped JSON codebook + decimal prefix
+stream. Inverse contract and parent are fully paid; leading zeros/empty fields
+are preserved. Classical coding, **not an established novel primitive**.
+At most six choices, heuristic direct-price selection; Huffman optimality is
+only for weighted digits, not full BPE price. Caps: 50k UTF-16 source units,
+12k fields, 1024 types, depth12, 200k wire units. Repeated sorting
+O(v² log v); six whole-message prices at most; parent trial wall cap180s.
+
+Fresh replay: **29 identical wires / 11962 tokens**. Categories unchanged:
+ops8078 (22), code2013 (3), prose1770 (3), other101 (1). Absolute-saving
+leaders: ls-l5194→1310, JSON1152→653, email629→486, cue513→101;
+ops relative leader prices582→118. Known SYNAIRESIS optional email485/vmstat143
+remain existing controls, not new X196 improvements.
+
+**Seven paid losses, three timeouts, zero wins.** Two frozen external sources
+also lose:1147→1317 and1199→1376. JS10999 checks/5341 pairs; separate Python
+5341 inverses+12 heldout plans/300 cost checks; existing controls1650 checks
++482 attacks. Native31 frozen handoffs,14 synthetic scorer checks, **NOT_RUN**.
+
+Flat three-byte-rank speed probe:98310 identical targeted cases per arm,
+16192 B reference-count checks,24 identical full-stack wires. CPU B/A1.01108,
+wall1.01681, additional64MiB table: **rejected**. Production unchanged.
+TypeScript and isolated Vite build pass. Novelty, broad gain, native and speed
+gates unmet; see `bench/x196/README.md`, `model.md`, `portfolio.md`,
+`research.md` and receipts. A merge publishes evidence, not acceptance.

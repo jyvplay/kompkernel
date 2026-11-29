@@ -345,3 +345,8 @@ bench/x194/*.mjs
 bench/x195/*.mjs
 !bench/x195/*-build.mjs
 .cache/x195/
+
+# X196 generated artifacts
+bench/x196/*.mjs
+!bench/x196/*-build.mjs
+.cache/x196/

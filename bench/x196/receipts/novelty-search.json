@@ -1,0 +1,48 @@
+[
+  {
+    "term": "bphm.knu.ua",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "ceur-ws.org/Vol-3811/paper100",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "2401.14634",
+    "alreadyReferenced": false,
+    "matches": []
+  },
+  {
+    "term": "Huffman",
+    "alreadyReferenced": true,
+    "matches": [
+      "HEAD:bench/Y8_LETHE_tier5_ultrareview.md",
+      "HEAD:bench/Y9_ORACLE_tier5_ultrareview.md",
+      "HEAD:bench/x101/chronos.mjs",
+      "HEAD:bench/x101/cuecheck.mjs",
+      "HEAD:bench/x101/klimax.mjs",
+      "HEAD:bench/x101/klimax29.mjs",
+      "HEAD:bench/x101/leaders-x101.mjs",
+      "HEAD:bench/x101/loipon.mjs",
+      "HEAD:bench/x101/meizon.mjs",
+      "HEAD:bench/x101/merides.mjs",
+      "HEAD:bench/x101/parakolouthia.mjs",
+      "HEAD:bench/x101/prosthese.mjs",
+      "HEAD:bench/x101/proteros.mjs",
+      "HEAD:bench/x101/psifos.mjs",
+      "HEAD:bench/x101/stathmos29.mjs",
+      "HEAD:bench/x101/stathmos29b.mjs",
+      "HEAD:bench/x101/stathmos29c.mjs",
+      "HEAD:bench/x101/stathmoscpu.mjs",
+      "HEAD:bench/x101/typos29.mjs",
+      "HEAD:bench/x101/typosprobe.mjs"
+    ]
+  },
+  {
+    "term": "Tunstall",
+    "alreadyReferenced": false,
+    "matches": []
+  }
+]
