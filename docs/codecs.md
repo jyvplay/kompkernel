@@ -13258,3 +13258,136 @@ AUSTEROS (X71) measured on this checkout beats the frontier byte-exactly on six 
 predicate (a new codec this turn, >10 tokens better than the frontier) is **NOT met**;
 SYLLOGE is real, general within its class, and honestly empty-handed, like X201.
 
+## X197 — ELACHISTOS, the least (registered, zero wire bytes for selection)
+
+`src/lib/omega/elachistos.ts` is a registered exact codec (registry key
+`elachistos`): a **zero-overhead arm mux** over two already-registered,
+already-verified arms and the canonical parent. The wire it emits is
+byte-for-byte one of:
+
+1. a PROLOGOS wire (X204) — the euro/AKOLOUTHIA frame aliased, restored by
+   `dealiasFrame`, decoded by `akribosParentRead` (X181);
+2. an AUSTEROS wire (X71) — the HYLE table fold behind its searched English
+   contract, decoded by the BRACHYS reader (`brachysDecodeMessage`);
+3. the canonical TAGSTACK frontier message unchanged.
+
+ELACHISTOS rewrites nothing, wraps nothing, and adds **no selector byte, no arm
+legend, no bay** — a deliberate, stated deviation from the registry's standing
+"tournaments ship a selector byte" rule. The dispatch is **exclusive and
+fail-closed**: try the PROLOGOS path with a byte-identical AKRIBOS passthrough
+treated as non-engagement; try the BRACHYS reader; if both engage and disagree,
+or neither engages, **throw**. The arm that fired rides the result object
+(`arm`), never the wire — the same receipt discipline as TACHYDROMOS (X201).
+Additionally, whatever the min-token gate elected, the **shipped message is
+re-decoded by this module's own dispatch before returning**, and any
+disagreement fail-closes to the PROLOGOS result with the note preserved.
+
+Fresh 29-lane verify in the frozen receipts environment
+(`OMEGA_DET=1 OMEGA_NO_MEMO=1 OMEGA_ENGRAM=0 OMEGA_OURA_MEMO=0 OMEGA_NO_OROTHESIA=1`;
+`bench/x207-verify.mjs`, receipts `bench/x207/receipts/elachistos-all-29.jsonl`):
+**29/29 `decoded === source`**. Corpus totals: **11 962 (X200 receipts) → 11 783
+(PROLOGOS) → 11 739 (ELACHISTOS)** — **−223 vs the X200 frontier receipts, −44
+vs PROLOGOS**. The AUSTEROS arm strictly beat PROLOGOS on exactly 4 lanes:
+kubectl-get-pods 263 (vs 264), prices.csv 107 (vs 118), psql-output **207** (vs
+229), markdown-table 162 (vs 172). **Never worse than either arm on any lane**
+(24 wins, 5 ties vs the X200 receipts; the 5 ties are the identity/specialized
+lanes — ls-l-real, lsblk, uptime-w, cue-sheet, free-m — where neither arm is
+machine-decodable and the shipped wire is the canonical parent, certified by the
+parent's own gates). Fresh PROLOGOS-arm counts reproduced the committed X204
+receipts exactly on all 29 lanes (zero `PROLOGOS-MISMATCH` lines in this
+environment). **Not a breakthrough and not a general prose/ops result**: the
+gains are concentrated on four tabular/data/markdown lanes; prose pays exactly
+what the incumbent pays; −44 tokens is real and small. **Not wired into the
+default TAGSTACK chain** (`tagstack.ts` untouched): the X206 euro-chain wiring
+experiment flipped the psql-output tournament deterministically (229 without vs
+244 with) and remains unexplained; wiring is out of scope for this codec.
+
+Two process findings are part of the record. (1) The v1 dispatch (exclusive
+decode without the AKRIBOS engagement discriminator) silently mis-dispatched the
+AUSTEROS wire: `akribosParentRead` returns its input unchanged when no envelope
+engages, so `prologosDecode` "succeeded" with the wire itself as output; the
+both-decoders branch threw; the arm gate disagreed with the dispatch on 4 of 29
+lanes; the belt-and-braces check caught it and fail-closed every one of them —
+no bad message ever shipped, but the codec was unproven and the defective
+receipts were discarded, not patched. (2) The fix is a three-part repair: the
+`d !== message` engagement discriminator, an all-arms (not applied-arms-only)
+belt-and-braces gate, and a bundle canary in the verify harness that refuses to
+emit receipts unless the fixed build is present. Gates were re-run from a clean
+build; the 29-lane audit above is the post-repair receipt. See
+`docs/x197-formal-brief.md` (A→J skeleton, ≥15 negative-space shapes with
+detection tests, prior-art review incl. magic-byte dispatch and the
+byte-exact-but-trained contrast class, second-order adversary per candidate).
+
+## RH-2026 (X197 review) — what the November 2026 Lean-certified RH result does and does not license
+
+The frontier question this turn was whether the claimed November 2026 Riemann
+Hypothesis proof changes anything for this stack. Ranked, honestly, by verification status:
+
+- **Anthropic / Levent Alpöge with Claude — 2026-11-20.** A Lean 4 library of ~17.4 million
+  lines (~175,187 files, 14 archive parts), developed with Claude over ~6 weeks, claiming the
+  Riemann Hypothesis and GRH for Dirichlet L-functions, was released on 2026-11-20. The
+  **statement proved is Mathlib's own `RiemannHypothesis`** (compared with independent
+  checkers, Andrew Sutherland MIT among the reviewers). On **2026-11-21 the Lean FRO and the
+  Mathlib Initiative jointly certified** that both the statement and the proof are correct;
+  dozens reproduced the export; two checkers accepted it; a sandboxed rebuild of 2026-11-22
+  reproduced all 61,570,595,788 bytes of the export. Shortened variants (~300,000 and
+  ~76,000 lines) tested by Sutherland equally correct. **Clay Mathematics has NOT awarded the
+  prize** (its rules require publication and a review waiting period); the Lean code also
+  covers GRH for Dirichlet L-functions but the joint certification of 2026-11-21 covers RH only.
+  No human-readable write-up exists yet; a 940-page all-human manuscript by Alessandro Masullo
+  (posted the same day) is an unfinished draft with reported problems and is not an established
+  proof. Sources (secondary reporting, consistent with each other, primary artifact not
+  independently fetched in this sandbox): [effortlessmath tracker](https://www.effortlessmath.com/blog/riemann-hypothesis-explained/),
+  [riemannhypothesisclaude.org verification log (updated 2026-11-21)](https://riemannhypothesisclaude.org/has-the-riemann-hypothesis-been-solved),
+  [cryptonomist (2026-11-24)](https://en.cryptonomist.ch/2026/11/24/riemann-hypothesis-proof/),
+  [medium (2026-11-25)](https://medium.com/@inprogrammer651/the-ai-proof-of-the-riemann-hypothesis-that-nobody-can-read-4c012c302311),
+  [kongchang (2026-11-28)](https://kongchang.com/en/articles/ai-proves-the-riemann-hypothesis-the-mathematical-revolution-and-controversy-behind-170000-lines-of-code).
+- **OpenAI — 2026-10-06.** 722 manuscripts → **719** after three withdrawals (a sign error in
+  one proof and two derived papers), **372 result families**, from ~4,000 attempted problems,
+  ~3 hours of compute per result; **~42 % (~300 of 719) Lean-checked** as of 2026-10-13; three
+  withdrawals, fourteen revisions; a contested Navier-Stokes-derived result; "weaker quasi-Riemann"
+  progress flagged by reporting as NOT a Millennium solution; Tao's "verified-correct ≠
+  verified-novel" framing; an IAS-hosted advisory body's conditions not met in full. Sources:
+  [technology.org (2026-10-14)](https://www.technology.org/2026/10/14/openai-372-math-results-what-is-verified/),
+  [shattered.io (2026-10-08)](https://shattered.io/openai-722-math-manuscripts-hidden-model-2026/),
+  [tech-insider.org](https://tech-insider.org/openai-math-papers-lean-verification-42-percent-2026/),
+  [llmodds.com](https://llmodds.com/news/openai-ai-math-proofs-2026).
+- **Anthropic — 2026-08-10** (carried forward): the zeta zeros bound 41.6 % → 67.2 %, Lean-checked,
+  **a bound and NOT RH**. *Axiom Math*: IMO 2026 42/42 self-reported with public Lean proofs.
+  *DeepMind AlphaProof Nexus*: 9 of 353 open Erdős problems and 44 of 492 OEIS conjectures;
+  peer-reviewed Science 2026-10-08; #846 later found implied by Reiher–Rödl–Sales (9 → 8).
+  *Leiden Declaration on AI and Mathematics* (2026-06-02, IMU-endorsed, 3,000+ signatories): five named risks.
+- **Gemini / Google DeepMind:** Nexus runs on Gemini 3.1 Pro; no separate Gemini-attributed
+  proof corpus found. The **AI co-mathematician** (Gemini-based, May 2026) is the largest
+  Gemini-side proof claim: FrontierMath Tier 4 **23/48 = 48 %** (new reported high; Gemini 3.1
+  Pro base 19 %; GPT-5.5 Pro 39.6 %, GPT-5.4 Pro 37.5 %, Claude Opus 4.7/4.6 22.9 % per the
+  same reporting); internal code-checkable math benchmark 87 % (base 57 %, Deep Think 70 %);
+  a Kourovka Notebook problem (21.10) resolved by a reviewer-agent/human loop; Lackenby and
+  Bérczi engagement reported. Secondary reporting only; no Lean certificates of new theorems
+  were (or are) claimed for it. [officechai (2026-05)](https://officechai.com/ai/google-deepmind-releases-ai-co-mathematician-that-creates-new-high-score-on-frontiermath-benchmark/),
+  [edtechinnovationhub (2026-05-11)](https://www.edtechinnovationhub.com/news/google-unveils-ai-co-mathematician-as-research-agents-move-beyond-chat).
+- **Others (secondary, none independently checked here):** a distributed November 2026
+  agent sprint produced ~909 Lean-verified solutions to open problems (self-reported
+  snapshot of 757: Claude ~476, GPT ~210, Gemini ~64, Grok ~3; ~5 200 formalized open
+  problems exist; verification standard = Lean sign-off + unsolved-status); GPT-5.6 Pro and
+  Grok 4.5 reportedly produced independent counterexamples to the 30-year-old
+  Dinitz–Garg–Goemans conjecture (unreviewed); DeepSeek's V3.2-Exp-based open math model
+  claims olympiad gold by training a rubric-verifier on 17 503 AoPS problems (685 B params;
+  self-verification ≠ independent verification; license free, compute not).
+  Sources: [completeaitraining (2026-11-29)](https://completeaitraining.com/news/ai-agents-produce-909-lean-verified-math-solutions-in-48/),
+  [startupfortune (2026-07-28)](https://startupfortune.com/gpt-56-and-grok-45-independently-toppled-a-30-year-old-math-conjecture-and-neither-result-is-peer-reviewed-yet/),
+  [dev.to (2026-11-30)](https://dev.to/ganesh_sivakumar_359edfcd/deepseeks-open-math-model-claims-olympiad-gold-the-weights-are-free-the-compute-isnt-567j).
+
+**Compression relevance: none, and this is the finding.** No theorem about the distribution of
+primes — proved or not — buys a single token in a byte-exact wire for text. The one transferable
+principle is **verification at the output boundary**: a tiny trusted checker (Lean's kernel there;
+this repository's in-process byte-exact decode here — every message is decoded and compared
+code-unit for code-unit before it ships, mismatch ships the parent) is the only scalable way to
+trust output whose provenance is an opaque generator. That principle is already load-bearing in
+this stack (X181 AKRIBOS, X201 TACHYDROMOS receipt, X204 PROLOGOS fail-closed aliases, X206
+SYLLOGE gate, X197 ELACHISTOS exclusive-dispatch gate). Any claim that RH advances lossless or
+lossy text compression would be a category error; none is made. **RH's epistemic status after
+2026-11-21: machine-certified Lean proof exists and the statement equals Mathlib's vetted RH;
+human write-up, broad acceptance and Clay's prize are all pending; this sandbox did not download
+or re-check the 17M-line artifact, and reports the secondary consensus, not its own verification.**
+

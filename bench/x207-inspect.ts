@@ -1,0 +1,11 @@
+process.env.OMEGA_DET='1'; process.env.OMEGA_NO_MEMO='1'; process.env.OMEGA_ENGRAM='0';
+process.env.OMEGA_OURA_MEMO='0'; process.env.OMEGA_NO_OROTHESIA='1';
+import * as fs from 'node:fs';
+import { austereEncode } from '../src/lib/omega/austere';
+import { brachysDecodeMessage } from '../src/lib/omega/brachys';
+const text = fs.readFileSync('bench/holdout-tbl/kubectl-get-pods.txt', 'utf8');
+const a = austereEncode(text, 'o200k_base');
+console.log('applied', a.applied, 'exact', a.exact, 'band', a.band, 'msgTokens', a.messageTokens, 'decoded===text', a.decoded === text);
+console.log('first 120 bytes of message:', JSON.stringify(a.message.slice(0, 120)));
+const d = brachysDecodeMessage(a.message);
+console.log('brachysDecodeMessage ->', d === null ? 'NULL' : d === text ? 'OK byte-exact' : 'DIFFERENT BYTES');
