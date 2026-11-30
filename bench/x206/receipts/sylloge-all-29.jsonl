@@ -1,0 +1,29 @@
+{"path":"bench/holdout-x41/ls-l-real.txt","syllogeTokens":5194,"frontierTokens":1310,"applied":false,"exact":true,"winVsFrontier":false,"ms":372,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x41/ps-aux-real.txt","syllogeTokens":3054,"frontierTokens":980,"applied":false,"exact":true,"winVsFrontier":false,"ms":2,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x42/dpkg-l.txt","syllogeTokens":1000,"frontierTokens":623,"applied":false,"exact":true,"winVsFrontier":false,"ms":3,"notes":"cell contains wire metacharacter"}
+{"path":"bench/holdout/json-pkg.txt","syllogeTokens":1152,"frontierTokens":653,"applied":false,"exact":true,"winVsFrontier":false,"ms":8,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-x40/metrics.tsv","syllogeTokens":315,"frontierTokens":197,"applied":true,"exact":true,"winVsFrontier":false,"ms":1,"notes":"G25 sep=\"\\t\" pad=0 modeled=24 exc=1 cols=6"}
+{"path":"bench/holdout-x41/ls-real.txt","syllogeTokens":1034,"frontierTokens":414,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x42/df-h.txt","syllogeTokens":140,"frontierTokens":105,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-work/llm-answer.md","syllogeTokens":733,"frontierTokens":664,"applied":false,"exact":true,"winVsFrontier":false,"ms":2,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-tbl/df-h.txt","syllogeTokens":570,"frontierTokens":160,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-work/email-thread.txt","syllogeTokens":629,"frontierTokens":486,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-x41/du-real.txt","syllogeTokens":458,"frontierTokens":266,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-x42/lsblk.txt","syllogeTokens":60,"frontierTokens":60,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x42b/uptime-w.txt","syllogeTokens":80,"frontierTokens":80,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-tbl/kubectl-get-pods.txt","syllogeTokens":1006,"frontierTokens":300,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout/code-ts.txt","syllogeTokens":1422,"frontierTokens":949,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"decode mismatch — refused"}
+{"path":"bench/holdout-x41/apt-real.txt","syllogeTokens":2625,"frontierTokens":813,"applied":true,"exact":true,"winVsFrontier":false,"ms":2,"notes":"G121 sep=\",\" pad=0 modeled=118 exc=3 cols=2"}
+{"path":"bench/holdout-x41/node-help.txt","syllogeTokens":1099,"frontierTokens":846,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-x42/findmnt.txt","syllogeTokens":787,"frontierTokens":385,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-x40/cue-sheet.md","syllogeTokens":169,"frontierTokens":101,"applied":true,"exact":true,"winVsFrontier":false,"ms":0,"notes":"G29 sep=\"|\" pad=2 modeled=28 exc=1 cols=4"}
+{"path":"bench/holdout-x42/ps-ef.txt","syllogeTokens":1144,"frontierTokens":296,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x41/df-real.txt","syllogeTokens":158,"frontierTokens":123,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x41/ps-real.txt","syllogeTokens":1106,"frontierTokens":381,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x40/prices.csv","syllogeTokens":243,"frontierTokens":118,"applied":true,"exact":true,"winVsFrontier":false,"ms":1,"notes":"G31 sep=\",\" pad=0 modeled=30 exc=1 cols=5"}
+{"path":"bench/holdout-tbl/psql-output.txt","syllogeTokens":289,"frontierTokens":229,"applied":true,"exact":true,"winVsFrontier":false,"ms":1,"notes":"G29 sep=\"|\" pad=1 modeled=24 exc=5 cols=5"}
+{"path":"bench/holdout-tbl/markdown-table.md","syllogeTokens":235,"frontierTokens":172,"applied":true,"exact":true,"winVsFrontier":false,"ms":1,"notes":"G12 sep=\"|\" pad=2 modeled=10 exc=2 cols=5"}
+{"path":"bench/holdout-work/kb-article.txt","syllogeTokens":656,"frontierTokens":620,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-work/unified-diff.patch","syllogeTokens":578,"frontierTokens":411,"applied":false,"exact":true,"winVsFrontier":false,"ms":1,"notes":"no gain over identity — refused"}
+{"path":"bench/holdout-x42b/free-m.txt","syllogeTokens":76,"frontierTokens":76,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}
+{"path":"bench/holdout-x42b/vmstat.txt","syllogeTokens":229,"frontierTokens":144,"applied":false,"exact":true,"winVsFrontier":false,"ms":0,"notes":"no delimiter-able table (need >=3 modeled rows)"}

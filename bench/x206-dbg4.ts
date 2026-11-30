@@ -1,0 +1,12 @@
+import * as fs from 'node:fs';
+const msg = fs.readFileSync('/tmp/sylloge-msg.txt','utf8');
+const tail = msg.endsWith('\n') ? '\n' : '';
+const bodyText = tail ? msg.slice(0, -1) : msg;
+const lines = bodyText.split('\n');
+console.log('lines', lines.length);
+console.log('l0 startsWith spec:', lines[0].startsWith('spec:'));
+const m = /^G(\d+) sep "([\s\S]*)"(?: w "([\d,]*)")? pad ([012]) exc "([\d,]*)"$/.exec(lines[1]);
+console.log('G match', JSON.stringify(m && [m[1], m[3], m[4], m[5]]));
+console.log('specs parts', lines[2].split(' ; ').length);
+const payload = lines.slice(3);
+console.log('payload len', payload.length);
