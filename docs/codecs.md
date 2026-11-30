@@ -13227,3 +13227,34 @@ compression science and no speed change (O(len) surgery on a measured parent).
 The X200/X202 byte-identity base is unchanged; this codec's output differs from the
 canonical only inside the four anchored frame sites and decodes to the same bytes as
 the incumbent on every lane.
+
+## X206 — SYLLOGE, the exception is the payload (registered empty-handed)
+`src/lib/omega/sylloge.ts` is a registered exact codec (registry key `sylloge`): the rows that
+fit a column program are priced at their spec, the rows that do not are shipped verbatim behind
+one `exc` list, so an irregular table pays for its irregular rows exactly once. The message is a
+complete self-describing English key (104 o200k tokens; the decoder never parses it —
+`r` is the 0-based modeled-row index, `exc` indexes are 0-based over all lines, pad 0/1/2
+means raw join / `| c |` padded to `w` / `| c |` single-spaced, every notation token defined), a
+`G<rows> sep "<s>" [w <widths>] pad <0|1|2> exc <idx>` line, one spec per column, then the
+exception rows verbatim (`=B` for exception rows that are the border). Column models: affixed
+arithmetic progression printed like its base (optional reverse `~r`), fixed-step clock/ISO,
+cycle, shared-prefix plex, constant, literal list. pad 1 re-prints the source's aligned `| c |`
+padding from the measured uniform per-column width, so bordered tables round-trip byte-exactly.
+Fail-closed: the message is decoded in-process and compared code-unit for code-unit; mismatch
+or non-strict-improvement ships the source.
+Fresh 29-lane verify (`bench/x206/receipts/sylloge-all-29.jsonl`): **29/29 byte-exact, 6 applied
+(metrics 315, apt-real 2625, cue-sheet 169, prices 243, psql-output 289, markdown-table 235),
+0/29 wins against the canonical frontier** (the first 54-token, under-specified key measured
+psql 239 / markdown 185 / prices 193 / cue-sheet 119 / apt-real 2575 / metrics 265 — same zero).
+An independent from-prose Python reader (`bench/x206/reader3.py`, imports nothing from the
+TypeScript module) reproduces all six applied messages byte-exactly. The frontier is unmoved (11 962 → 11 783, X204).
+The X206 euro-chain wiring experiment flipped the psql tournament (229 without vs 244 with,
+deterministic, cause unproven) and was reverted; `tagstack.ts` is byte-identical to the
+receipts-verified parent. A measured key descent (to a 48-token legible floor)
+was run and **not adopted** — specification completeness, not token count, is the bar for the key. No claim of a broad prose/ops win; no claim against RH.
+AUSTEROS (X71) measured on this checkout beats the frontier byte-exactly on six lanes
+(metrics −12, kubectl-get-pods −37, df-h −9, prices −11, markdown-table −10, psql-output −22;
+−101 total); it is registered already and is **not** wired into the default chain. The standing
+predicate (a new codec this turn, >10 tokens better than the frontier) is **NOT met**;
+SYLLOGE is real, general within its class, and honestly empty-handed, like X201.
+

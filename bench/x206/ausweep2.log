@@ -1,0 +1,20 @@
+FIRE austere=185 frontier=197 brachys=197 exact=true 20272ms bench/holdout-x40/metrics.tsv
+FIRE austere=263 frontier=300 brachys=280 exact=true 53443ms bench/holdout-tbl/kubectl-get-pods.txt
+FIRE austere=151 frontier=160 brachys=180 exact=true 17652ms bench/holdout-tbl/df-h.txt
+no-op austere=105 frontier=105 brachys=105 exact=true 17844ms bench/holdout-x42/df-h.txt
+no-op austere=123 frontier=123 brachys=123 exact=true 14990ms bench/holdout-x41/df-real.txt
+no-op austere=623 frontier=623 brachys=623 exact=true 52068ms bench/holdout-x42/dpkg-l.txt
+no-op austere=296 frontier=296 brachys=296 exact=true 17412ms bench/holdout-x42/ps-ef.txt
+no-op austere=381 frontier=381 brachys=381 exact=true 20517ms bench/holdout-x41/ps-real.txt
+no-op austere=144 frontier=144 brachys=144 exact=true 3597ms bench/holdout-x42b/vmstat.txt
+no-op austere=266 frontier=266 brachys=266 exact=true 7611ms bench/holdout-x41/du-real.txt
+no-op austere=385 frontier=385 brachys=385 exact=true 23344ms bench/holdout-x42/findmnt.txt
+no-op austere=60 frontier=60 brachys=60 exact=true 3045ms bench/holdout-x42/lsblk.txt
+no-op austere=76 frontier=76 brachys=76 exact=true 4139ms bench/holdout-x42b/free-m.txt
+no-op austere=80 frontier=80 brachys=80 exact=true 3683ms bench/holdout-x42b/uptime-w.txt
+no-op austere=101 frontier=101 brachys=224 exact=true 15970ms bench/holdout-x40/cue-sheet.md
+FIRE austere=107 frontier=118 brachys=157 exact=true 13648ms bench/holdout-x40/prices.csv
+FIRE austere=162 frontier=172 brachys=195 exact=true 10335ms bench/holdout-tbl/markdown-table.md
+FIRE austere=207 frontier=229 brachys=212 exact=true 12796ms bench/holdout-tbl/psql-output.txt
+AUSWEEP2-DONE
+EXIT=0
