@@ -1,0 +1,10 @@
+process.env.OMEGA_DET='1'; process.env.OMEGA_NO_MEMO='1'; process.env.OMEGA_ENGRAM='0';
+process.env.OMEGA_OURA_MEMO='0'; process.env.OMEGA_NO_OROTHESIA='1';
+import * as fs from 'node:fs';
+import { codecEntries } from '../src/lib/omega/registry';
+const e = codecEntries().find(x => x.key === 'elachistos')!;
+console.log('found entry:', e.key, 'family:', e.family, 'fidelity:', e.fidelity);
+const text = fs.readFileSync('bench/holdout-x42b/vmstat.txt','utf8');
+const r = await e.run(text, 'o200k_base');
+console.log('note:', r.note);
+console.log('oneChat:', r.oneChat, 'decoded===source:', r.decoded === text);

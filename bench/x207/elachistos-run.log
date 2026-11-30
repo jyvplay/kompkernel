@@ -1,0 +1,31 @@
+FRONTIER elachistos= 1310 prologos= 1310 austere= 1310 frontier= 1310 exact=true bench/holdout-x41/ls-l-real.txt
+PROLOGOS elachistos=  976 prologos=  976 austere=  980 frontier=  980 exact=true bench/holdout-x41/ps-aux-real.txt
+PROLOGOS elachistos=  619 prologos=  619 austere=  623 frontier=  623 exact=true bench/holdout-x42/dpkg-l.txt
+PROLOGOS elachistos=  649 prologos=  649 austere=  653 frontier=  653 exact=true bench/holdout/json-pkg.txt
+PROLOGOS elachistos=  161 prologos=  161 austere=  185 frontier=  197 exact=true bench/holdout-x40/metrics.tsv
+PROLOGOS elachistos=  410 prologos=  410 austere=  414 frontier=  414 exact=true bench/holdout-x41/ls-real.txt
+PROLOGOS elachistos=  101 prologos=  101 austere=  105 frontier=  105 exact=true bench/holdout-x42/df-h.txt
+PROLOGOS elachistos=  661 prologos=  661 austere=  664 frontier=  664 exact=true bench/holdout-work/llm-answer.md
+PROLOGOS elachistos=  124 prologos=  124 austere=  151 frontier=  160 exact=true bench/holdout-tbl/df-h.txt
+PROLOGOS elachistos=  482 prologos=  482 austere=  486 frontier=  486 exact=true bench/holdout-work/email-thread.txt
+PROLOGOS elachistos=  262 prologos=  262 austere=  266 frontier=  266 exact=true bench/holdout-x41/du-real.txt
+FRONTIER elachistos=   60 prologos=   60 austere=   60 frontier=   60 exact=true bench/holdout-x42/lsblk.txt
+FRONTIER elachistos=   80 prologos=   80 austere=   80 frontier=   80 exact=true bench/holdout-x42b/uptime-w.txt
+AUSTERE  elachistos=  263 prologos=  264 austere=  263 frontier=  300 exact=true bench/holdout-tbl/kubectl-get-pods.txt
+PROLOGOS elachistos=  945 prologos=  945 austere=  949 frontier=  949 exact=true bench/holdout/code-ts.txt
+PROLOGOS elachistos=  809 prologos=  809 austere=  813 frontier=  813 exact=true bench/holdout-x41/apt-real.txt
+PROLOGOS elachistos=  842 prologos=  842 austere=  846 frontier=  846 exact=true bench/holdout-x41/node-help.txt
+PROLOGOS elachistos=  381 prologos=  381 austere=  385 frontier=  385 exact=true bench/holdout-x42/findmnt.txt
+FRONTIER elachistos=  101 prologos=  101 austere=  101 frontier=  101 exact=true bench/holdout-x40/cue-sheet.md
+PROLOGOS elachistos=  292 prologos=  292 austere=  296 frontier=  296 exact=true bench/holdout-x42/ps-ef.txt
+PROLOGOS elachistos=  119 prologos=  119 austere=  123 frontier=  123 exact=true bench/holdout-x41/df-real.txt
+PROLOGOS elachistos=  377 prologos=  377 austere=  381 frontier=  381 exact=true bench/holdout-x41/ps-real.txt
+AUSTERE  elachistos=  107 prologos=  118 austere=  107 frontier=  118 exact=true bench/holdout-x40/prices.csv
+AUSTERE  elachistos=  207 prologos=  229 austere=  207 frontier=  229 exact=true bench/holdout-tbl/psql-output.txt
+AUSTERE  elachistos=  162 prologos=  172 austere=  162 frontier=  172 exact=true bench/holdout-tbl/markdown-table.md
+PROLOGOS elachistos=  616 prologos=  616 austere=  620 frontier=  620 exact=true bench/holdout-work/kb-article.txt
+PROLOGOS elachistos=  407 prologos=  407 austere=  411 frontier=  411 exact=true bench/holdout-work/unified-diff.patch
+FRONTIER elachistos=   76 prologos=   76 austere=   76 frontier=   76 exact=true bench/holdout-x42b/free-m.txt
+PROLOGOS elachistos=  140 prologos=  140 austere=  144 frontier=  144 exact=true bench/holdout-x42b/vmstat.txt
+SUMMARY lanes=29 wins=24 ties=5 losses=0 corpus frontier=11962 prologos=11783 elachistos=11739 delta=223 vsPrologosWins=4 vsPrologosDelta=44
+ELACHISTOS-RUN-EXIT=0

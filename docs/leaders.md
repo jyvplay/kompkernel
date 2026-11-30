@@ -1,4 +1,4 @@
-# Frontier local leaders (X196) — generalized by source role, not by fixture
+# Frontier local leaders (X197) — generalized by source role, not by fixture
 
 One line per category, not one codec. The 29-lane gate (`bench/x202/lanes.txt`)
 is the only population measured; "leader" below means *the arm whose message
@@ -73,13 +73,45 @@ re-pricing arm on top; nothing euro-independent won a prose lane on this gate.
 - **AUSTEROS** (X71, already registered) measured on this checkout, same-process
   gate, byte-exact: metrics 185 (−12), kubectl-get-pods 263 (−37), df-h (tbl)
   151 (−9), prices 107 (−11), markdown-table 162 (−10), psql-output 207 (−22) —
-  −101 tokens vs the X200 receipts across six lanes. **Not shipped**: the default
-  chain is unchanged and the wiring is not attempted at turn end, because the one
-  wiring tried this turn perturbed the euro measurement in an unproven way.
-  Treat as measured headroom and as the obvious X207 vehicle — behind the X181
-  fail-closed reader with a full 29-lane receipt audit — not as a shipped frontier.
-- Frontier stands at **11 962 → 11 783** (X204, −179). RH remains unproven — no
-  claim of any AI-proof is made or implied.
+  −101 tokens vs the X200 receipts across six lanes. **Shipped as an arm in
+  X197's ELACHISTOS** where it beats PROLOGOS (kubectl 263 vs 264, prices 107 vs
+  118, psql-output 207 vs 229, markdown-table 162 vs 172) and **not shipped** on
+  metrics/df-h(tbl), where PROLOGOS is smaller. Still not wired into the default
+  TAGSTACK chain (the X206 wiring flip stands).
+- Frontier stands at **11 962 → 11 783** (X204, −179). X197 re-verified this in the
+  frozen receipts environment (`OMEGA_DET=1 OMEGA_NO_MEMO=1 …`): the fresh
+  PROLOGOS-arm re-encode of all 29 lanes reproduced the committed X204 counts
+  exactly (zero mismatches; see `bench/x207/receipts/elachistos-all-29.jsonl`,
+  `prologosTokens` column). Under the *default* environment the euro/HYLE arms can
+  move ± a few tokens (observed: ls-l-real 1306 vs 1310) — comparisons are only
+  meaningful inside the frozen receipts environment. RH: on 2026-11-21 the Lean FRO and
+  Mathlib Initiative certified a Lean proof of Mathlib's `RiemannHypothesis` made by
+  Alpöge with Claude (2026-11-20); human write-up and Clay are pending; no compression
+  consequence exists or is claimed — the only transferable lesson is the repo's existing
+  fail-closed verify-at-the-boundary discipline, which X197's ELACHISTOS extends with an
+  exclusive two-arm dispatch gate.
+
+## ELACHISTOS (X197) — the zero-byte arm mux, and what it does not fix
+
+- Registry key `elachistos` (`src/lib/omega/elachistos.ts`). The wire is
+  byte-for-byte one of three already-verified messages (PROLOGOS X204 / AUSTEROS
+  X71 / canonical TAGSTACK frontier); **no selector byte, no legend, no bay** —
+  selection is measured complete-message token count, tie → PROLOGOS. Decode is
+  exclusive and fail-closed with a shipped-message re-check before returning.
+- 29/29 byte-exact. Corpus **11 739** (−223 vs the X200 frontier receipts;
+  **−44 vs PROLOGOS**). Wins vs PROLOGOS on 4 lanes (kubectl 263, prices 107,
+  psql-output 207, markdown-table 162) — all table-family; never worse on any lane.
+- **Honest scope, stated plainly**: −44 vs the current stack is real but small,
+  and it lands only on the four lanes where the AUSTEROS fold beats PROLOGOS.
+  The *mechanism* is general (on any input, the cheaper arm is what fires), but
+  the *measured gain on this corpus* is not broad and not prose — it is four
+  table-family lanes (one of them a markdown document). The standing predicate
+  (a broad prose/ops win on everyday work) remains unmet; anyone reading this
+  list for "what to reach for on prose" should stop at PROLOGOS and go no
+  further. Treat ELACHISTOS as the never-worse selector, not as a new frontier.
+- Not wired into `tagstack.ts` (X206 rule). Speed: no new speed claim; the X74
+  memo A/B is measured in `bench/x207/README.md` (repeat encode of an unchanged
+  file: 0 ms, byte-identical output).
 
 ## What no leader means
 
