@@ -13145,7 +13145,7 @@ TypeScript and isolated Vite build pass. Novelty, broad gain, native and speed
 gates unmet; see `bench/x196/README.md`, `model.md`, `portfolio.md`,
 `research.md` and receipts. A merge publishes evidence, not acceptance.
 
-## X197 work in progress
+## X197 work in progress (superseded by X198/X202)
 See [DROMOS and pending repair gates](../bench/x197/STATUS.md).
 DROMOS is experimental/unwired, with no confirmed paid gain or native-chat
 verification. The only production algorithm edit so far restricts OURA's
@@ -13182,3 +13182,28 @@ implying frontier improvement. Fresh canonical replay confirms29 unchanged
 messages/11962 tokens. `bench/x199/README.md` lists tests, grouped leaders,
 resource/timeouts, research scope and remaining gaps. No speed patch or new
 experimental codec is promoted to production.
+
+## X201 — TACHYDROMOS, carrier of the X201 allocation discipline, and measured negative space
+`bench/x201/README.md` carries the full evidence. In brief: `src/lib/omega/tachydromos.ts`
+is a registered measurement codec (registry key `tachydromos`) that emits the canonical
+TAGSTACK message **byte-for-byte** and adds a fail-closed integrity receipt to the *result
+object* (never the wire): in-process decode compared code-unit for code-unit with the source,
+CRC-32 of UTF-8 source bytes cross-checked; mismatch throws. X202 replayed the full 29-lane
+frontier from the edited tree: **29/29 byte-identical messages and equal token counts**
+(`bench/x202/receipts/frontier.jsonl` vs x200/x199). Held-out check of the codec path: 20
+lanes, `decoded === source`, `integrity === true` (`bench/x201/receipts/verify.jsonl`).
+The X201 edit in `ariadne.ts` removes the per-probe O(|assignment|) re-seed from the
+hill-climb (probe-exit paths already leave `trial == arr`). No token gain is claimed
+anywhere; no all-stack novelty is certified. Wall clock on the shared 2-core box is noise
+(aggregate +2.5%); **no speed gain is claimed** and no new frontier is declared.
+
+Measured negative space (all this turn; receipts in `bench/x201/README.md`): EUROS span
+retune 0/29; dead-arm elimination 0/29 lanes and 0/45 held-out fixtures (35 relative-only
+abstains); tape-rule permutation 0/240 random topological permutations beat first-use order,
+greedy best-attach loses 0–8 tokens on the 9 largest lanes; 579 context-free pair-merge
+boundaries in corpus tapes do not merge in context; the 8-token alternative standard preamble
+(−3 × 26 plain lanes) was measured and **rejected** — 26 parent keys anchor on the incumbent
+string; specialised-legend contraction floors at −1 token each perikopi, not shipped.
+**The standing predicate (a broad general prose/ops codec beating the canonical frontier) is
+NOT met.** Publication records a determinism-safe hygiene edit, one measurement codec, and a
+measured local optimum, not a compression breakthrough.
