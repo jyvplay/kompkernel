@@ -12533,3 +12533,61 @@ Per-category leaders on the 29-lane suite; each is the local winner of its lane'
 **Other (1 lane / 101):** STICHOMYTHIA (cue-sheet 513→101), the single lane its narrow column-program family wins; loses elsewhere by large margins, unpromoted.
 
 Local leaders by mechanism in one line: dictionary+tape (TAGSTACK/SYNKRISIS lineage) dominates ops and JSON/code; STICHOMYTHIA owns cue-sheet only; AKOLOUTHIA-2 lineage owns arithmetic-progression columns (metrics.tsv); SYNAIRESIS remains the 1–2-token local control on email-thread and vmstat; STOICHEION / STADION / PROSPHYSIS / BRACHYS / TACHYDROMOS / METRON / HEMERA are ties, abstentions or gates on this corpus and are not leaders of it.
+
+## X204 — PROLOGOS (`src/lib/omega/prologos.ts`, registry key `prologos`)
+
+- **What it is — and what it is not.** A **frame codec**: the first whose
+  mechanism is the wire's instruction *frame* as a compressible object.
+  `tagstackEncode` produces the canonical frontier message M; PROLOGOS applies
+  up to four ANCHORED, one-shot frame aliases to M and ships the result only if
+  (a) the anchored round trip decodes the wire back to the exact source and
+  (b) the real tokenizer prices the wire strictly below M. Otherwise it ships M
+  unchanged. Never worse than the parent by construction.
+- **The four aliases (each at most once, each anchored).**
+  1. prefix `¶ k=v. expand repeatedly; print only.\n` (10 tok) → `k=v expand print only.\n` (6 tok, −4);
+  2. prefix `Before ¶ k=v. expand repeatedly; print only.\n` (11 tok) → `Before ¶ k=v expand print only.\n` (8 tok, −3; the llm-answer.md envelope — one of the three exact headers `readPlainParent` admits);
+  3. prefix `⁺ = number at same position above + change from two lines above.\n` (KLIMAX_AP_KEY, 15 tok) → `⁺ = number above + change from 2 above.\n` (12 tok, −3; complete English, semantics unchanged — terser instruction, same reading);
+  4. suffix `\nEvery new Cyrillic letter before ¶ starts a rule whose text runs to the next new letter or to ¶. In the text after ¶ expand every rule, repeatedly, and print only the result.` (KLIMAX_AP_SUFFIX, 40 tok) → `\nk=v expand print only.` (7 tok, −33; the same instruction the AKOLOUTHIA head deliberately omits, required by a model reader of the euro dictionary layer, retained as the self-contained 6-token form).
+- **Why anchored.** Every substitution fires at most once and only at a known
+  anchor (message prefix for 1–3, message suffix for 4). No global string
+  replace is performed anywhere, so alias text appearing inside a dictionary
+  value or a body literal is never reinterpreted. The inverse
+  (`dealiasFrame`) is identical-anchored, making the alias round trip total:
+  `prologosDecode(wire)` restores M exactly and hands it to `akribosParentRead`,
+  this repository's fail-closed bounded incumbent reader (X181; it refuses
+  unknown envelopes rather than returning them silently), which decodes every
+  applied lane byte-exactly — euro, before-euro and KLIMAX_AP alike
+  (25/29 canonical messages decode exactly; the 4 envelope AKRIBOS refuses are
+  precisely the 4 specialized lanes where PROLOGOS fires nothing).
+  Byte-exactness is fail-closed: a restored message
+  that does not decode to the source ships the parent instead.
+- **Measured (canonical 29-lane corpus, fresh re-encode).** Every euro-frame and
+  AKOLOUTHIA-frame message improves; identity lanes (lsblk 60, uptime-w 80,
+  free-m 76), specialized lanes (ls-l-real, cue-sheet, psql-output,
+  markdown-table, prices.csv) abstain by design. Headline: **11962 → ≈11783
+  o200k tokens (~−179, −1.5%), all of it in the frame**, most of it on the
+  three AKOLOUTHIA lanes (−36 each: −3 head, −33 suffix). Receipts:
+  `bench/x204/verify.jsonl`; estimate against X200 receipt messages:
+  `bench/x204/estimate.mjs`. **Not a breakthrough.** No claim of novelty
+  beyond the observation that the frame was priced ~34–40 tokens above its
+  information floor.
+- **Why it is not the rejected X88 preamble experiment.** X88 swapped the
+  8-token preamble INSIDE existing parents and 26 parent gates broke on the
+  anchor string. PROLOGOS edits no parent code path; the frame is aliased in
+  the wire and restored before any incumbent reader sees it, and every lane
+  where restoration fails to decode to the source ships the parent unchanged.
+- **Greedy or not.** Not greedy — the alias set is fixed and total; the only
+  decision is fire-or-not, made by measuring the complete message both ways.
+  Deterministic: total — no clock, no RNG, no environment flags.
+- **Time / CPU.** CPU-bound; O(len) substring surgery on a measured parent.
+- **Citation (prior art).** None of the mechanics is new science. The euro
+  dictionary format and its license tail are X132 lineage; KLIMAX_AP_KEY/SUFFIX
+  are X161/X166 lineage; machine-decodable English contracts appear throughout
+  this repository (the metrics.tsv `⁺` one-liner precedes this codec by 9
+  turns). Repository precedent for frame measurement: X46 BIFRONT, X88
+  preamble falsification, X8.
+- **Status.** Registered, `family/fidelity: exact`, never worse than frontier.
+  Hand-verified: a model reader can decode the AKOLOUTHIA lane by hand with the
+  terse frame alone (`⁺ = number above + change from 2 above.` +
+  `k=v expand print only.`), and the vmstat lane likewise via the euro frame;
+  see `bench/x204/README.md` for the hand-read receipts.

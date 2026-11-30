@@ -364,3 +364,6 @@ bench/x200/frontier.mjs
 bench/x200/prof.mjs
 bench/x201/verify-lane.mjs
 bench/x202/frontier.mjs
+bench/x204/verify.mjs
+bench/x204/estimate.mjs
+bench/x204/registry-probe.mjs

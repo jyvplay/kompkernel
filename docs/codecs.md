@@ -13207,3 +13207,23 @@ string; specialised-legend contraction floors at −1 token each perikopi, not s
 **The standing predicate (a broad general prose/ops codec beating the canonical frontier) is
 NOT met.** Publication records a determinism-safe hygiene edit, one measurement codec, and a
 measured local optimum, not a compression breakthrough.
+
+## X204 — PROLOGOS, the prologue priced at its floor
+`src/lib/omega/prologos.ts` is a registered exact codec: the frame codec. The canonical
+TAGSTACK frontier message's instruction frame was priced ~34-40 tokens above its
+information floor — 10-token euro head, 11-token before-envelope head, 40-token
+post-body AKOLOUTHIA license note restating the euro-layer decode instruction — and
+PROLOGOS deletes that slack with four anchored, one-shot, invertible frame aliases
+(prefix ×3, suffix ×1). The restored message is handed to the exact incumbent
+readers (`akribosParentRead` (X181 fail-closed bounded reader)), so every decoder invariant of the
+parent path is reproduced verbatim; a restored message that does not decode to the
+source ships the parent instead (fail-closed), so no lane can regress.
+Fresh 29-lane re-encode (`bench/x204/verify.jsonl`): all 29 `decoded === source`
+(all byte-exact), 21 lanes applied (the 17 plain euro heads −4 each, llm-answer −3,
+the three AKOLOUTHIA/KLIMAX lanes −36 each), 8 lanes abstained (identity and
+specialized) — **11962 → ≈11783 o200k tokens, ≈ −179, every saving in the frame**.
+**Not a breakthrough** — it is a narrow, general, exact frame win; it claims no new
+compression science and no speed change (O(len) surgery on a measured parent).
+The X200/X202 byte-identity base is unchanged; this codec's output differs from the
+canonical only inside the four anchored frame sites and decodes to the same bytes as
+the incumbent on every lane.
