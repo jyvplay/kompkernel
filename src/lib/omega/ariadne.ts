@@ -1334,6 +1334,27 @@ export function renderBest(
       for (const [, n] of glyphCount) if (n > 1) overCount++;
       const changed: number[] = [];
       const oldVals: string[] = [];
+      /* X201 / TACHYDROMOS. One-shot trial seeding.
+       *
+       * Every probe in this loop used to open with `for (let i = 0; i < arr.length; i++)
+       * trial[i] = arr[i]` — an O(|assignment|) copy of the committed assignment, paid on
+       * every one of the (up to) 9000 probes per candidate. It is only ever needed on the
+       * first probe: every exit path leaves the loop either (a) through `rollback()`, which
+       * undoes exactly the `put()`s this probe applied and therefore restores
+       * `trial == arr`; (b) through the acceptance path, which sets `arr = trial.slice()`
+       * and clears the log, leaving `trial` holding exactly what `arr` now holds; or
+       * (c) through a no-op `continue` that never called `put()`. The full re-seed was
+       * therefore redundant on every probe after the first — millions of wasted writes per
+       * document on large lanes, visible in the profile as the `renderBest` self-time
+       * around the probe loop.
+       *
+       * NOTHING ABOUT THE SEARCH CHANGES. The probe count, the RNG call order, the
+       * acceptance test `total <= bestRun`, the multiset duplicate invariant, and the
+       * committed state machine are all untouched; this only stops re-copying bytes
+       * that are already where the loop needs them. The X201 gate (byte identity of the
+       * complete message on the 29 frontier lanes and the held-out fixtures) is the
+       * receipt that the trajectory is unchanged. */
+      let trialSeeded = false;
       const beginMove = () => { changed.length = 0; oldVals.length = 0; };
       const put = (i: number, c: string) => {
         const old = trial[i];
@@ -1382,9 +1403,13 @@ export function renderBest(
          * instead of a call into `rollback`. `beginMove` is inlined for the same reason -- the
          * loop runs millions of probes per document and a closure call is not free at that
          * count. */
-        if (changed.length) rollback();
-        for (let i = 0; i < arr.length; i++) trial[i] = arr[i];
-        changed.length = 0; oldVals.length = 0;
+        if (changed.length) {
+          rollback(); // restores trial == arr (see the X201 note above)
+          changed.length = 0; oldVals.length = 0;
+        } else if (!trialSeeded) {
+          for (let i = 0; i < arr.length; i++) trial[i] = arr[i];
+          trialSeeded = true;
+        }
         // n-gram move: force a hot run of 3..5 references onto a real n-character
         // single token. This is where the multi-character vocabulary actually pays.
         if (hotN.length && rnd() < 0.30) {
