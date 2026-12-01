@@ -1,0 +1,223 @@
+codes not 1 token: none
+lane-start bench/holdout-x41/ls-l-real.txt
+read 10692B +1ms
+prologos 1310 +476661ms
+  findCandidates index start 1ms
+  ext-start 2ms
+  findCandidates done 2ms, cands=3, extWindows=4
+  buildWire ranked 2ms chosen=0
+C=ref prologos=1310 d=0 won=N +476665ms bench/holdout-x41/ls-l-real.txt
+lane-start bench/holdout-x41/ps-aux-real.txt
+read 6590B +0ms
+prologos 976 +76967ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 1ms, cands=4, extWindows=5
+  buildWire ranked 1ms chosen=0
+C=ref prologos=976 d=0 won=N +76969ms bench/holdout-x41/ps-aux-real.txt
+lane-start bench/holdout-x42/dpkg-l.txt
+read 4459B +0ms
+prologos 619 +48853ms
+  findCandidates index start 1ms
+  ext-start 1ms
+  findCandidates done 2ms, cands=17, extWindows=66
+  buildWire ranked 10ms chosen=0
+C=ref prologos=619 d=0 won=N +48864ms bench/holdout-x42/dpkg-l.txt
+lane-start bench/holdout/json-pkg.txt
+read 3620B +0ms
+prologos 649 +24495ms
+  findCandidates index start 1ms
+  ext-start 1ms
+  findCandidates done 1ms, cands=3, extWindows=11
+  buildWire ranked 1ms chosen=0
+C=ref prologos=649 d=0 won=N +24496ms bench/holdout/json-pkg.txt
+lane-start bench/holdout-x40/metrics.tsv
+read 1203B +0ms
+prologos 161 +20529ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=161 d=0 won=N +20529ms bench/holdout-x40/metrics.tsv
+lane-start bench/holdout-x41/ls-real.txt
+read 2486B +0ms
+prologos 410 +17762ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=1, extWindows=1
+  buildWire ranked 0ms chosen=0
+C=ref prologos=410 d=0 won=N +17762ms bench/holdout-x41/ls-real.txt
+lane-start bench/holdout-x42/df-h.txt
+read 293B +0ms
+prologos 101 +15222ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=101 d=0 won=N +15222ms bench/holdout-x42/df-h.txt
+lane-start bench/holdout-work/llm-answer.md
+read 2542B +0ms
+prologos 661 +13847ms
+  findCandidates index start 1ms
+  ext-start 1ms
+  findCandidates done 1ms, cands=5, extWindows=11
+  buildWire ranked 1ms chosen=0
+C=ref prologos=661 d=0 won=N +13848ms bench/holdout-work/llm-answer.md
+lane-start bench/holdout-tbl/df-h.txt
+read 939B +0ms
+prologos 124 +14900ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=124 d=0 won=N +14900ms bench/holdout-tbl/df-h.txt
+lane-start bench/holdout-work/email-thread.txt
+read 2126B +1ms
+prologos 482 +11212ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=4, extWindows=15
+  buildWire ranked 0ms chosen=0
+C=ref prologos=482 d=0 won=N +11212ms bench/holdout-work/email-thread.txt
+lane-start bench/holdout-x41/du-real.txt
+read 1605B +1ms
+prologos 262 +6708ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=2, extWindows=4
+  buildWire ranked 0ms chosen=0
+C=ref prologos=262 d=0 won=N +6708ms bench/holdout-x41/du-real.txt
+lane-start bench/holdout-x42/lsblk.txt
+read 132B +0ms
+prologos 60 +2540ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 1ms chosen=0
+C=ref prologos=60 d=0 won=N +2541ms bench/holdout-x42/lsblk.txt
+lane-start bench/holdout-x42b/uptime-w.txt
+read 179B +0ms
+prologos 80 +3244ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=1, extWindows=1
+  buildWire ranked 0ms chosen=0
+C=ref prologos=80 d=0 won=N +3244ms bench/holdout-x42b/uptime-w.txt
+lane-start bench/holdout-tbl/kubectl-get-pods.txt
+read 2649B +0ms
+prologos 264 +50248ms
+  findCandidates index start 1ms
+  findCandidates done 1ms, cands=0, extWindows=0
+  buildWire ranked 1ms chosen=0
+C=ref prologos=264 d=0 won=N +50249ms bench/holdout-tbl/kubectl-get-pods.txt
+lane-start bench/holdout/code-ts.txt
+read 6000B +0ms
+prologos 945 +47555ms
+  findCandidates index start 1ms
+  ext-start 1ms
+  findCandidates done 1ms, cands=26, extWindows=90
+  buildWire ranked 1ms chosen=1
+C=955 prologos=945 d=-10 won=N +47558ms bench/holdout/code-ts.txt
+lane-start bench/holdout-x41/apt-real.txt
+read 6195B +0ms
+prologos 809 +135344ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=809 d=0 won=N +135345ms bench/holdout-x41/apt-real.txt
+lane-start bench/holdout-x41/node-help.txt
+read 6751B +0ms
+prologos 842 +26691ms
+  findCandidates index start 1ms
+  ext-start 1ms
+  findCandidates done 1ms, cands=23, extWindows=74
+  buildWire ranked 1ms chosen=1
+C=851 prologos=842 d=-9 won=N +26694ms bench/holdout-x41/node-help.txt
+lane-start bench/holdout-x42/findmnt.txt
+read 3215B +0ms
+prologos 381 +21339ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=3, extWindows=5
+  buildWire ranked 0ms chosen=0
+C=ref prologos=381 d=0 won=N +21340ms bench/holdout-x42/findmnt.txt
+lane-start bench/holdout-x40/cue-sheet.md
+read 938B +0ms
+prologos 101 +14787ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=101 d=0 won=N +14788ms bench/holdout-x40/cue-sheet.md
+lane-start bench/holdout-x42/ps-ef.txt
+read 2669B +0ms
+prologos 292 +15658ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=0, extWindows=3
+  buildWire ranked 0ms chosen=0
+C=ref prologos=292 d=0 won=N +15659ms bench/holdout-x42/ps-ef.txt
+lane-start bench/holdout-x41/df-real.txt
+read 329B +0ms
+prologos 119 +13872ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=119 d=0 won=N +13872ms bench/holdout-x41/df-real.txt
+lane-start bench/holdout-x41/ps-real.txt
+read 2365B +2ms
+prologos 377 +17470ms
+  findCandidates index start 0ms
+  findCandidates done 1ms, cands=0, extWindows=0
+  buildWire ranked 1ms chosen=0
+C=ref prologos=377 d=0 won=N +17471ms bench/holdout-x41/ps-real.txt
+lane-start bench/holdout-x40/prices.csv
+read 993B +0ms
+prologos 118 +15387ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=118 d=0 won=N +15387ms bench/holdout-x40/prices.csv
+lane-start bench/holdout-tbl/psql-output.txt
+read 1578B +0ms
+prologos 229 +12468ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=6, extWindows=13
+  buildWire ranked 0ms chosen=1
+C=235 prologos=229 d=-6 won=N +12469ms bench/holdout-tbl/psql-output.txt
+lane-start bench/holdout-tbl/markdown-table.md
+read 635B +0ms
+prologos 172 +9569ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=172 d=0 won=N +9569ms bench/holdout-tbl/markdown-table.md
+lane-start bench/holdout-work/kb-article.txt
+read 3385B +1ms
+prologos 616 +5627ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=6, extWindows=13
+  buildWire ranked 1ms chosen=0
+C=ref prologos=616 d=0 won=N +5628ms bench/holdout-work/kb-article.txt
+lane-start bench/holdout-work/unified-diff.patch
+read 1487B +0ms
+prologos 407 +5584ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=2, extWindows=3
+  buildWire ranked 1ms chosen=0
+C=ref prologos=407 d=0 won=N +5585ms bench/holdout-work/unified-diff.patch
+lane-start bench/holdout-x42b/free-m.txt
+read 263B +0ms
+prologos 76 +3803ms
+  findCandidates index start 0ms
+  ext-start 0ms
+  findCandidates done 0ms, cands=4, extWindows=14
+  buildWire ranked 0ms chosen=0
+C=ref prologos=76 d=0 won=N +3803ms bench/holdout-x42b/free-m.txt
+lane-start bench/holdout-x42b/vmstat.txt
+read 467B +0ms
+prologos 140 +3176ms
+  findCandidates index start 0ms
+  findCandidates done 0ms, cands=0, extWindows=0
+  buildWire ranked 0ms chosen=0
+C=ref prologos=140 d=0 won=N +3176ms bench/holdout-x42b/vmstat.txt
+SUMMARY lanes=29 lanesWonC=0 Ctotal=2041 prologosTotal=11783 frontierTotal=11962
+PINACOTHEKE-EXIT=0

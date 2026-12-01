@@ -1,0 +1,17 @@
+shard 0/2: 15 lanes
+[792s] lane 1/15 FRONTIER ptychion= 1310 prologos= 1310 austere= 1310 frontier= 1310 exact=true roundtrip=refuses bench/holdout-x41/ls-l-real.txt
+[863s] lane 2/15 PROLOGOS ptychion=  619 prologos=  619 austere=  623 frontier=  623 exact=true roundtrip=true bench/holdout-x42/dpkg-l.txt
+[892s] lane 3/15 PROLOGOS ptychion=  161 prologos=  161 austere=  185 frontier=  197 exact=true roundtrip=true bench/holdout-x40/metrics.tsv
+[913s] lane 4/15 PROLOGOS ptychion=  101 prologos=  101 austere=  105 frontier=  105 exact=true roundtrip=true bench/holdout-x42/df-h.txt
+[933s] lane 5/15 PROLOGOS ptychion=  124 prologos=  124 austere=  151 frontier=  160 exact=true roundtrip=true bench/holdout-tbl/df-h.txt
+[943s] lane 6/15 PROLOGOS ptychion=  262 prologos=  262 austere=  266 frontier=  266 exact=true roundtrip=true bench/holdout-x41/du-real.txt
+[948s] lane 7/15 FRONTIER ptychion=   80 prologos=   80 austere=   80 frontier=   80 exact=true roundtrip=refuses bench/holdout-x42b/uptime-w.txt
+[1022s] lane 8/15 PROLOGOS ptychion=  945 prologos=  945 austere=  949 frontier=  949 exact=true roundtrip=true bench/holdout/code-ts.txt
+[1063s] lane 9/15 PROLOGOS ptychion=  842 prologos=  842 austere=  846 frontier=  846 exact=true roundtrip=true bench/holdout-x41/node-help.txt
+[1083s] lane 10/15 FRONTIER ptychion=  101 prologos=  101 austere=  101 frontier=  101 exact=true roundtrip=refuses bench/holdout-x40/cue-sheet.md
+[1103s] lane 11/15 PROLOGOS ptychion=  119 prologos=  119 austere=  123 frontier=  123 exact=true roundtrip=true bench/holdout-x41/df-real.txt
+[1120s] lane 12/15 PTYCHION ptychion=  104 prologos=  118 austere=  107 frontier=  118 exact=true roundtrip=true bench/holdout-x40/prices.csv
+[1133s] lane 13/15 PTYCHION ptychion=  159 prologos=  172 austere=  162 frontier=  172 exact=true roundtrip=true bench/holdout-tbl/markdown-table.md
+[1140s] lane 14/15 PROLOGOS ptychion=  407 prologos=  407 austere=  411 frontier=  411 exact=true roundtrip=true bench/holdout-work/unified-diff.patch
+[1144s] lane 15/15 PROLOGOS ptychion=  140 prologos=  140 austere=  144 frontier=  144 exact=true roundtrip=true bench/holdout-x42b/vmstat.txt
+SUMMARY lanes=15 wins=12 ties=3 losses=0 corpus frontier=5605 prologos=5501 ptychion=5474 delta=131 vsPrologosWins=2 vsPrologosDelta=27 failures=0
