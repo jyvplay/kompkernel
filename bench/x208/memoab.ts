@@ -1,0 +1,11 @@
+process.env.OMEGA_DET='1';
+import * as fs from 'node:fs';
+import { ptychionEncode } from '../../src/lib/omega/ptychion';
+const text = fs.readFileSync('bench/holdout-x40/prices.csv', 'utf8');
+let t = Date.now();
+const r1 = ptychionEncode(text, 'o200k_base');
+const t1 = Date.now() - t;
+t = Date.now();
+const r2 = ptychionEncode(text, 'o200k_base');
+const t2 = Date.now() - t;
+console.log(`first=${t1}ms second=${t2}ms arm1=${r1.arm} arm2=${r2.arm} equal=${r1.message === r2.message} tokens=${r1.messageTokens}`);

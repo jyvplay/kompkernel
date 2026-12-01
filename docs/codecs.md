@@ -13318,6 +13318,127 @@ build; the 29-lane audit above is the post-repair receipt. See
 detection tests, prior-art review incl. magic-byte dispatch and the
 byte-exact-but-trained contrast class, second-order adversary per candidate).
 
+## X208 — PTYCHION, the little fold (registered; zero wire bytes for selection)
+
+`src/lib/omega/ptychion.ts` is a registered exact codec (registry key
+`ptychion`). It is an **AUSTEROS-lineage table-fold arm with an X208-extended,
+measurement-gated phrase pool, composed in an ELACHISTOS-shaped zero-selector
+mux** with the PROLOGOS and AUSTEROS messages over the canonical TAGSTACK
+frontier floor. The shipped wire is byte-for-byte one of four already-verified
+messages; **no selector byte, no arm legend, no bay**. The shipped arm rides the
+result object, never the wire. Dispatch is exclusive and fail-closed (`ptychionDecode`:
+AKRIBOS with a byte-identical passthrough treated as non-engagement, then the
+BRACHYS fold reader; both engage and agree → that decode; both engage and
+disagree → throw; neither engages → throw). Whatever the gate elected, the shipped
+message is re-decoded through the module's own dispatch and any disagreement
+fail-closes to the PROLOGOS result with a note. **Not a new grammar, not a new
+search class, not a new compression primitive.** The mechanism class is X71/X197/X204
+lineage and says so; the new element is the pool's candidate set and its receipts.
+
+### The X208 candidate pool, measured in context (complete message, not the clause)
+
+| slot | incumbent → X208 candidate | verdict in context |
+|---|---|---|
+| baseLit | `A-B are 0-based body lines of a SEP-split table; the rest is literal.` (20 tok) → `A-B are 0-based body lines: SEP-split table; the rest is literal.` (19 tok) → `A-B are 0-based body lines, SEP-split table; rest literal.` (17 tok) | **adopted (17 tok)** on all four fold lanes (−3 tok each); band prefix preserved so the BRACHYS band detector engages unchanged |
+| runs | `_ = fields split by 2+ spaces, rejoined with 1; only the last may hold a space.` (24 tok) → `_ split on 2+ spaces, join with 1; last field may hold spaces.` (19 tok) | **adopted (−5 tok)** on kubectl-get-pods |
+| align | `A = field start columns; negative = right-aligned end column.` (14 tok) → `A = field starts; minus = right-aligned end.` (12 tok) | **adopted (−2 tok)** on kubectl-get-pods |
+| genHead | `G<c>=<spec> gives column c for row r;` (13 tok) → `G<c>=<spec> column c at row r;` (12 tok) | **adopted (−1 tok)** on psql-output and kubectl-get-pods (−4 each before the tie-break; the 12-token head strictly wins) |
+| verbatim | → `h = lines kept; r counts from 0.` (11 tok) | **REJECTED in context** (incumbent `h = lines kept above r=0`, 8 tok, kept); recorded so the gate is seen rejecting a worse candidate |
+| cycle | → `#p:v,.. cycles values p.` (8 tok) | **REJECTED in context** (incumbent 7 tok kept) |
+| baseTape | `The body is a c-tape; …` (39 tok) → `c-tape below; A-B split by SEP = one table; the rest is literal.` (19 tok) | admitted on clause-level measurement (−20); **never exercised in context** — no c-band lane exists in the canonical corpus; status stated, not hidden |
+| date   | → `@A..B or @A+N = date per row from A; w=weekdays; -i skips offset i.` (27 tok) | **removed before shipping** — candidate was never exercised in context on any lane and could not justify its presence in the shipped pool |
+
+Date candidate: removed at review (never exercised). The shipped pool therefore
+contains exactly the candidates the canonical corpus measured.
+
+### Measured on the canonical 29-lane corpus (frozen receipts environment; `OMEGA_DET=1 OMEGA_NO_MEMO=1 OMEGA_ENGRAM=0 OMEGA_OURA_MEMO=0 OMEGA_NO_OROTHESIA=1`)
+
+Fold lanes (PTYCHION arm shipped, byte-exact in-process and through this
+module's dispatch): prices.csv 104 (vs PROLOGOS 118, −14), psql-output.txt 203
+(vs 229, −26), markdown-table.md 159 (vs 172, −13), kubectl-get-pods.txt 252
+(vs 264, −12). The remaining twenty-five lanes are byte-identical to X197:
+twenty ship the PROLOGOS arm, five ship the parent passthrough (ls-l-real,
+lsblk, uptime-w, cue-sheet, free-m — the same frontier lanes as X197). Corpus
+totals (`bench/x208/receipts/ptychion-all-29.jsonl`, 2026-12-01, both shards
+exit 0, failures = 0): **11 718 (PTYCHION) vs 11 783 (PROLOGOS — fresh counts
+reproduced the X204 receipts exactly) vs 11 962 (X200 frontier receipts);
+−65 vs PROLOGOS, −244 vs the X200 frontier, −21 vs X197 (11 739).** No lane
+regresses vs PROLOGOS or vs the X200 frontier; every lane is byte-exact; the
+dispatch re-decode passes everywhere it can engage, and is recorded as
+`roundtrip:"refuses"` on the five parent-passthrough lanes, where the dispatch
+is designed to refuse.
+
+**Audit note (repair inherits no trust).** The first 2026-12-01 audit attempt
+crashed inside the *verifier*, not the codec: it re-dispatched every shipped
+wire through `ptychionDecode`, which is designed to refuse the parent
+passthrough of the five identity lanes, so the run aborted on lsblk after five
+otherwise-good lanes. That run was discarded wholesale, the verifier was fixed
+(expected refusal recorded as `roundtrip:"refuses"`; any other refusal is a
+failure and still aborts the lane but not the run; the runner exits non-zero
+iff any check fails), and the full 29-lane audit was re-run from the current
+source. No receipt from the crashed attempt was kept.
+
+The baselines were re-verified fresh this turn
+(`bench/x208/frontiercheck.ts` → receipts `bench/x208/receipts/frontier-check.jsonl`):
+**29/29 fresh frontier tokens equal the X200 receipts exactly; 29/29 fresh
+PROLOGOS totals equal the X204 receipts exactly (11 962 / 11 783); zero mismatch
+of either kind.**
+
+### Rejected probes (negative space)
+
+1. **PINACOTHEKE** (`bench/x208/pinacotheke.ts`) — an inline-legend dictionary
+   arm: repeated longer spans (minLen 10, minCount 2, up to 40 entries) are
+   replaced by 1-token Greek codepoints under a `DICT…BODY` envelope, spliced
+   either as an independent message or inside the parent wire. 52 codepoints
+   verified 1 o200k token each. **Rejected, twice measured:** on the one lane it
+   completed (ls-l-real, the corpus's most repetitive lane), the DICT-wire-alone
+   candidate cost **4 101 tokens vs the 1 310-token euro-alias prologos** and the
+   substituted-source arm cost 1 536; the wire-substitution arm did not finish
+   within the review window. Speed analysis: candidate search is ≥100× the
+   parent encode on repetitive input; lane count beyond ls-l was not measurable
+   in the review budget. **The inline-legend family loses on this corpus**, and
+   the two losses (merit and time) are recorded as negative space.
+2. **TAXIARCHIS** (`bench/x208/taxiarchis.ts`) — per-codepoint o200k price
+   measurement of every glyph pool slot and re-assignment of rules to the
+   cheapest slots (or cheapest cross-pool assignment), rearrangement-inequality
+   optimal in-pool. **Rejected by measurement:** every used glyph in the
+   CHIRON tapes on the three lanes probed (vmstat 58 refs / 11 rules, prices
+   32 refs / 9 rules — all 1-token already) is already in the cheapest pool
+   class; in-pool permutation gain = 0; best cross-pool = 0. The lever is
+   closed for this corpus (the runs literature value 0.66 tok/glyph for khmer
+   runs does not transfer to scattered single refs).
+3. **CHEAPOWL** (`bench/x208/cheapowl.ts`) — re-emit the CHIRON tape with glyph
+   codepoints drawn from the cheapest sufficient pool (khmer 66 < myanmar 67 <
+   katakana 176 < arabic 256 < union2/5), direct index order, verified by
+   `chironDecode` equality on the §… segment. **Rejected by measurement:**
+   khmer/myanmar/katakana/arabic single refs cost *more* than cyrillic singles
+   (vmstat: khmer pool 175 vs 140; metrics.tsv: arabic pool 209 vs 161; prices:
+   arabic pool 137 vs 118) — the x108 per-100-glyph-run figures are an
+   adjacency artefact and do not pay on scattered references.
+The `before-head → euro-floor` alias extension was considered and left
+unshipped (−2 tokens on one lane; below the ten-token bar).
+
+### What this codec does not claim
+
+- **No prose gain.** The prose lanes pay exactly what the incumbent pays.
+  (−14/−26/−13/−12, all on table-family lanes that o200k prices badly in their
+  English contract, not prose.)
+- **No claim of new science.** The mechanism class is inherited; the candidate
+  phrasings are shorter English. The invention-grade work in this chapter is
+  the discipline of measuring in context and letting the gate reject candidates
+  that a clause-level count liked.
+- **No model call.** No LLM was invoked to encode, decode or verify any message.
+  `reader4` (`bench/x208/reader4.ts`) is a fresh from-spec implementation of the
+  three receipt lanes' contracts — it reproduces prices.csv, psql-output.txt and
+  markdown-table.md **byte-exactly** — and is one reader, in-sandbox, not an
+  LLM and not a general decoder (kubectl-get-pods, with runs/align/letters, is
+  verified only by the repo's in-process gates, and that is stated).
+- **Speed.** No speed gain is claimed; PTYCHION costs one extra fold pass per
+  lane vs ELACHISTOS. A default-environment repeat-encode A/B
+  (`bench/x208/memoab.ts`; prices.csv) measures 13 651 ms cold / 82 ms repeat on
+  an unchanged file, byte-identical, same arm, same 104 tokens — the X74
+  document memo doing its documented job, not a cold-input speed result.
+
 ## RH-2026 (X197 review) — what the November 2026 Lean-certified RH result does and does not license
 
 The frontier question this turn was whether the claimed November 2026 Riemann

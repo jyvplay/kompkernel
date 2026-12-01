@@ -113,6 +113,45 @@ re-pricing arm on top; nothing euro-independent won a prose lane on this gate.
   memo A/B is measured in `bench/x207/README.md` (repeat encode of an unchanged
   file: 0 ms, byte-identical output).
 
+## PTYCHION (X208) — the fold family is chosen, tighter; nothing else moved
+
+- Registry key `ptychion` (`src/lib/omega/ptychion.ts`). Zero-selector mux over
+  four already-verified candidates (PROLOGOS / AUSTEROS / PTYCHION fold / the
+  canonical parent); no selector byte; arm rides the result object; exclusive,
+  fail-closed dispatch; shipped message re-decoded before return.
+- Measured effect on this corpus: the four HYLE-fold lanes tighten by the X208
+  pool extension — prices.csv 107→**104**, markdown-table.md 162→**159**,
+  psql-output.txt 207→**203**, kubectl-get-pods.txt 263→**252** (−14, −13, −26,
+  −12 vs PROLOGOS; each exceeds the −10-token per-lane bar). Corpus totals and the
+  audit receipts are in `bench/x208/receipts/ptychion-all-29.jsonl` and in
+  docs/codecs.md §X208; the audit re-verifies byte-exactness per lane and its
+  own dispatch round trip per lane (expected refusal recorded on the five
+  parent-passthrough lanes).
+- **No lane changes hands and no new lane flips to the fold family.** Prose pays
+  what it pays (kb-article, llm-answer, email-thread, code lanes: unchanged,
+  byte-for-byte). The AP-progression lanes (df-h, metrics.tsv), euro-head lanes
+  and the identity lanes ship exactly the X197 bytes.
+- **Generalized leaders list, refreshed** (the task-mandated categorization; the
+  population is the same 29 lanes and the names mean the same thing as above):
+  - **Prose (kb-article, email-thread, llm-answer):** no movement; no codec of
+    this turn improves prose; the euro-lineage arms remain the leaders.
+  - **Ops / tabular — tables with exact generated columns:** PTYCHION fold leads
+    (prices, markdown-table, psql-output, kubectl-get-pods) — strictly tighter
+    contracts under the same fold semantics.
+  - **Ops / tabular — AP-progression and listing lanes:** AKOLOUTHIA/KLIMAX_AP
+    with the euro frame; unchanged bytes.
+  - **Ops / tabular — euro-head log/ps/ls lanes:** euro-lineage arms; unchanged.
+  - **Code (code-ts, json-pkg, unified-diff):** euro-lineage; unchanged bytes.
+  - **Other (cue-sheet):** STICHOMYTHIA lineage; unchanged.
+  - **Identity lanes (lsblk, uptime-w, free-m):** canonical parent ships; unchanged.
+- **Honest scope, stated plainly:** the fold-family tightening is real but small
+  (−65 tokens on four lanes vs PROLOGOS; −21 vs the merged ELACHISTOS, in
+  total; corpus 11 718 tokens per the 2026-12-01 audit receipts,
+  `bench/x208/receipts/ptychion-all-29.jsonl`), all confined to the HYLE fold family and none of it
+  prose. The standing predicate (a broad everyday prose/ops win as the merged
+  artifact) remains unmet; the list above is a map of who leads, not a win
+  announcement. Not wired into the default chain; no speed gain claimed.
+
 ## What no leader means
 
 There is **no codec that wins broadly on prose**: prose pays the worst ratio

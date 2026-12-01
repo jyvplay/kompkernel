@@ -1,0 +1,16 @@
+shard 1/2: 14 lanes
+[126s] lane 1/14 PROLOGOS ptychion=  976 prologos=  976 austere=  980 frontier=  980 exact=true roundtrip=true bench/holdout-x41/ps-aux-real.txt
+[159s] lane 2/14 PROLOGOS ptychion=  649 prologos=  649 austere=  653 frontier=  653 exact=true roundtrip=true bench/holdout/json-pkg.txt
+[185s] lane 3/14 PROLOGOS ptychion=  410 prologos=  410 austere=  414 frontier=  414 exact=true roundtrip=true bench/holdout-x41/ls-real.txt
+[208s] lane 4/14 PROLOGOS ptychion=  661 prologos=  661 austere=  664 frontier=  664 exact=true roundtrip=true bench/holdout-work/llm-answer.md
+[226s] lane 5/14 PROLOGOS ptychion=  482 prologos=  482 austere=  486 frontier=  486 exact=true roundtrip=true bench/holdout-work/email-thread.txt
+[230s] lane 6/14 FRONTIER ptychion=   60 prologos=   60 austere=   60 frontier=   60 exact=true roundtrip=refuses bench/holdout-x42/lsblk.txt
+[302s] lane 7/14 PTYCHION ptychion=  252 prologos=  264 austere=  263 frontier=  300 exact=true roundtrip=true bench/holdout-tbl/kubectl-get-pods.txt
+[518s] lane 8/14 PROLOGOS ptychion=  809 prologos=  809 austere=  813 frontier=  813 exact=true roundtrip=true bench/holdout-x41/apt-real.txt
+[551s] lane 9/14 PROLOGOS ptychion=  381 prologos=  381 austere=  385 frontier=  385 exact=true roundtrip=true bench/holdout-x42/findmnt.txt
+[574s] lane 10/14 PROLOGOS ptychion=  292 prologos=  292 austere=  296 frontier=  296 exact=true roundtrip=true bench/holdout-x42/ps-ef.txt
+[601s] lane 11/14 PROLOGOS ptychion=  377 prologos=  377 austere=  381 frontier=  381 exact=true roundtrip=true bench/holdout-x41/ps-real.txt
+[619s] lane 12/14 PTYCHION ptychion=  203 prologos=  229 austere=  207 frontier=  229 exact=true roundtrip=true bench/holdout-tbl/psql-output.txt
+[627s] lane 13/14 PROLOGOS ptychion=  616 prologos=  616 austere=  620 frontier=  620 exact=true roundtrip=true bench/holdout-work/kb-article.txt
+[633s] lane 14/14 FRONTIER ptychion=   76 prologos=   76 austere=   76 frontier=   76 exact=true roundtrip=refuses bench/holdout-x42b/free-m.txt
+SUMMARY lanes=14 wins=12 ties=2 losses=0 corpus frontier=6357 prologos=6282 ptychion=6244 delta=113 vsPrologosWins=2 vsPrologosDelta=38 failures=0
