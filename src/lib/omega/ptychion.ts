@@ -87,8 +87,9 @@
 import { countTokens, type EncodingName } from './bpe';
 import { prologosEncode, prologosDecode } from './prologos';
 import { austereEncode } from './austere';
+import { tagstackEncode, type TagstackResult } from './tagstack';
 import { AUSTERE_POOL } from './austere';
-import { brachysPlan, brachysFacts, brachysDecodeMessage } from './brachys';
+import { brachysPlan, brachysFacts, brachysDecodeMessage, type BrachysPlan } from './brachys';
 
 /** X208 candidate pool — appended to the AUSTEROS incumbents; lane evidence only. */
 export const PTYCHION_POOL = {
@@ -180,8 +181,8 @@ export interface PtychionFoldResult {
  * SAME-PROCESS complete-message tokenizer comparison as AUSTEROS; a candidate that
  * loses to the parent is discarded, never shipped.
  */
-export function ptychionFoldEncode(text: string, enc: EncodingName = 'o200k_base'): PtychionFoldResult | null {
-  const { plan } = brachysPlan(text, enc);
+export function ptychionFoldEncode(text: string, enc: EncodingName = 'o200k_base', opts?: { sharedPlan?: { plan: BrachysPlan | null; why: string } }): PtychionFoldResult | null {
+  const { plan } = opts?.sharedPlan ?? brachysPlan(text, enc);
   if (!plan) return null;
   const band = (plan.arm === 'c' ? 'c' : 'b') as 'b' | 'c';
   const f = brachysFacts(plan.dirs);
@@ -264,20 +265,36 @@ export function ptychionDecode(message: string): string {
   throw new Error('PTYCHION: neither arm family could read this wire — refusing');
 }
 
-export function ptychionEncode(text: string, enc: EncodingName = 'o200k_base'): PtychionResult {
+export function ptychionEncode(text: string, enc: EncodingName = 'o200k_base', opts?: { sharedFrontier?: TagstackResult }): PtychionResult {
   const t0 = Date.now();
 
+  // X209 (KRITERION), declared wiring: the canonical frontier parent is computed ONCE per
+  // source and threaded through both arms that would otherwise each re-derive it under
+  // OMEGA_NO_MEMO=1. Same computation, same arguments, same memo-off path — emitted bytes
+  // are identical to the default path by construction. No cache is consulted and no
+  // environment flag is overridden; `opts` only lets a caller avoid the duplicate work.
+  // OMEGA_KRITERION_SERIAL=1 restores the unthreaded per-arm path exactly, for A/B
+  // timing measurement only (bench/x209/speed.ts); it decides nothing but which of two
+  // byte-identical code paths computes the parent.
+  const serial = typeof process !== 'undefined' && process.env?.OMEGA_KRITERION_SERIAL === '1';
+  const parentOnce = serial ? undefined : (opts?.sharedFrontier ?? tagstackEncode(text, enc));
+  const thread = serial ? undefined : { sharedFrontier: parentOnce };
+
   // arm order: PROLOGOS prices the canonical frontier (X74 memo makes the fold pass cheap)
-  const p = prologosEncode(text, enc);
+  const planShared = serial ? undefined : brachysPlan(text, enc);
+  const planThread = serial ? {} : { sharedPlan: planShared };
+
+  // arm order: PROLOGOS prices the canonical frontier (X74 memo makes the fold pass cheap)
+  const p = prologosEncode(text, enc, thread);
   const frontierTokens = p.baseTokens;
   const pExact = p.exact && p.decoded === text;
   const pTok = p.messageTokens;
 
-  const a = austereEncode(text, enc);
+  const a = austereEncode(text, enc, { ...thread, ...planThread });
   const aExact = a.exact && a.decoded === text;
   const aTok = a.messageTokens;
 
-  const y = ptychionFoldEncode(text, enc);
+  const y = ptychionFoldEncode(text, enc, planThread);
   const yExact = !!y && y.exact;
   const yTok = y ? y.messageTokens : Number.POSITIVE_INFINITY;
 
