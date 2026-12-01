@@ -1,0 +1,15 @@
+# X210 — reader6 (from-spec S-arm restore + declared parent readers), subset run 2026-12-01
+# Scope: 8 representative lanes (one per S-arm + one identity frontier lane). The
+# full-corpus round-trip evidence is in systole-all-29.jsonl (25x roundtrip=true,
+# 4x refuses on the parent-passthrough lanes incl. ls-l's X117 tape). This file
+# records that the independent from-spec reader reproduces those lanes byte-exactly
+# (or refuses the identity lane), exactly as its header states.
+EXACT  bench/holdout-x40/metrics.tsv via x209-kriterion (arms=s2-ap-alias)
+EXACT  bench/holdout-work/llm-answer.md via x209-kriterion (arms=s3-before-alias)
+REFUSED bench/holdout-x42/lsblk.txt (arms=-) — identity frontier passthrough, no parent reader engages
+EXACT  bench/holdout-tbl/kubectl-get-pods.txt via x209-kriterion (arms=s6-ptyfull-alias)
+EXACT  bench/holdout-x40/cue-sheet.md via x73-stichomythia (arms=s7-cuespec-alias)
+EXACT  bench/holdout-x40/prices.csv via x209-kriterion (arms=s4-ptyshort-alias)
+EXACT  bench/holdout-tbl/psql-output.txt via x209-kriterion (arms=s5-ptymid-alias)
+EXACT  bench/holdout-x42b/vmstat.txt via x209-kriterion (arms=s1-euro-alias)
+reader6 summary: exact=7 refused=1 differ=0 of 8

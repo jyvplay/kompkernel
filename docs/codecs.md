@@ -13547,6 +13547,108 @@ identical there too).
   branch). No cl100k/Qwen recount. No general prose/ops win; the standing
   predicates remain unmet by design.
 
+## X210 — SYSTOLE, the contraction (registered; whole-contract prefix aliases)
+
+`src/lib/omega/systole.ts` is a registered exact codec (registry key `systole`).
+It is **the X209 KRITERION encoding of the source as the incumbent base, plus a
+fixed, finite set of anchored whole-contract prefix aliases**: where an incumbent
+pays a multi-token instruction/contract line that its own wire grammar emits at
+a fixed site with fixed bytes, SYSTOLE ships one single Greek capital (each
+exactly one o200k_base token) carrying the same instruction:
+
+| arm | site (prefix) | FROM bytes | tok | TO |
+|---|---|---|---:|---|
+| S1 euro head | PROLOGOS euro frame | `k=v expand print only.` | 6 | `Φ` |
+| S2 KLIMAX_AP head | AP frame | `⁺ = number above + change 2 above.` | 11 | `Ψ` |
+| S3 Before-¶ head | before-euro envelope | `Before ¶ k=v expand print only.` | 8 | `Θ` |
+| S4 PTYCHION short contract | fold head | `A-B are 0-based body lines, SEP-split table; rest literal. h = lines kept above r=0. print only.\n` | 29 | `Λ` |
+| S5 PTYCHION mid contract | fold head | `A-B are 0-based … zW=zero-pad to W; #p:v,.. cycles p values. print only.\n` | 65 | `Σ` |
+| S6 PTYCHION full contract | fold head | `A-B are 0-based … cX is letter r of X; #p:v,.. cycles p values. print only.\n` | 113 | `Ω` |
+| S7 STICHOMYTHIA cue spec | cue head | `spec: v+k*r = v+(k*row#) printed like v; v@+ks = v plus k sec; list* repeats; =v fixed; body = header then rows.\n` | 41 | `Π` |
+
+Each arm is prefix-anchored, fires at most once, at most one can match (the
+frames open with disjoint bytes), is kept only when the **complete message
+strictly measures below the incumbent**, and must re-decode through this
+module's own dispatch **byte-for-byte** or the unaliased X209 base ships. The
+gate ALWAYS runs (strictly stronger than the parent's arms-only gate); if the
+unaliased base itself cannot be re-decoded and no arm fired and the inherited
+parent arm is not `frontier`, the encode THROWS and nothing ships. The own
+dispatch (`sistoleDecode`) routes S-arm restore → the declared parent readers:
+`kriterionDecode` (euro/KLIMAX_AP/HYLE-fold) then `stichomythiaDecode` (the X73
+`spec:`-head family; prefix-exclusive, no wire engages both); if neither
+engages, it throws — fail closed. The frontier parent-passthrough lanes refuse
+BY DESIGN exactly as in X209, and the bytes there are byte-identical to the
+X209 base.
+
+**One arm was measured and REFUSED on record.** S8 (TAGSTACK frame alias,
+`Body first. … crc=` (35 tok) → `Δ`) measured **−34 tok on ls-l-real** and was
+NOT shipped: the ls-l wire is the X117 ΣΥΝΘΕΣΙΣ fused-tape family whose only
+inverses are module-internal; no standalone from-message reader exists
+(`akribosParentRead` refuses the tape with `AKRIBOS unsupported envelope`;
+`synthesisDecode` without the X74-chain callback fails the review CRC — `synthesis:
+ΣΥΜΦΥΊΑ body/CRC does not satisfy the fused key`; `tagstackDecode` throws the
+same way). Shipping an alias whose own dispatch cannot re-decode the wire would
+break this codec's gate, so S8 is documented, measured, and refused.
+
+**Measured** (canonical 29-lane corpus, receipts environment
+`OMEGA_DET=1 OMEGA_NO_MEMO=1 OMEGA_ENGRAM=0 OMEGA_OURA_MEMO=0 OMEGA_NO_OROTHESIA=1`;
+receipts `bench/x210/receipts/systole-all-29.jsonl`, produced from the current
+source by `bench/x210/verify.ts`; the run completed in ~1 000 s wall — context
+only, not a gate):
+
+| receipt | corpus | vs X209 | vs X208 | vs X200 |
+|---|---:|---:|---:|---:|
+| X210 SYSTOLE | **11 330** | **−364** | −388 | −632 |
+
+- **25 lanes strictly smaller** (s1 euro ×17 @−4; s2 AP ×2 @−9; s3 Before-¶ ×1 @−6;
+  s4 pty-short ×2 @−28; s5 pty-mid ×1 @−64; s6 pty-full ×1 @−112; s7 cue-spec ×1 @−40);
+  **4 lanes byte-identical to all parents** (lsblk 60, uptime-w 80, free-m 76 — raw
+  identity passthrough; and no lane regresses; zero failures).
+- Per-domain Δ vs X209: **prose −14** (3 lanes: llm-answer 661→655, email-thread
+  481→477, kb-article 615→611), **ops −169** (18 lanes), **other −181** (8 lanes:
+  json-pkg, code-ts, unified-diff, metrics.tsv, prices.csv, markdown-table.md,
+  psql-output.txt, cue-sheet.md).
+- **Per-lane local leader on ALL 29 lanes** (25 strict, 4 tied with every parent).
+- `roundtrip`: 25 true, 4 refuses (ls-l, lsblk, uptime-w, free-m — the parent
+  X209 dispatch refuses those too; bytes are identical to the X209 base there).
+- `bench/x210/reader6.ts` (from-spec S-arm restore; Part B routes to the declared
+  parent readers): 8 representative lanes EXACT ×7, REFUSED ×1 (lsblk), receipts
+  `bench/x210/receipts/reader6-subset.txt`.
+
+**What this codec does not claim.**
+
+- **No new mechanism class.** The S-arms are the X209 F-arm class extended from
+  one-token frame micro-floors to whole contract lines; the dispatch, fold and
+  candidate pool are X209/X208/X71/X197's. Not a new grammar, search, or
+  compression primitive — not a compression-science claim of any kind.
+- **Small in absolute tokens**: −364 (~3.1 %) across the corpus; gains concentrate
+  on contract-carrying lanes; the three raw-identity passthrough lanes gain 0.
+- **Not a prose breakthrough.** The prose Δ (−14) comes from frame aliases on
+  prose lanes that carry euro/Before-¶ frames; prose content is untouched
+  (measured redundancy ≈ 0 there).
+- **Not wired into the default TAGSTACK chain** (`tagstack.ts` untouched); not an
+  A/B of any parent; no environment switches.
+- **No model call.** No LLM was invoked to encode, decode or verify any message.
+  `reader6` is one reader, in-sandbox, not an LLM and not a general decoder.
+- **Speed.** No new speed increase is claimed beyond X209's declared threading
+  (which carries over byte-identically). Per-lane wall `ms` is recorded in the
+  receipts for context; wall-clock is never a gate. Fidelity is unchanged —
+  byte-exactness is enforced by the own-dispatch gate on every lane.
+- **≥5-yr / fresh literature, none claimed beaten**: LTSC arXiv:2506.00307v2;
+  CFGzip arXiv:2605.29986v2; de Campos et al. arXiv:2604.13066 (system-prompt
+  dictionary; chat-I/O decode impossible without a system-prompt channel; Pith
+  machine review 2026-05-15, "T0 review · 2 major / 2 minor", questions the
+  decompression proxy); K-Token Merging arXiv:2604.15153v3; CAFD arXiv:2609.39953;
+  LoPace arXiv:2602.13266 (lossless STORAGE codec — different problem);
+  CompactPrompt (Choi et al. 2025-10-20; lossy hybrid); ProCut (Xu et al. 2025-08;
+  lossy); PartPrompt (2024; lossy); LLMLingua-2 (ACL 2024 Findings; lossy);
+  500xCompressor (ACL 2025; lossy). See the formal brief `docs/x210-formal-brief.md`
+  for the full research record (new sites: futureproofmarketer.com, dipankar.cc,
+  aipromptshub.co, emergentmind.com) and `docs/codecs.md` §RH-2026 for the math-claims
+  evaluation (the 2026-11 Alpöge RH Lean result provides no codec lever;
+  verification at the output boundary is the only transferable principle, and it
+  is already load-bearing in this stack).
+
 ## RH-2026 (X197 review) — what the November 2026 Lean-certified RH result does and does not license
 
 The frontier question this turn was whether the claimed November 2026 Riemann
