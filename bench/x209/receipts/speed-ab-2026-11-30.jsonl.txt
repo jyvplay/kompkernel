@@ -1,0 +1,5 @@
+{"lane":"bench/holdout-x42b/vmstat.txt","serial_ms":4219,"threaded_ms":2878}
+{"lane":"bench/holdout-work/unified-diff.patch","serial_ms":5723,"threaded_ms":3199}
+{"lane":"bench/holdout-x41/du-real.txt","serial_ms":7816,"threaded_ms":4398}
+{"lane":"bench/holdout-x40/prices.csv","serial_ms":14848,"threaded_ms":8948}
+{"lane":"bench/holdout-x40/metrics.tsv","serial_ms":21239,"threaded_ms":11492}

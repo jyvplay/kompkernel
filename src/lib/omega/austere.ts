@@ -69,7 +69,7 @@
  */
 
 import { countTokens, type EncodingName } from './bpe';
-import { brachysDecodeMessage, brachysFacts, brachysPlan, type BrachysFacts } from './brachys';
+import { brachysDecodeMessage, brachysFacts, brachysPlan, type BrachysFacts, type BrachysPlan } from './brachys';
 import { tagstackEncode, type TagstackResult } from './tagstack';
 
 /**
@@ -191,9 +191,14 @@ const clone = (f: TagstackResult, notes: string): AustereResult => ({
   brachysTokens: Number.POSITIVE_INFINITY, frontierTokens: f.messageTokens, applied: false, tried: [notes], dirs: [],
 });
 
-export function austereEncode(text: string, enc: EncodingName = 'o200k_base'): AustereResult {
-  const frontier = tagstackEncode(text, enc);
-  const { plan } = brachysPlan(text, enc);
+/**
+ * X209 (KRITERION), declared wiring: an optional precomputed frontier parent may be passed
+ * through (see prologos.ts for the contract). Same computation, threaded once by the caller;
+ * emitted bytes identical to the default path; no memo, no flag override.
+ */
+export function austereEncode(text: string, enc: EncodingName = 'o200k_base', opts?: { sharedFrontier?: TagstackResult; sharedPlan?: { plan: BrachysPlan | null; why: string } }): AustereResult {
+  const frontier = opts?.sharedFrontier ?? tagstackEncode(text, enc);
+  const { plan } = opts?.sharedPlan ?? brachysPlan(text, enc);
   if (!plan) {
     return { ...clone(frontier, `austere: no fold offered; frontier ${frontier.messageTokens}`), brachysTokens: frontier.messageTokens };
   }

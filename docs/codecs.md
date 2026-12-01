@@ -13439,6 +13439,114 @@ unshipped (−2 tokens on one lane; below the ten-token bar).
   an unchanged file, byte-identical, same arm, same 104 tokens — the X74
   document memo doing its documented job, not a cold-input speed result.
 
+## X209 — KRITERION, the criterion (registered; anchored frame floors + threaded parent)
+
+`src/lib/omega/kriterion.ts` is a registered exact codec (registry key
+`kriterion`). It is **the X208 PTYCHION dispatch with the canonical TAGSTACK
+frontier parent *and* the HYLE/BRACHYS fold plan computed once per source and
+threaded through every arm** (the pre-X209 dispatch paid for two of each under
+the receipts environment), **plus a small fixed set of anchored, one-shot
+frame-floor aliases (the F-arms) applied only at the message prefix/suffix**:
+**F1** euro head `k=v expand print only.\n` → `k=v expand print only.` (−1
+o200k tokens; the trailing newline is not load-bearing — the wire begins with
+`§`); **F2A** AP head `⁺ = number above + change from 2 above.\n` → drop the
+newline (−1); **F2B** AP head `⁺ = number above + change 2 above.` (ws+terse,
+−2; `change` carries the preposition implicitly; no clause word is dropped);
+**F3A** AP tail `\nk=v expand print only.` → drop the period (−1);
+**F3B** AP tail → drop the newline and the period (−1…−2). At most one prefix
+and one suffix arm may be active; the composed message is re-measured as a
+whole (prefix/suffix boundary interaction reverts the composition wholesale),
+is kept only when the complete message strictly measures below the incumbent,
+and must re-decode through this module's own dispatch byte-for-byte or the
+base ships unchanged (`kriterionDecode` undoes the F-arms anchored, then runs
+the X208 dispatch, itself fail-closed). Arms are tried independently; **F4**
+(`Before ¶ …`) was measured at parity and rejected; an **unpunctuated HYLE
+fold-clause** floor was measured and unshipped (the incumbent reader does not
+read it); the **HYLE fold body** was shown uncompressible (`daedalusEncode` /
+`chironEncode` both emit 14 tokens regardless of budget, 500/2000/8000 ms) and
+is closed; **AUSTEROS judged as a codec** loses to shipped PTYCHION on all four
+table lanes and is closed. **Not a new grammar, search class, or compression
+primitive; the mechanism class is inherited (X71/X197/X204/X208).**
+
+### Measured on the canonical 29-lane corpus (frozen receipts environment; `OMEGA_DET=1 OMEGA_NO_MEMO=1 OMEGA_ENGRAM=0 OMEGA_OURA_MEMO=0 OMEGA_NO_OROTHESIA=1`)
+
+Receipts environment identical to X200/X204/X208. KRITERION totals
+(`bench/x209/receipts/kriterion-all-29.jsonl`, failures = 0):
+corpus **11 694** vs **11 718** (X208/PTYCHION) vs 11 783 (PROLOGOS) vs 11 962
+(X200 frontier receipts) — **−24 vs X208, zero regressions vs X208 on any lane**,
+bytes identical to X208 on ten lanes, strictly smaller on nineteen:
+
+- **F1 euro floor, −1 each (17 lanes):** ps-aux-real 975, dpkg-l 618, json-pkg
+  648, ls-real 409, df-h (x42) 100, email-thread 481, du-real 261, code-ts 944,
+  apt-real 808, node-help 841, findmnt 380, ps-ef 291, df-real 118, ps-real 376,
+  kb-article 615, unified-diff 406, vmstat 139.
+- **metrics.tsv (arm=prologos, AP frame), F2B + F3A:** 158 vs 161 (−3).
+- **tbl/df-h.txt (arm=prologos, AP frame), F2B + F3B:** 120 vs 124 (−4).
+- Byte-identical to X208 (10 lanes): the five parent-passthrough lanes
+  (ls-l-real 1310, lsblk 60, uptime-w 80, cue-sheet.md 101, free-m 76), the four
+  HYLE fold lanes (kubectl-get-pods 252, prices.csv 104, psql-output.txt 203,
+  markdown-table.md 159 — none carries a euro or AP frame), and llm-answer.md
+  (661).
+
+Every lane byte-exact in-process and through this module's dispatch; the five
+parent-passthrough lanes again record `roundtrip:"refuses"`, where the
+dispatch is designed to refuse.
+
+**Speed (A/B, frozen env, two separate processes per lane; identical bytes
+both modes):** serial (X208 wiring) → threaded (X209): vmstat 4 219 ms → 2 878
+(−32 %), unified-diff 5 723 → 3 199 (−44 %), du-real 7 816 → 4 398 (−44 %),
+prices.csv 14 848 → 8 948 (−40 %), metrics.tsv 21 239 → 11 492 (−46 %)
+(`bench/x209/speed.ts`; `receipts/speed-ab-2026-11-30.jsonl.txt`). The pre-X209
+dispatch computed the canonical frontier parent and the HYLE/BRACHYS plan twice
+per encode under `OMEGA_NO_MEMO=1`; X209 computes both once and threads them
+(threading, not memoization — no cache is consulted; bytes are identical by
+construction). No claim is made outside the receipts environment (in the
+default environment the X74 memo already collapses the second pass; output is
+identical there too).
+
+### Rejected probes (negative space)
+
+1. **F4 before-head floor** — `Before ¶ k=v expand print only\n` head measured at
+   parity (8 tokens both forms) on every context tried; never shipped.
+2. **HYLE fold-body re-compression** — a 63-byte AUSTEROS fold body (header line
+   plus blank lines) measured 14 tokens under `daedalusEncode` at budgetMs
+   500/2000/8000 and 14 under `chironEncode`: uncompressible, budget-independent.
+   The HYLE fast-fold economics are dead as an X209 lever.
+3. **AUSTEROS-as-codec on the table lanes** — 107/207/162/263 vs shipped
+   PTYCHION 104/203/159/252 (prices.csv, psql-output.txt, markdown-table.md,
+   kubectl-get-pods.txt); the fold arm ships unchanged. Closed.
+4. **Unpunctuated HYLE fold-clause floor** — `h = lines kept above r=0. print
+   only.` → `…print only` saves 1 token standalone but the incumbent reader
+   does not read the unpunctuated clause; admitting it would break byte-exact
+   round-trip for no corpus gain; unshipped.
+5. **dpkg-l col0 fold + `gen cols 0`** — the fold is too small for the reader
+   gate (`cost + 3 >= base`); not shipped.
+
+### What this codec does not claim
+
+- **No prose gain.** Prose lanes pay exactly what the incumbent pays (minus the
+  one-token F1 floor where the euro frame appears, which is frame, not prose).
+- **No claim of new science.** The mechanism class is inherited; the F-arms are
+  anchored one-shot frame floors on inherited frames. The invention-grade work
+  this turn is the discipline (anchored restore, fail-closed composed gate,
+  declared threading), not a new primitive.
+- **No model call.** No LLM was invoked to encode, decode or verify any message.
+  `reader5` (`bench/x209/reader5.ts`) implements Part A (F-arm restore) and
+  Part B (HYLE fold decode) from the printed specs and reproduces prices.csv,
+  psql-output.txt and markdown-table.md **byte-exactly**; the kubectl-get-pods
+  fold lane carries an `A` (align) directive outside reader5's scope (the same
+  limit reader4 recorded for X208) and is verified only by the repo's in-process
+  gates; euro/TAGSTACK frame wires are restored and then REFUSED by construction
+  (the parent grammar is inherited and is not re-implemented — stated in the
+  file header). `reader5` is one reader,
+  in-sandbox, not an LLM and not a general decoder.
+- **Speed.** The 32–46 % A/B wall-clock reduction above is the threading of
+  two re-derived computations under `OMEGA_NO_MEMO=1`; it is not a claim about
+  asymptotics or about the default environment.
+- Not wired into the default TAGSTACK chain (`tagstack.ts` untouched by this
+  branch). No cl100k/Qwen recount. No general prose/ops win; the standing
+  predicates remain unmet by design.
+
 ## RH-2026 (X197 review) — what the November 2026 Lean-certified RH result does and does not license
 
 The frontier question this turn was whether the claimed November 2026 Riemann

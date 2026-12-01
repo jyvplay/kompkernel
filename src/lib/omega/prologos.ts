@@ -70,7 +70,7 @@
  */
 
 import { countTokens, type EncodingName } from './bpe';
-import { tagstackEncode } from './tagstack';
+import { tagstackEncode, type TagstackResult } from './tagstack';
 import { KLIMAX_AP_KEY, KLIMAX_AP_SUFFIX } from './klimax-parent';
 import { akribosParentRead } from './akribos-parent';
 
@@ -131,9 +131,18 @@ export function prologosDecode(wire: string): string {
   return akribosParentRead(dealiasFrame(wire));
 }
 
-export function prologosEncode(text: string, enc: EncodingName = 'o200k_base'): PrologosResult {
+/**
+ * X209 (KRITERION), declared wiring: an optional precomputed frontier parent may be
+ * passed through. Passing `sharedFrontier` replaces the internal `tagstackEncode(text, enc)`
+ * with exactly the same computation done once by the caller (same arguments, same memo-off
+ * path), so the emitted bytes are identical to the default path by construction — nothing
+ * else in the function reads the flag. Absent the option the behavior is the X204 behavior,
+ * unchanged. This is threading, not memoization: no cache is consulted and no environment
+ * flag is overridden.
+ */
+export function prologosEncode(text: string, enc: EncodingName = 'o200k_base', opts?: { sharedFrontier?: TagstackResult }): PrologosResult {
   const started = Date.now();
-  const a = tagstackEncode(text, enc);
+  const a = opts?.sharedFrontier ?? tagstackEncode(text, enc);
   const base: PrologosResult = {
     codec: 'prologos', message: a.message, decoded: a.decoded, exact: a.decoded === text,
     applied: false, inTokens: countTokens(text, enc), messageTokens: a.messageTokens, baseTokens: a.messageTokens,
