@@ -152,6 +152,27 @@ re-pricing arm on top; nothing euro-independent won a prose lane on this gate.
   artifact) remains unmet; the list above is a map of who leads, not a win
   announcement. Not wired into the default chain; no speed gain claimed.
 
+## DIARTHROSIS (X211) — outer structural articulation over SYSTOLE
+
+- Registry key `diarthrosis` (`src/lib/omega/diarthrosis.ts`). Wraps X210
+  `SYSTOLE` (`11 330` tokens across the 29-lane corpus) with three general,
+  domain-free lossless outer pre-articulation arms (`tabular`, `json-indent`,
+  `diff-hdr`) verified by `bench/x211/verify.ts` and independent from-spec
+  reader `bench/x211/reader7.ts`:
+  - Corpus: **11 962 (X200) → 11 330 (X210) → 10 977 (X211)** (**−353 vs X210**,
+    **−985 vs X200**; **29/29 exact, 0 regressions, 0 failures**).
+  - **8 lanes strictly beaten vs X210**: `ls-l-real` 1310→**1106** (−204, also
+    turning the unreadable X117 tape passthrough into an independently
+    decodable euro wire), `findmnt` 376→**342** (−34), `ps-aux-real` 971→**938**
+    (−33), `json-pkg` 644→**618** (−26), `dpkg-l` 614→**594** (−20),
+    `unified-diff` 402→**384** (−18), `ps-ef` 287→**274** (−13), `tbl/df-h`
+    111→**106** (−5).
+  - Per-domain Δ vs X210: **ops −309**, **other −44**, **prose 0** (`1743`).
+  - Generalizes to unseen holdouts (`bench/x211/receipts/unseen-holdouts.txt`,
+    9/9 exact, 0 regressions, `ps-eo-cpu.txt` 365→**357**, −8).
+  - `tagstack.ts` and `systole.ts` untouched; no prose win claimed. See
+    `docs/x211-formal-brief.md` and `bench/x211/receipts/diarthrosis-all-29.jsonl`.
+
 ## What no leader means
 
 There is **no codec that wins broadly on prose**: prose pays the worst ratio

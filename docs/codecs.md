@@ -13649,6 +13649,67 @@ only, not a gate):
   verification at the output boundary is the only transferable principle, and it
   is already load-bearing in this stack).
 
+## X211 — DIARTHROSIS, the outer articulation (registered; structural pre-articulation over SYSTOLE)
+
+`src/lib/omega/diarthrosis.ts` is a registered exact codec (registry key
+`diarthrosis`). It evaluates the X210 `SYSTOLE` encoding (`sistoleEncode`) as
+the incumbent base, then evaluates three general, domain-free lossless
+pre-articulations (`tabular`, `json-indent`, `diff-hdr`), passes any
+pre-verified articulated payload back through `sistoleEncode`, and admits the
+result only if the complete message strictly beats the X210 base on the live
+tokenizer AND round-trips byte-for-byte through `diarthrosisDecode`:
+
+1. **`tabular`**: header-sliced (`h<idx>:<mask>[*]`) or explicit (`c=<pos...>`)
+   fixed-width alignment stripping with optional secondary layout `S2=...`,
+   plus optional `+1:<cols>` monotonic increments, `=L:<cols>` left-neighbor
+   copies, `fc` trailing-column front-coding, `a>b(*,@,cK=len)` symlink
+   byte-length invariants, and greedy row-profile clusters `P{...}`.
+2. **`json-indent`**: strips canonical `JSON.stringify(obj, null, indent)`
+   whitespace via compact JSON under clause `JSON indent=<N|tab>[+nl].`.
+3. **`diff-hdr`**: collapses repeating 4-line git unified-diff headers to
+   `D <path> <hash>[ <mode>]` with modal mode factoring under clause
+   `D p h->git hdr[(<mode>)].`.
+
+**Wire envelopes.** When the inner X210 wire begins with `Φ` (S1 euro alias),
+DIARTHROSIS splices `Φ <clause>\n<innerRest>` (reusing `Φ` cleanly since
+X210 emits `Φ§` without a trailing space); otherwise it emits
+`Δ <clause>\n<innerMessage>`. Untouched inputs ship byte-identical to X210.
+
+**Measured** (canonical 29-lane corpus, receipts environment
+`OMEGA_DET=1 OMEGA_NO_MEMO=1 OMEGA_ENGRAM=0 OMEGA_OURA_MEMO=0 OMEGA_NO_OROTHESIA=1`;
+receipts `bench/x211/receipts/diarthrosis-all-29.jsonl`, produced by
+`bench/x211/verify.ts`):
+
+| receipt | corpus | vs X210 | vs X209 | vs X200 |
+|---|---:|---:|---:|---:|
+| X211 DIARTHROSIS | **10 977** | **−353** | −717 | −985 |
+
+- **8 lanes strictly smaller vs X210** (ZERO regressions, ZERO failures):
+  `ls-l-real` `1310 -> 1106` (**−204**, converting an X117 fused-tape frontier
+  passthrough into a fully independently decodable euro-core wire),
+  `findmnt` `376 -> 342` (**−34**), `ps-aux-real` `971 -> 938` (**−33**),
+  `json-pkg` `644 -> 618` (**−26**), `dpkg-l` `614 -> 594` (**−20**),
+  `unified-diff` `402 -> 384` (**−18**), `ps-ef` `287 -> 274` (**−13**),
+  `tbl/df-h` `111 -> 106` (**−5**).
+- Per-domain Δ vs X210: **prose 0** (`1743 -> 1743`, 3 lanes), **ops −309**
+  (`7045 -> 6736`, 18 lanes), **other −44** (`2542 -> 2498`, 8 lanes).
+- `roundtrip`: 26 `true`, 3 `refuses` (`lsblk`, `uptime-w`, `free-m` identity
+  frontier passthroughs — down from 4 in X210 since `ls-l-real` now round-trips
+  cleanly).
+- Independent from-spec reader `bench/x211/reader7.ts` (imports zero code from
+  `diarthrosis.ts`; delegates only to `sistoleDecode`): **26/26 exact, 3 refused,
+  0 failures** across all 29 lanes (`diarthrosis-all-29.jsonl`); representative
+  10-lane subset `bench/x211/receipts/reader7-subset.txt` (`exact=9 refused=1
+  differ=0`).
+- Unseen holdouts (`bench/x211/receipts/unseen-holdouts.txt`, 9 unseen files
+  outside `bench/x202/lanes.txt`): 9/9 exact, 0 regressions, `ps-eo-cpu.txt`
+  strictly improved `365 -> 357` (−8).
+
+**What this codec does not claim.** Not a prose breakthrough (prose Δ = 0); not
+wired into `tagstack.ts`; no speed gain claimed over X210 (runs `sistoleEncode`
+on raw + winning pre-articulated candidates); no LLM invoked anywhere. See
+`docs/x211-formal-brief.md` for full clauses, negative space, and contrast.
+
 ## RH-2026 (X197 review) — what the November 2026 Lean-certified RH result does and does not license
 
 The frontier question this turn was whether the claimed November 2026 Riemann
