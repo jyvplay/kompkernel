@@ -1,0 +1,14 @@
+# X211 — reader7 (independent from-spec DIARTHROSIS reader), representative subset (10 lanes)
+# Covers all 7 non-ls-l X211 winning lanes + 2 inherited x210-systole + 1 identity frontier refusal.
+# Note: the complete 29/29 reader7 audit (including ls-l-real.txt 1106 exact=true r7=true) is in diarthrosis-all-29.jsonl (26x exact, 3x refuses, 0 failures).
+EXACT  bench/holdout-x41/ps-aux-real.txt via x211-tabular+x210 (tok=938 base=971)
+EXACT  bench/holdout-x42/dpkg-l.txt via x211-tabular+x210 (tok=594 base=614)
+EXACT  bench/holdout/json-pkg.txt via x211-json+x210 (tok=618 base=644)
+EXACT  bench/holdout-tbl/df-h.txt via x211-tabular+x210 (tok=106 base=111)
+EXACT  bench/holdout-x41/du-real.txt via x210-systole (tok=257 base=257)
+REFUSED bench/holdout-x42/lsblk.txt (tok=60) — identity frontier passthrough
+EXACT  bench/holdout-x42/findmnt.txt via x211-tabular+x210 (tok=342 base=376)
+EXACT  bench/holdout-x42/ps-ef.txt via x211-tabular+x210 (tok=274 base=287)
+EXACT  bench/holdout-work/unified-diff.patch via x211-diffhdr+x210 (tok=384 base=402)
+EXACT  bench/holdout-x42b/vmstat.txt via x210-systole (tok=135 base=135)
+reader7 summary: exact=9 refused=1 differ=0 of 10
