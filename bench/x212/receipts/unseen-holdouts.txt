@@ -1,0 +1,11 @@
+# X212 unseen holdout generalization audit (files outside bench/x202/lanes.txt)
+bench/holdout-x42b/ps-eo-cpu.txt     raw=1087 x211= 357 x212= 357 d=  0 arm=diarthrosis:tabular    rt=true r8=true
+bench/holdout-x42/ss-tan.txt         raw= 843 x211= 195 x212= 195 d=  0 arm=prologos               rt=true r8=true
+bench/holdout-ops/ls-full-iso.txt    raw=1175 x211= 347 x212= 347 d=  0 arm=prologos               rt=true r8=true
+bench/holdout-x87/top-bn1.txt        raw= 505 x211= 271 x212= 271 d=  0 arm=austere                rt=true r8=true
+bench/holdout-x42b/df-h-all.txt      raw= 156 x211= 112 x212= 112 d=  0 arm=prologos               rt=true r8=true
+bench/holdout-x87/df-h-real.txt      raw= 131 x211= 108 x212= 108 d=  0 arm=austere                rt=true r8=true
+bench/holdout-x87/df-B1.txt          raw= 137 x211= 118 x212= 118 d=  0 arm=austere                rt=true r8=true
+bench/holdout-x42/proc-partitions.txt raw=  33 x211=  33 x212=  33 d=  0 arm=frontier               rt=refuses r8=refuses
+bench/holdout-x41/ls-l-nm.txt        raw=2160 x211= 394 x212= 394 d=  0 arm=prologos               rt=true r8=true
+UNSEEN SUMMARY lanes=9 wins=0 regressions=0 failures=0 x211=1935 x212=1935 delta=0

@@ -1,0 +1,11 @@
+EXACT   x212-direct-alg  tok=  92 bench/holdout-x40/metrics.tsv
+EXACT   x212-direct-alg  tok=  83 bench/holdout-tbl/df-h.txt
+EXACT   x212-direct-alg  tok= 119 bench/holdout-tbl/psql-output.txt
+EXACT   x212-direct-alg  tok= 122 bench/holdout-tbl/markdown-table.md
+EXACT   x212-direct-alg  tok=  66 bench/holdout-x40/prices.csv
+EXACT   x212-direct-alg  tok= 118 bench/holdout-tbl/kubectl-get-pods.txt
+EXACT   x211-parent      tok=  61 bench/holdout-x40/cue-sheet.md
+EXACT   x212-phi         tok= 475 bench/holdout-work/email-thread.txt
+EXACT   x212-phi         tok= 378 bench/holdout-work/unified-diff.patch
+REFUSED identity         tok=  60 bench/holdout-x42/lsblk.txt
+reader8 summary: exact=9 refused=1 differ=0 of 10

@@ -469,22 +469,32 @@ function wsTable(): Uint8Array {
   return t;
 }
 
+export function pretokChunks(text: string, enc: EncodingName): string[] | null {
+  const re = PRETOK[enc];
+  re.lastIndex = 0;
+  const cs = text.match(re);
+  if (cs === null || cs.length === 0) return null;
+  let covered = 0;
+  for (let i = 0; i < cs.length; i++) covered += cs[i]!.length;
+  if (covered !== text.length) return null;
+  return cs;
+}
+
 function countLongRaw(text: string, enc: EncodingName, sink: MarkSink | null): number | null {
   const re = PRETOK[enc];
   re.lastIndex = 0;
   const cs = text.match(re);
   if (cs === null) { chunkFallbacks++; return null; }
-  let covered = 0;
-  for (let i = 0; i < cs.length; i++) covered += cs[i]!.length;
-  if (covered !== text.length) { chunkFallbacks++; return null; }
   const track = sink !== null;
   const wsCp = track ? wsTable() : null;
   const pfx = enc === 'cl100k_base' ? '\u0002' : '';
+  let covered = 0;
   let n = 0;
   let cpos = 0;
   let tStart = 0, tTok = 0, seenSolid = false;
   for (let i = 0; i < cs.length; i++) {
     const c = cs[i]!;
+    covered += c.length;
     const v = chunkCountFast(c, enc, pfx);
     n += v;
     if (track) {
@@ -508,6 +518,7 @@ function countLongRaw(text: string, enc: EncodingName, sink: MarkSink | null): n
       }
     }
   }
+  if (covered !== text.length) { chunkFallbacks++; return null; }
   return n;
 }
 

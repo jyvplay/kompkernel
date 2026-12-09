@@ -1,6 +1,6 @@
 import { now } from './clock';
 import { workTick, workExhausted } from './workmeter';
-import { countTokens, encodeIds, type EncodingName } from './bpe';
+import { countTokens, encodeIds, pretokChunks, type EncodingName } from './bpe';
 import {
   CHIRON_START, CHIRON_SEP, CHIRON_SCRIPTS,
   chironInScript, chironParseTape, chironDecode, type ChironScript,
@@ -262,10 +262,103 @@ export function stoichedonEncode(
   const tapeStr = (o: number[]) => { let t = ''; for (const k of o) t += glyphOf[k]! + ruleValue(k); return t; };
   const bodyStr = () => { let out = ''; for (const ch of body) { const r = oidx.get(ch); out += r === undefined ? ch : glyphOf[r]!; } return out; };
 
+  // Exact PRETOK-segment delta scorer for `bodyStr()` on pure glyph swaps/reassignments.
+  const bAllLetterSafe =
+    rules.every((r) => r.g.length === 1 && /^\p{L}$/u.test(r.g) && !/[A-Za-z]/.test(r.g)) &&
+    freePool.every((c) => c.length === 1 && /^\p{L}$/u.test(c) && !/[A-Za-z]/.test(c));
+  let bSegReady = false;
+  let bStaticTok = 0;
+  const bCurSegTok: number[] = [];
+  const bSegPieces: string[][] = [];
+  const bSegSlots: number[][] = [];
+  const bRuleSegs: number[][] = rules.map(() => []);
+  const bSegMemo = new Map<string, number>();
+  const bSegCount = (s: string): number => {
+    let v = bSegMemo.get(s);
+    if (v === undefined) { v = countTokens(s, enc); if (bSegMemo.size > 200_000) bSegMemo.clear(); bSegMemo.set(s, v); }
+    return v;
+  };
   let probes = 0;
   const maxProbes = STOICHEDON_PROBES_PER_RULE * n;
   const framedTok = (ts: string) => { probes++; workTick(); return countTokens(CHIRON_START + ts + CHIRON_SEP, enc); };
   const bodyTok = (bs: string) => { probes++; workTick(); return countTokens(bs, enc); };
+
+  if (bAllLetterSafe && body.length > 0) {
+    const rawChunks = pretokChunks(body, enc);
+    if (rawChunks) {
+      const segs: string[] = [];
+      for (let ci = 0; ci < rawChunks.length; ci++) {
+        const c = rawChunks[ci]!;
+        if (segs.length > 0 && /[\p{L}\p{M}]$/u.test(segs[segs.length - 1]!) && /^[\p{L}\p{M}']/u.test(c)) {
+          segs[segs.length - 1] += c;
+        } else {
+          segs.push(c);
+        }
+      }
+      let initTot = 0;
+      for (let si = 0; si < segs.length; si++) {
+        const s = segs[si]!;
+        const pieces: string[] = [];
+        const slots: number[] = [];
+        let run = '';
+        for (const ch of s) {
+          const idx = oidx.get(ch);
+          if (idx !== undefined) { pieces.push(run); run = ''; slots.push(idx); }
+          else run += ch;
+        }
+        pieces.push(run);
+        const tk = bSegCount(s);
+        initTot += tk;
+        if (slots.length === 0) bStaticTok += tk;
+        else {
+          const mi = bCurSegTok.length;
+          bCurSegTok.push(tk);
+          bSegPieces.push(pieces);
+          bSegSlots.push(slots);
+          for (const sl of new Set(slots)) bRuleSegs[sl]!.push(mi);
+        }
+      }
+      if (initTot === countTokens(body, enc)) bSegReady = true;
+    }
+  }
+  const bTouchedSeen = new Int32Array(Math.max(1, bCurSegTok.length));
+  let bTouchedGen = 0;
+  const bTouchedList: number[] = [];
+  const bodyDelta = (slotA: number, slotB: number): { total: number; commit: () => void } => {
+    if (!bSegReady) {
+      const b = bodyTok(bodyStr());
+      return { total: b, commit: () => {} };
+    }
+    probes++; workTick();
+    if (++bTouchedGen >= 0x7fffffff) { bTouchedSeen.fill(0); bTouchedGen = 1; }
+    bTouchedList.length = 0;
+    const addSl = (sl: number) => {
+      if (sl < 0) return;
+      const list = bRuleSegs[sl]!;
+      for (let k = 0; k < list.length; k++) {
+        const mi = list[k]!;
+        if (bTouchedSeen[mi] !== bTouchedGen) { bTouchedSeen[mi] = bTouchedGen; bTouchedList.push(mi); }
+      }
+    };
+    addSl(slotA); addSl(slotB);
+    let delta = 0;
+    const newVals = new Array<number>(bTouchedList.length);
+    for (let k = 0; k < bTouchedList.length; k++) {
+      const mi = bTouchedList[k]!;
+      const ps = bSegPieces[mi]!, sls = bSegSlots[mi]!;
+      let rs = ps[0]!;
+      for (let q = 0; q < sls.length; q++) rs += glyphOf[sls[q]!]! + ps[q + 1]!;
+      const nt = bSegCount(rs);
+      newVals[k] = nt;
+      delta += nt - bCurSegTok[mi]!;
+    }
+    return {
+      total: bodyCost + delta,
+      commit: () => {
+        for (let k = 0; k < bTouchedList.length; k++) bCurSegTok[bTouchedList[k]!] = newVals[k]!;
+      },
+    };
+  };
 
   /* Feasibility, cheaply and exactly.
    *
@@ -328,14 +421,14 @@ export function stoichedonEncode(
     revert();
     return false;
   };
-  const tryGlyph = (apply: () => void, revert: () => void): boolean => {
+  const tryGlyph = (slotA: number, slotB: number, apply: () => void, revert: () => void): boolean => {
     apply();
     if (!feasible(order)) { revert(); return false; }
     // a glyph move must price BOTH halves: the tape may rise while the body
     // falls further, and only the sum decides
     const t = framedTok(tapeStr(order));
-    const b = bodyTok(bodyStr());
-    if (t + b < cur) { tapeCost = t; bodyCost = b; cur = t + b; glyphMoves++; return true; }
+    const bd = bodyDelta(slotA, slotB);
+    if (t + bd.total < cur) { tapeCost = t; bodyCost = bd.total; cur = t + bd.total; bd.commit(); glyphMoves++; return true; }
     revert();
     return false;
   };
@@ -377,7 +470,7 @@ export function stoichedonEncode(
         if (workExhausted()) break outer;
         if (probes >= maxProbes) break outer;
         const sw = () => { const ga = glyphOf[a]!, gb = glyphOf[b]!; glyphOf[a] = gb; glyphOf[b] = ga; };
-        if (tryGlyph(sw, sw)) { improved = true; rebuildDeps(); }
+        if (tryGlyph(a, b, sw, sw)) { improved = true; rebuildDeps(); }
       }
     }
     const poolScan = Math.min(freePool.length, STOICHEDON_MAX_POOL_SCAN);
@@ -385,7 +478,7 @@ export function stoichedonEncode(
       for (let fi = 0; fi < poolScan; fi++) {
         if (workExhausted() || probes >= maxProbes) break outer;
         const sw = () => { const og = glyphOf[a]!, nc = freePool[fi]!; glyphOf[a] = nc; freePool[fi] = og; };
-        if (tryGlyph(sw, sw)) { improved = true; rebuildDeps(); }
+        if (tryGlyph(a, -1, sw, sw)) { improved = true; rebuildDeps(); }
       }
     }
     if (!improved) break;
