@@ -13710,6 +13710,61 @@ wired into `tagstack.ts`; no speed gain claimed over X210 (runs `sistoleEncode`
 on raw + winning pre-articulated candidates); no LLM invoked anywhere. See
 `docs/x211-formal-brief.md` for full clauses, negative space, and contrast.
 
+## X212 — SYSTASIS, algebraic & structural composition (registered; over DIARTHROSIS)
+
+`src/lib/omega/systasis.ts` is a registered exact codec (registry key
+`systasis`). It evaluates the X211 `DIARTHROSIS` encoding (`diarthrosisEncode`)
+as the incumbent base, then evaluates four general, domain-free lossless arms
+gated strictly on complete-message `o200k_base` token count and an always-on
+own-dispatch byte-exact round-trip check (`systasisDecode`):
+
+1. **`alg-table` (`Φ G<h>/<N><sep>...`)**: self-describing algebraic table
+   synthesis for TSV/CSV/pipe/fixed-width tables covering constants (`0,6=`),
+   run-length cycles (`#down,up*4`), `HH:MM:SS` time steps (`@00:00:02+3s`), and
+   multi-slot affine/decimal/modular/zero-padded/single-letter templates
+   (`{A+B[zW][%M]}`, `{cX%M}`), keeping only non-synthesized columns and literal
+   trailers in the body. Eliminates BRACHYS/STICHOMYTHIA 29–113-token prose
+   contracts and trailing empty newline padding.
+2. **`tabular-ditto` (`T...; d<lo>-<hi>(<tags>)`)**: extends `tabular` with
+   contiguous consecutive-row column-span ditto omission, feeding the cleaned
+   payload through `sistoleEncode` (`ls-l-real` `1106 -> 1000`, **−106**).
+3. **`diff-hunk` (`D p h->git hdr[(<mode>)]; H.`)**: extends `diff-hdr` with
+   reversible `@@ -a,b +c,d @@` hunk line-number offset deltas and shared hunk
+   line counts (`unified-diff` `384 -> 378`, **−6**).
+4. **`quote-run` (`Q>: Qn="> "*n.`)**: run-length collapses consecutive `> `
+   quote-depth line prefixes using `Q<depth>` depth-change lines
+   (`email-thread` `477 -> 475`, **−2**).
+
+**Measured** (canonical 29-lane corpus, receipts environment
+`OMEGA_DET=1 OMEGA_NO_MEMO=1 OMEGA_ENGRAM=0 OMEGA_OURA_MEMO=0 OMEGA_NO_OROTHESIA=1`;
+receipts `bench/x212/receipts/systasis-all-29.jsonl`, produced by
+`bench/x212/verify.ts`):
+
+| receipt | corpus | vs X211 | vs X210 | vs X200 |
+|---|---:|---:|---:|---:|
+| X212 SYSTASIS | **10 722** | **−255** | −608 | −1 240 |
+
+- **9 lanes strictly smaller vs X211** (ZERO regressions, ZERO failures):
+  `ls-l-real` `1106 -> 1000` (**−106**), `metrics.tsv` `149 -> 92` (**−57**),
+  `tbl/df-h` `106 -> 83` (**−23**), `kubectl-get-pods` `140 -> 118` (**−22**),
+  `psql-output` `139 -> 119` (**−20**), `prices.csv` `76 -> 66` (**−10**),
+  `markdown-table` `131 -> 122` (**−9**), `unified-diff` `384 -> 378` (**−6**),
+  `email-thread` `477 -> 475` (**−2**).
+- Per-domain Δ vs X211: **prose −2** (`1743 -> 1741`, 3 lanes), **ops −151**
+  (`6736 -> 6585`, 18 lanes), **other −102** (`2498 -> 2396`, 8 lanes).
+- `roundtrip`: 26 `true`, 3 `refuses` (`lsblk`, `uptime-w`, `free-m` identity
+  frontier passthroughs).
+- Independent from-spec reader `bench/x212/reader8.ts` (0 imports from
+  `systasis.ts`): **26/26 exact, 3 refused, 0 failures** across all 29 lanes;
+  subset `bench/x212/receipts/reader8-subset.txt` (`exact=9 refused=1 differ=0`);
+  unseen holdouts `bench/x212/receipts/unseen-holdouts.txt` (`9/9 exact`, `0`
+  regressions, synthetic `alg-table` `179 -> 50`, `cl100k_base` smoke exact,
+  fail-closed malformed tests `4/4`).
+- Also lands exact `PRETOK`-chunk segment delta acceleration in `bpe.ts`,
+  `metathesis.ts`, `metataxis.ts`, and `stoichedon.ts`, verified bit-identical to
+  X211 across all 29 lanes (`0` `diarthrosisTokens` discrepancies). See
+  `docs/x212-formal-brief.md` for full clauses, negative space, and details.
+
 ## RH-2026 (X197 review) — what the November 2026 Lean-certified RH result does and does not license
 
 The frontier question this turn was whether the claimed November 2026 Riemann

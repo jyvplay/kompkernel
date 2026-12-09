@@ -173,6 +173,30 @@ re-pricing arm on top; nothing euro-independent won a prose lane on this gate.
   - `tagstack.ts` and `systole.ts` untouched; no prose win claimed. See
     `docs/x211-formal-brief.md` and `bench/x211/receipts/diarthrosis-all-29.jsonl`.
 
+## SYSTASIS (X212) — algebraic & structural composition over DIARTHROSIS
+
+- Registry key `systasis` (`src/lib/omega/systasis.ts`). Wraps X211
+  `DIARTHROSIS` (`10 977` tokens across the 29-lane corpus) with four general,
+  domain-free lossless arms (`alg-table`, `tabular-ditto`, `diff-hunk`,
+  `quote-run`) verified by `bench/x212/verify.ts` and independent from-spec
+  reader `bench/x212/reader8.ts`:
+  - Corpus: **11 962 (X200) → 11 330 (X210) → 10 977 (X211) → 10 722 (X212)**
+    (**−255 vs X211**, **−608 vs X210**, **−1 240 vs X200**; **29/29 exact,
+    0 regressions, 0 failures**).
+  - **9 lanes strictly beaten vs X211**: `ls-l-real` 1106→**1000** (−106),
+    `metrics.tsv` 149→**92** (−57), `tbl/df-h` 106→**83** (−23),
+    `kubectl-get-pods` 140→**118** (−22), `psql-output` 139→**119** (−20),
+    `prices.csv` 76→**66** (−10), `markdown-table` 131→**122** (−9),
+    `unified-diff` 384→**378** (−6), `email-thread` 477→**475** (−2).
+  - Per-domain Δ vs X211: **prose −2** (`1741`), **ops −151** (`6585`),
+    **other −102** (`2396`).
+  - Unseen holdouts (`bench/x212/receipts/unseen-holdouts.txt`, 9/9 exact,
+    0 regressions; plus synthetic `alg-table` `179 -> 50`, `cl100k_base` smoke,
+    4/4 fail-closed malformed tests).
+  - `tagstack.ts`, `systole.ts`, and `diarthrosis.ts` emitted bytes untouched;
+    no broad prose breakthrough claimed. See `docs/x212-formal-brief.md` and
+    `bench/x212/receipts/systasis-all-29.jsonl`.
+
 ## What no leader means
 
 There is **no codec that wins broadly on prose**: prose pays the worst ratio

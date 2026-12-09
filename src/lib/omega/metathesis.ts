@@ -72,7 +72,7 @@
 import { symplokeEncode, symplokeDecode, type SymplokeStats } from './symploke';
 import { chironParseTape, chironDecode, CHIRON_START, CHIRON_SEP , CHIRON_SCRIPTS} from './chiron';
 import { scriptOfChar } from './syntomia';
-import { countTokens, type EncodingName } from './bpe';
+import { countTokens, pretokChunks, type EncodingName } from './bpe';
 import { now, isDet as DET } from './clock';
 
 export interface MetathesisOptions {
@@ -279,6 +279,124 @@ export function relayoutGlyphs(
   let cur = start.slice();
   let curTok = base;
 
+  // Exact PRETOK-segment delta evaluator: because every glyph in `orig` and `free`
+  // is a non-ASCII Unicode letter (\p{L}), merging consecutive letter-adjacent chunks
+  // makes every segment boundary 100% PRETOK-invariant even across Lu<->Ll swaps.
+  const allLetterSafe =
+    orig.every((c) => c.length === 1 && /^\p{L}$/u.test(c) && !/[A-Za-z]/.test(c)) &&
+    free.every((c) => c.length === 1 && /^\p{L}$/u.test(c) && !/[A-Za-z]/.test(c));
+  const segPieces: string[][] = [];
+  const segSlots: number[][] = [];
+  const slotSegs: number[][] = orig.map(() => []);
+  let staticSegTok = 0;
+  let segReady = false;
+  const curSegTok: number[] = [];
+  const localSegMemo = new Map<string, number>();
+  const segCount = (s: string): number => {
+    let v = localSegMemo.get(s);
+    if (v === undefined) {
+      v = countTokens(s, enc);
+      if (localSegMemo.size > 200_000) localSegMemo.clear();
+      localSegMemo.set(s, v);
+    }
+    return v;
+  };
+  if (allLetterSafe) {
+    const rawChunks = pretokChunks(wire, enc);
+    if (rawChunks) {
+      const segs: string[] = [];
+      for (let i = 0; i < rawChunks.length; i++) {
+        const c = rawChunks[i]!;
+        if (segs.length > 0 && /[\p{L}\p{M}]$/u.test(segs[segs.length - 1]!) && /^[\p{L}\p{M}']/u.test(c)) {
+          segs[segs.length - 1] += c;
+        } else {
+          segs.push(c);
+        }
+      }
+      const slotOf = new Map<string, number>();
+      for (let i = 0; i < orig.length; i++) slotOf.set(orig[i]!, i);
+      let initTot = 0;
+      for (let si = 0; si < segs.length; si++) {
+        const s = segs[si]!;
+        const pieces: string[] = [];
+        const slots: number[] = [];
+        let run = '';
+        for (const ch of s) {
+          const idx = slotOf.get(ch);
+          if (idx !== undefined) { pieces.push(run); run = ''; slots.push(idx); }
+          else run += ch;
+        }
+        pieces.push(run);
+        const tk = segCount(s);
+        initTot += tk;
+        if (slots.length === 0) {
+          staticSegTok += tk;
+        } else {
+          const mi = curSegTok.length;
+          curSegTok.push(tk);
+          segPieces.push(pieces);
+          segSlots.push(slots);
+          const seenSl = new Set(slots);
+          for (const sl of seenSl) slotSegs[sl]!.push(mi);
+        }
+      }
+      if (initTot === base) segReady = true;
+    }
+  }
+
+  const touchedSeen = new Int32Array(Math.max(1, curSegTok.length));
+  let touchedGen = 0;
+  const touchedList: number[] = [];
+  const renderMutSeg = (mi: number, assign: string[]): string => {
+    const ps = segPieces[mi]!;
+    const sls = segSlots[mi]!;
+    let s = ps[0]!;
+    for (let k = 0; k < sls.length; k++) s += assign[sls[k]!]! + ps[k + 1]!;
+    return s;
+  };
+  const recomputeAllSegs = (assign: string[]): number => {
+    if (!segReady) return countTokens(wireOf(assign), enc);
+    let tot = staticSegTok;
+    for (let mi = 0; mi < curSegTok.length; mi++) {
+      const tk = segCount(renderMutSeg(mi, assign));
+      curSegTok[mi] = tk;
+      tot += tk;
+    }
+    return tot;
+  };
+  const tryDelta = (assign: string[], slotA: number, slotB: number): { total: number; commit: () => void } => {
+    if (!segReady) {
+      const t = countTokens(wireOf(assign), enc);
+      return { total: t, commit: () => {} };
+    }
+    if (++touchedGen >= 0x7fffffff) { touchedSeen.fill(0); touchedGen = 1; }
+    touchedList.length = 0;
+    const addSlot = (sl: number) => {
+      if (sl < 0) return;
+      const list = slotSegs[sl]!;
+      for (let k = 0; k < list.length; k++) {
+        const mi = list[k]!;
+        if (touchedSeen[mi] !== touchedGen) { touchedSeen[mi] = touchedGen; touchedList.push(mi); }
+      }
+    };
+    addSlot(slotA);
+    addSlot(slotB);
+    let delta = 0;
+    const newVals = new Array<number>(touchedList.length);
+    for (let k = 0; k < touchedList.length; k++) {
+      const mi = touchedList[k]!;
+      const nt = segCount(renderMutSeg(mi, assign));
+      newVals[k] = nt;
+      delta += nt - curSegTok[mi]!;
+    }
+    return {
+      total: curTok + delta,
+      commit: () => {
+        for (let k = 0; k < touchedList.length; k++) curSegTok[touchedList[k]!] = newVals[k]!;
+      },
+    };
+  };
+
   for (let restart = 0; restart <= restarts; restart++) {
     if (spent()) break;
     if (restart > 0) {
@@ -291,8 +409,10 @@ export function relayoutGlyphs(
         if (!cur.includes(c)) cur[i] = c;
         else { const j = Math.floor(rand() * cur.length); [cur[i], cur[j]] = [cur[j], cur[i]]; }
       }
-      curTok = countTokens(wireOf(cur), enc); evals++;
+      curTok = recomputeAllSegs(cur); evals++;
       if (curTok >= bestTok) continue;
+    } else if (segReady) {
+      // ensure curSegTok matches start
     }
     for (let round = 0; round < 30 && !spent(); round++) {
       let improved = false;
@@ -300,8 +420,8 @@ export function relayoutGlyphs(
       for (let i = 0; i < cur.length && !spent(); i++) {
         for (let j = i + 1; j < cur.length; j++) {
           const a = cur[i]; cur[i] = cur[j]; cur[j] = a;
-          const t = countTokens(wireOf(cur), enc); evals++;
-          if (t < curTok) { curTok = t; improved = true; }
+          const d = tryDelta(cur, i, j); evals++;
+          if (d.total < curTok) { curTok = d.total; d.commit(); improved = true; }
           else { cur[j] = cur[i]; cur[i] = a; }
         }
       }
@@ -310,8 +430,8 @@ export function relayoutGlyphs(
         for (const c of free) {
           if (cur[i] === c || cur.includes(c)) continue;
           const old = cur[i]; cur[i] = c;
-          const t = countTokens(wireOf(cur), enc); evals++;
-          if (t < curTok) { curTok = t; improved = true; } else cur[i] = old;
+          const d = tryDelta(cur, i, -1); evals++;
+          if (d.total < curTok) { curTok = d.total; d.commit(); improved = true; } else cur[i] = old;
         }
       }
       if (!improved) break;
@@ -319,9 +439,11 @@ export function relayoutGlyphs(
     if (curTok < bestTok) { bestTok = curTok; best = cur.slice(); }
   }
 
-  // Never ship a regression: any failure mode returns the parent's own wire.
-  if (bestTok >= base) return { ...identity, rules: orig.length, ms: now() - t0 };
-  return { wire: wireOf(best), tokens: bestTok, base, rules: orig.length, assign: best, ms: now() - t0 };
+  // Never ship a regression: verify exact whole-wire token count before admitting.
+  const bestWire = wireOf(best);
+  const exactBestTok = countTokens(bestWire, enc);
+  if (exactBestTok >= base) return { ...identity, rules: orig.length, ms: now() - t0 };
+  return { wire: bestWire, tokens: exactBestTok, base, rules: orig.length, assign: best, ms: now() - t0 };
 }
 
 /** Encode: SYMPLOKE, then relabel the glyph alphabet against the live tokenizer. */

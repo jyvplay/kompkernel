@@ -207,7 +207,25 @@ export function metataxisEncode(
     for (const i of o) t += keys[i] + values[i];
     return t;
   };
-  const price = (o: number[]): number => countTokens(contract + CHIRON_START + serialise(o) + CHIRON_SEP + body, enc);
+  // Body after a safe PRETOK newline boundary never interacts with tape permutations.
+  let bodyHead = body;
+  let bodyRestTok = 0;
+  for (let bi = 0; bi + 1 < body.length; bi++) {
+    if (body[bi] === '\n' && !/[\s\r\n/]/.test(body[bi + 1]!)) {
+      const bh = body.slice(0, bi + 1);
+      const br = body.slice(bi + 1);
+      const tInit = serialise(order);
+      const brTok = countTokens(br, enc);
+      const hTok = countTokens(contract + CHIRON_START + tInit + CHIRON_SEP + bh, enc);
+      if (hTok + brTok === countTokens(contract + CHIRON_START + tInit + CHIRON_SEP + body, enc)) {
+        bodyHead = bh;
+        bodyRestTok = brTok;
+      }
+      break;
+    }
+  }
+  const price = (o: number[]): number =>
+    countTokens(contract + CHIRON_START + serialise(o) + CHIRON_SEP + bodyHead, enc) + bodyRestTok;
 
   const budget = opts.iters ?? metataxisBudget(msg.length);
   let cur = price(order);
